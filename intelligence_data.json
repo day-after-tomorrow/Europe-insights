@@ -1,23 +1,12 @@
 {
-  "generatedAt": "2026-12-08T19:11:17.721598+00:00",
+  "generatedAt": "2026-12-09T21:54:17.347800+00:00",
   "countries": [
     {
       "country": "Poland",
-      "fetchedAt": "2026-12-08T19:09:57.089137+00:00",
+      "fetchedAt": "2026-12-09T21:52:30.381410+00:00",
       "highCount": 2,
       "feeds": {
-        "competitor": [
-          {
-            "title": "Altera ubiega się o certyfikację bezpieczeństwa układów FPGA w laboratorium NVIDIA Halos",
-            "titleEN": "Altera is seeking FPGA security certification from the NVIDIA Halos lab",
-            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTDdVaFFxOEpEX0VMX1RHWjl0bGxDOWR0UWRPRUJoQy1FeVh2SEptalJNdVBoazN2ajlCczVOeUlxbXB1eGxfQlJNdGhFYzFydWFKQXBPbF9IeDByY2V1ODZxeVRjRXhPR3hPU2hranJWSFlWV05HaVM0NjJTZVg1ZHZieUtaS0RpVzIxLXRZRmQ2QQ?oc=5",
-            "source": "Unite.AI",
-            "pubDate": "Tue, 01 Dec 2026 20:43:03 GMT",
-            "urgency": "low",
-            "local": true,
-            "lang": "pl"
-          }
-        ],
+        "competitor": [],
         "ma": [],
         "market": [
           {
@@ -27,6 +16,16 @@
             "source": "Strefa Inwestorów",
             "pubDate": "Tue, 17 Feb 2026 06:53:26 GMT",
             "urgency": "high",
+            "local": true,
+            "lang": "pl"
+          },
+          {
+            "title": "Forum Przemysłu Drzewnego: Nie tylko drewno i jego dostępność. Co dziś naprawdę decyduje o przyszłości rynku drzewnego?",
+            "titleEN": "Wood Industry Forum: Not only wood and its availability. What really determines the future of the timber market today?",
+            "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVHRNTV9KWHJlbTRaZkktbG1TUzZMNmJmMHFNeHNrUFU4OVozUmg3Ni1DSjVkSHhhdU1OaXYyN2pKNjJnSWVfcVIyTG5zOUxUMzhBWXg5RTRMUThZNzlXcmppU2JFQmd4NWVIc0RwYWg3RDl4NEFoYndwV25HVEhVRDl2QnhYVEUxeUxCVV9XeXdteEdDZU5GTEVBUkhLTFZHRFJTQ1NoU210bzNBblY0ejJ1QU8wNFB5QnZtNzdWaUJzYXZlaTI3bXhfSEZScDF3dkp6NVhkbW44QTkxNDNVOXJRQ3VsR1IzTkJ1LTFmMA?oc=5",
+            "source": "Drewno.pl",
+            "pubDate": "Mon, 01 Jun 2026 07:00:00 GMT",
+            "urgency": "low",
             "local": true,
             "lang": "pl"
           },
@@ -59,16 +58,6 @@
             "urgency": "low",
             "local": true,
             "lang": "pl"
-          },
-          {
-            "title": "Forum Przemysłu Drzewnego: Nie tylko drewno i jego dostępność. Co dziś naprawdę decyduje o przyszłości rynku drzewnego?",
-            "titleEN": "Wood Industry Forum: Not only wood and its availability. What really determines the future of the timber market today?",
-            "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVHRNTV9KWHJlbTRaZkktbG1TUzZMNmJmMHFNeHNrUFU4OVozUmg3Ni1DSjVkSHhhdU1OaXYyN2pKNjJnSWVfcVIyTG5zOUxUMzhBWXg5RTRMUThZNzlXcmppU2JFQmd4NWVIc0RwYWg3RDl4NEFoYndwV25HVEhVRDl2QnhYVEUxeUxCVV9XeXdteEdDZU5GTEVBUkhLTFZHRFJTQ1NoU210bzNBblY0ejJ1QU8wNFB5QnZtNzdWaUJzYXZlaTI3bXhfSEZScDF3dkp6NVhkbW44QTkxNDNVOXJRQ3VsR1IzTkJ1LTFmMA?oc=5",
-            "source": "Drewno.pl",
-            "pubDate": "Mon, 01 Jun 2026 07:00:00 GMT",
-            "urgency": "low",
-            "local": true,
-            "lang": "pl"
           }
         ],
         "regulatory": [
@@ -89,18 +78,18 @@
             "local": false
           },
           {
-            "title": "Testing, Inspection and Certification study 2025",
-            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3Q5SThzb1FTYU13ellOUGtZOVVFTU9wY3M5d01vNTBWMFRSWVlQNW9TeHZ2ZUQtVkN6TVdvRTlSTktTbnZTcGpoWVpfanJPSnpROXhXb0xERzcwaEY3ZzljTU9vOG81SndYdHoxd0l0dkJzZjFZNG1nWXV2dGRmQVA4Qy1mNHNpQ0Radlg1YjU5VkpNU0NvS3NSZmVhcndHZ2U1YV93?oc=5",
-            "source": "EY",
-            "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT",
-            "urgency": "medium",
-            "local": false
-          },
-          {
             "title": "Global Sustainability Regulations Impacting the Food Industry",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdzR3NWQ4SjBtQVV2ckxydTQ5M3A0NHlKVDFMSVZ6Vk9OYTh3djNRelJLdjEwVGpROC1aRG4wbExfbnNIRlROTThyVGhCS01nMzJHVkxDMHVIMnp0TDczbWlWQnFVTW5lcWFrM3JldWVpaDZNbnpLREFJVDZnaVZ6WmQwUWRQWGpvdWljU1VkdnVjN0FEMC05NXE2clZTSzBVNENia0lLN1M?oc=5",
             "source": "FoodSafetyTech",
             "pubDate": "Tue, 12 Aug 2025 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "europe Sustainability Certification Market Size, Share,Trends, Growth Analysis Report, 2030",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMXNsN3N2UkpsR2xqNFdVb28yazE0b0E5NTRrMGRsMVRVd2Y5aW1nbXhXMVVscE1aSnd3czhiakNqbmQ4NU5sdHloVWRrMHd5d3phbGNTVEw3ZWVWZTZIc29Va19LWklXVnFINnZkbmpDQkhZdzlsTHVnaTBlU0dQaXJ5V1RybWdneW14TVpFMDJ5QVJ1Vi1ibWUwWlNGU0c5djBz?oc=5",
+            "source": "MarketsandMarkets",
+            "pubDate": "Wed, 19 Aug 2026 14:44:24 GMT",
             "urgency": "medium",
             "local": false
           },
@@ -114,16 +103,7 @@
           }
         ],
         "tenders": [],
-        "standards": [
-          {
-            "title": "ORLEN Laboratorium – expertise in hydrogen testing",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWHI0OHZ4YjJFb0N2RlNMSDlfQ2JxOUJia3J4Tzh1RG82SDNISkd2UzdVeno3dFpONlR2QnZ4anFWY044ZG1qR0VDSFNpdWZ0aldkeWk5cGxETDlidXM2bDNWMVhpQlNKNmg0V1R5MnpNeGt4M1RTNTVwdFJDOVVHaA?oc=5",
-            "source": "Hydrogen Europe",
-            "pubDate": "Thu, 30 Apr 2026 07:00:00 GMT",
-            "urgency": "medium",
-            "local": false
-          }
-        ],
+        "standards": [],
         "investments": [
           {
             "title": "Major battery materials plant in Poland to go ahead after Canadian firm buys project rights",
@@ -240,7 +220,7 @@
     },
     {
       "country": "Czech Republic",
-      "fetchedAt": "2026-12-08T19:10:03.484356+00:00",
+      "fetchedAt": "2026-12-09T21:52:37.440142+00:00",
       "highCount": 0,
       "feeds": {
         "competitor": [
@@ -286,18 +266,18 @@
             "local": false
           },
           {
-            "title": "Testing, Inspection and Certification study 2025",
-            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3Q5SThzb1FTYU13ellOUGtZOVVFTU9wY3M5d01vNTBWMFRSWVlQNW9TeHZ2ZUQtVkN6TVdvRTlSTktTbnZTcGpoWVpfanJPSnpROXhXb0xERzcwaEY3ZzljTU9vOG81SndYdHoxd0l0dkJzZjFZNG1nWXV2dGRmQVA4Qy1mNHNpQ0Radlg1YjU5VkpNU0NvS3NSZmVhcndHZ2U1YV93?oc=5",
-            "source": "EY",
-            "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT",
-            "urgency": "medium",
-            "local": false
-          },
-          {
             "title": "Global Sustainability Regulations Impacting the Food Industry",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdzR3NWQ4SjBtQVV2ckxydTQ5M3A0NHlKVDFMSVZ6Vk9OYTh3djNRelJLdjEwVGpROC1aRG4wbExfbnNIRlROTThyVGhCS01nMzJHVkxDMHVIMnp0TDczbWlWQnFVTW5lcWFrM3JldWVpaDZNbnpLREFJVDZnaVZ6WmQwUWRQWGpvdWljU1VkdnVjN0FEMC05NXE2clZTSzBVNENia0lLN1M?oc=5",
             "source": "FoodSafetyTech",
             "pubDate": "Tue, 12 Aug 2025 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "europe Sustainability Certification Market Size, Share,Trends, Growth Analysis Report, 2030",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMXNsN3N2UkpsR2xqNFdVb28yazE0b0E5NTRrMGRsMVRVd2Y5aW1nbXhXMVVscE1aSnd3czhiakNqbmQ4NU5sdHloVWRrMHd5d3phbGNTVEw3ZWVWZTZIc29Va19LWklXVnFINnZkbmpDQkhZdzlsTHVnaTBlU0dQaXJ5V1RybWdneW14TVpFMDJ5QVJ1Vi1ibWUwWlNGU0c5djBz?oc=5",
+            "source": "MarketsandMarkets",
+            "pubDate": "Wed, 19 Aug 2026 14:44:24 GMT",
             "urgency": "medium",
             "local": false
           },
@@ -350,6 +330,16 @@
             "local": false
           },
           {
+            "title": "Michal Přib z CTP: V hale u Žatce pracuje 230 robotů. Potřeba pracovní síly klesla o 60 procent",
+            "titleEN": "Michal Přib from CTP: 230 robots work in the hall near Žatec. The need for labor has fallen by 60 percent",
+            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcWFueGZ1c0ItNmE1NFZvcEdrbjYzbnNoU2tQOU1zM1hqb1ZSVjJFOU45RktvU0RkLTRWbDdnVGJydnVveWFrdFBBQWFiaFNJUVBqbkxPV25rODViVDlUSVBwMnJudVFVTFZwaFBWR0EtQmdXLV82clF2THZzZjVmZExJLUNJYVYzOFVub0pxNlpCM1liOWRWcTV6MHVGWWh3ZU1LM0FKaVlJa2FnRkFQdnlaVWJBRW02cVpuTGtreDVRaks4?oc=5",
+            "source": "Newstream",
+            "pubDate": "Mon, 07 Dec 2026 04:30:00 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "cs"
+          },
+          {
             "title": "V Triangle u Žatce začala stavba nové továrny, další ještě přibudou",
             "titleEN": "Construction of a new factory has begun in Triangle near Žatec, and more will be added",
             "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSVdYZmlibC1MZ3J0SXJyVlJxWUI2RV9HSGVIVEVhblo5aDFWVzJ5cTJQQWNVajdBcUFfeGpOcWxkckI5YVM2WWIxcnBEVG4wUWVuMVp5NGRzOXZiSE52LVh5OFVQMXotNTVjUFZ3NC1PY29MZU5JdEVPMDBqV1BOQmE5bzJaRElJQjBiZUFabVBNLTFzNGgweHdPTThnUQ?oc=5",
@@ -365,16 +355,6 @@
             "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMFdFbmpMajk0bHpSZUNXMUUxOFItckVNenNZM3FoYmJPMFA1RnNmbzRzZV9nNVlPQmQ2bXh2bHZweU5VZndXdGljUi1ja2hpR2FBN3pMM21peTFZQjJqenM3djhvczBMTDA1ZUhjZUJlVldXMTM1bUlkdkU5ZjFHZ19yTGp6RTVxbGxfNWxTaHQzSjFkek41QUpMMVlzWnpiOWg4VHM3TXU4eTRJWjVSRFZtNjhUcFltQnc?oc=5",
             "source": "iDNES.cz",
             "pubDate": "Wed, 17 Jun 2026 07:00:00 GMT",
-            "urgency": "low",
-            "local": true,
-            "lang": "cs"
-          },
-          {
-            "title": "Šéf Audi po boku Trumpa rozpoutal skandál. V Německu zuří, ve hře jsou miliardy i tisíce pracovních míst",
-            "titleEN": "The head of Audi unleashed a scandal alongside Trump. Germany is raging, billions and thousands of jobs are at stake",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObE5nbXp6ME9iVEtiZFdoaXFEelJZb2dNbW5ZYWM1aWZBWXpxSUxKNDNlMWZ4YVc3TUlISkdvUEtNWHJWUnlycjU2T0FHTmV0WGd6SXppUGhqaDJwbkZzWFFDZjJPbzhNb0VYMmR1TnllUUdfSmdlSUNZNVhFZUV2akp3LTRjQVEyYXRfQWszQmF5dFJsMEp0aTVmZy1EbVhwT3B2Um9POGVUMGc?oc=5",
-            "source": "fDrive.cz",
-            "pubDate": "Mon, 26 Oct 2026 07:00:00 GMT",
             "urgency": "low",
             "local": true,
             "lang": "cs"
@@ -412,7 +392,7 @@
     },
     {
       "country": "Slovakia",
-      "fetchedAt": "2026-12-08T19:10:08.266667+00:00",
+      "fetchedAt": "2026-12-09T21:52:41.663618+00:00",
       "highCount": 0,
       "feeds": {
         "competitor": [],
@@ -436,18 +416,18 @@
             "local": false
           },
           {
-            "title": "Testing, Inspection and Certification study 2025",
-            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3Q5SThzb1FTYU13ellOUGtZOVVFTU9wY3M5d01vNTBWMFRSWVlQNW9TeHZ2ZUQtVkN6TVdvRTlSTktTbnZTcGpoWVpfanJPSnpROXhXb0xERzcwaEY3ZzljTU9vOG81SndYdHoxd0l0dkJzZjFZNG1nWXV2dGRmQVA4Qy1mNHNpQ0Radlg1YjU5VkpNU0NvS3NSZmVhcndHZ2U1YV93?oc=5",
-            "source": "EY",
-            "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT",
-            "urgency": "medium",
-            "local": false
-          },
-          {
             "title": "Global Sustainability Regulations Impacting the Food Industry",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdzR3NWQ4SjBtQVV2ckxydTQ5M3A0NHlKVDFMSVZ6Vk9OYTh3djNRelJLdjEwVGpROC1aRG4wbExfbnNIRlROTThyVGhCS01nMzJHVkxDMHVIMnp0TDczbWlWQnFVTW5lcWFrM3JldWVpaDZNbnpLREFJVDZnaVZ6WmQwUWRQWGpvdWljU1VkdnVjN0FEMC05NXE2clZTSzBVNENia0lLN1M?oc=5",
             "source": "FoodSafetyTech",
             "pubDate": "Tue, 12 Aug 2025 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "europe Sustainability Certification Market Size, Share,Trends, Growth Analysis Report, 2030",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMXNsN3N2UkpsR2xqNFdVb28yazE0b0E5NTRrMGRsMVRVd2Y5aW1nbXhXMVVscE1aSnd3czhiakNqbmQ4NU5sdHloVWRrMHd5d3phbGNTVEw3ZWVWZTZIc29Va19LWklXVnFINnZkbmpDQkhZdzlsTHVnaTBlU0dQaXJ5V1RybWdneW14TVpFMDJ5QVJ1Vi1ibWUwWlNGU0c5djBz?oc=5",
+            "source": "MarketsandMarkets",
+            "pubDate": "Wed, 19 Aug 2026 14:44:24 GMT",
             "urgency": "medium",
             "local": false
           },
@@ -553,7 +533,7 @@
     },
     {
       "country": "Hungary",
-      "fetchedAt": "2026-12-08T19:10:14.206777+00:00",
+      "fetchedAt": "2026-12-09T21:52:49.353946+00:00",
       "highCount": 0,
       "feeds": {
         "competitor": [
@@ -588,18 +568,18 @@
             "local": false
           },
           {
-            "title": "Testing, Inspection and Certification study 2025",
-            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3Q5SThzb1FTYU13ellOUGtZOVVFTU9wY3M5d01vNTBWMFRSWVlQNW9TeHZ2ZUQtVkN6TVdvRTlSTktTbnZTcGpoWVpfanJPSnpROXhXb0xERzcwaEY3ZzljTU9vOG81SndYdHoxd0l0dkJzZjFZNG1nWXV2dGRmQVA4Qy1mNHNpQ0Radlg1YjU5VkpNU0NvS3NSZmVhcndHZ2U1YV93?oc=5",
-            "source": "EY",
-            "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT",
-            "urgency": "medium",
-            "local": false
-          },
-          {
             "title": "Global Sustainability Regulations Impacting the Food Industry",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdzR3NWQ4SjBtQVV2ckxydTQ5M3A0NHlKVDFMSVZ6Vk9OYTh3djNRelJLdjEwVGpROC1aRG4wbExfbnNIRlROTThyVGhCS01nMzJHVkxDMHVIMnp0TDczbWlWQnFVTW5lcWFrM3JldWVpaDZNbnpLREFJVDZnaVZ6WmQwUWRQWGpvdWljU1VkdnVjN0FEMC05NXE2clZTSzBVNENia0lLN1M?oc=5",
             "source": "FoodSafetyTech",
             "pubDate": "Tue, 12 Aug 2025 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "europe Sustainability Certification Market Size, Share,Trends, Growth Analysis Report, 2030",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMXNsN3N2UkpsR2xqNFdVb28yazE0b0E5NTRrMGRsMVRVd2Y5aW1nbXhXMVVscE1aSnd3czhiakNqbmQ4NU5sdHloVWRrMHd5d3phbGNTVEw3ZWVWZTZIc29Va19LWklXVnFINnZkbmpDQkhZdzlsTHVnaTBlU0dQaXJ5V1RybWdneW14TVpFMDJ5QVJ1Vi1ibWUwWlNGU0c5djBz?oc=5",
+            "source": "MarketsandMarkets",
+            "pubDate": "Wed, 19 Aug 2026 14:44:24 GMT",
             "urgency": "medium",
             "local": false
           },
@@ -665,11 +645,29 @@
             "local": false
           },
           {
+            "title": "Battery Makers: A Toxic Debate in Hungary’s Election",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ2xMU2xjdUJzd3JtLUpkU1paWWVpYndmeUdKV3I1NGY1NFlSNVB1cXdUV2pFOXRsYkRCSWlmbXRfNnJvRWhMS3daNExvd1IzVzUxdV9pcFZiNnV1TVI0UDRoVkdoMllxQ01URnloSlJPX01qNnJ3LWZ0VmVNSGhyVFBKeThURmpTWVhKNWNVaDQ4d2Zqd3c?oc=5",
+            "source": "Balkan Insight",
+            "pubDate": "Mon, 23 Feb 2026 08:00:00 GMT",
+            "urgency": "low",
+            "local": false
+          },
+          {
             "title": "A kétszámjegyű növekedés stratégiailag elengedhetetlen, II. cselekvési fázis: A növekedési potenciál bővítése.",
             "titleEN": "Double-digit growth is strategically essential, II. action phase: Expansion of growth potential.",
             "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWWtsNFFvMTdONlhSVkx4UG5VMXhFMmkyZkFOaHBRQ3B6eHlsaGNta3paS2ZEUkVxZDVYRkVvbVA0bnh4MlQwSDRIRmVHUmNZN2xvZlRKbE1GUG5hTVctV3gydlJqWE0zWDktZkJtenlnaU95YXhPaThwSDlHd01vSUx3cFh3RmRjcmRKNmNJUEw0RVdBaXdWRWx1Z1prZlVnRjJ1R2MwNjdVbTV0RzhZN2pn?oc=5",
             "source": "Vietnam.vn",
             "pubDate": "Tue, 08 Dec 2026 08:30:15 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "hu"
+          },
+          {
+            "title": "Az ipari promóció lendületet ad Nghe An faiparának modernizációjának.",
+            "titleEN": "Industrial promotion gives impetus to the modernization of Nghe An's wood industry.",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5id3djNWYwd2tTU3BzTGVBc1RQTFFCWHp4QXMxLVlURlZ6M3FsTjAyRC1JMnk1WXdrYTJEUG1GUXJrVDFIMnVFZmlCdEYtMm9TdHB4MTFnam42cDdRUTdINmh3VXBhUi04REZKMlZnQm11RDhYYlJQVTh2MHUxNUE?oc=5",
+            "source": "Vietnam.vn",
+            "pubDate": "Wed, 09 Dec 2026 03:03:43 GMT",
             "urgency": "low",
             "local": true,
             "lang": "hu"
@@ -708,7 +706,7 @@
     },
     {
       "country": "Romania",
-      "fetchedAt": "2026-12-08T19:10:18.864576+00:00",
+      "fetchedAt": "2026-12-09T21:52:54.688888+00:00",
       "highCount": 1,
       "feeds": {
         "competitor": [
@@ -783,18 +781,18 @@
             "local": false
           },
           {
-            "title": "Testing, Inspection and Certification study 2025",
-            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3Q5SThzb1FTYU13ellOUGtZOVVFTU9wY3M5d01vNTBWMFRSWVlQNW9TeHZ2ZUQtVkN6TVdvRTlSTktTbnZTcGpoWVpfanJPSnpROXhXb0xERzcwaEY3ZzljTU9vOG81SndYdHoxd0l0dkJzZjFZNG1nWXV2dGRmQVA4Qy1mNHNpQ0Radlg1YjU5VkpNU0NvS3NSZmVhcndHZ2U1YV93?oc=5",
-            "source": "EY",
-            "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT",
-            "urgency": "medium",
-            "local": false
-          },
-          {
             "title": "Global Sustainability Regulations Impacting the Food Industry",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdzR3NWQ4SjBtQVV2ckxydTQ5M3A0NHlKVDFMSVZ6Vk9OYTh3djNRelJLdjEwVGpROC1aRG4wbExfbnNIRlROTThyVGhCS01nMzJHVkxDMHVIMnp0TDczbWlWQnFVTW5lcWFrM3JldWVpaDZNbnpLREFJVDZnaVZ6WmQwUWRQWGpvdWljU1VkdnVjN0FEMC05NXE2clZTSzBVNENia0lLN1M?oc=5",
             "source": "FoodSafetyTech",
             "pubDate": "Tue, 12 Aug 2025 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "europe Sustainability Certification Market Size, Share,Trends, Growth Analysis Report, 2030",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMXNsN3N2UkpsR2xqNFdVb28yazE0b0E5NTRrMGRsMVRVd2Y5aW1nbXhXMVVscE1aSnd3czhiakNqbmQ4NU5sdHloVWRrMHd5d3phbGNTVEw3ZWVWZTZIc29Va19LWklXVnFINnZkbmpDQkhZdzlsTHVnaTBlU0dQaXJ5V1RybWdneW14TVpFMDJ5QVJ1Vi1ibWUwWlNGU0c5djBz?oc=5",
+            "source": "MarketsandMarkets",
+            "pubDate": "Wed, 19 Aug 2026 14:44:24 GMT",
             "urgency": "medium",
             "local": false
           },
@@ -829,18 +827,18 @@
             "lang": "ro"
           },
           {
-            "title": "EUR 20bn for the Development of Romanian Nuclear Energy",
-            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVVpWYmJNTEV1aHJPM1Fzc2xnOXVPbVV1cUNBZnA0Vy1yVFpWQXhtbklkZTI5Tk9mMzZEdXg2dERwLTMtcGxtVU44QjdHcldOUnlPUjR0WUU1QVdHazBQNnFlQXAyT01mQU9sYVZ3N2djWElDWHdWOHhvZm92SkNBZHJ1dnVyRkl0TTlleTM0aEdoNGhqWExvaEZ6RQ?oc=5",
-            "source": "Energy Industry Review",
-            "pubDate": "Thu, 02 Oct 2025 07:00:00 GMT",
-            "urgency": "low",
-            "local": false
-          },
-          {
             "title": "Romania’s Coal-to-NuScale SMR Conversion Secures FID, Moves Into Implementation with Caveats",
             "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSzJHOGl1aUZaTzdZcDl1NFhLUURWT25nTUJmMFI3YXJLUV90MTZrWHhzbGc0VUFMV3pxUXdSMGlJVW1yVjAxRV96R3ExVERIdXJZbWFhRmZ6aHI5X3V2YjF0RFc0Ny1vOFcxYmUzZXVDbnRNRldSd3BUOFItcFJXQjBfdDlWNnFVeFBEa2NIRk1GS2k4M1pXbFFVZC1YQ0hzT21wZmltcUtaUGNrWFNxbUNXNVkyeVk?oc=5",
             "source": "POWER Magazine",
             "pubDate": "Wed, 25 Feb 2026 08:00:00 GMT",
+            "urgency": "low",
+            "local": false
+          },
+          {
+            "title": "EUR 20bn for the Development of Romanian Nuclear Energy",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVVpWYmJNTEV1aHJPM1Fzc2xnOXVPbVV1cUNBZnA0Vy1yVFpWQXhtbklkZTI5Tk9mMzZEdXg2dERwLTMtcGxtVU44QjdHcldOUnlPUjR0WUU1QVdHazBQNnFlQXAyT01mQU9sYVZ3N2djWElDWHdWOHhvZm92SkNBZHJ1dnVyRkl0TTlleTM0aEdoNGhqWExvaEZ6RQ?oc=5",
+            "source": "Energy Industry Review",
+            "pubDate": "Thu, 02 Oct 2025 07:00:00 GMT",
             "urgency": "low",
             "local": false
           },
@@ -851,16 +849,6 @@
             "pubDate": "Fri, 05 Sep 2025 07:00:00 GMT",
             "urgency": "low",
             "local": false
-          },
-          {
-            "title": "Compania Karplastik din Turcia construiește o nouă fabrică de componente pentru mașini electrice la Beclean",
-            "titleEN": "Turkey's Karplastik company is building a new electric car component factory in Beclean",
-            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNDAzUGNUZzJFa3NPdDhrOGhiMG1fU0pZQVdWMFZNVWhlUVh5TmFXVXlpZk5FU2lJWEl0bkpVeW9kYXhpN2U0b2xSekd2ekUwVnNnYkZIdlRzc0ZsV0ZkcEJiQXlmYVl6eVlGRmFhQS1DajhiNWFwTmdsMk9HSFhvaVc5VUI0T1FlQnpsWTdZX2hWMmREWGFoMFdnZ3QtSFNpRXlyV1puTzR5LVFESjg3ZldLdUw?oc=5",
-            "source": "Curs De Guvernare",
-            "pubDate": "Wed, 02 Dec 2026 11:50:59 GMT",
-            "urgency": "low",
-            "local": true,
-            "lang": "ro"
           },
           {
             "title": "Harta noilor fabrici care se construiesc în România: 348 de proiecte de peste 20 de…",
@@ -878,6 +866,16 @@
             "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOY0ctcVg2Q2pyTFBXWnZxTHltU1Z1ZUY4SmtydzdmSWs1VFIyTG5xT1dxcVJ4cXdMbDJPdFVRTU9XYWY5SjRTNzN1d0libHByUmY4TGVfVXVvcGFyYnpUVU9wUnhkdGNOQmNIZnlGVjhQanBaWW91bC1NbDBaVnlnQVhXNk5GYzB5Y0FhWndIdUV6MFA0QmJIQ1Y5bFJ0SUZMSlBORENwREUxVlZxbmtIeWNNcnc2RndTUGNiR0NkSXdQT2liUVdmSkFfV1IxZnBnNnZOMHlURDlvZ3dTRUJSdEVRNk52bVRDRHlSbA?oc=5",
             "source": "Revista Progresiv",
             "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "ro"
+          },
+          {
+            "title": "Aproape 21 de miliarde de lei, investiții în fabrici noi și modernizări industriale în România. Ce proiecte sunt pregătite în Timiș și în vestul țării",
+            "titleEN": "Almost 21 billion lei, investments in new factories and industrial modernizations in Romania. What projects are being prepared in Timiș and in the west of the country",
+            "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQbmNKM3hQM09UNDg3aXEzLVJJVE42Mnh4cTRZT3lpSVl5WUpxWmpMaDdnUEp0Y1B6SlJpWERzeGw2OVlmTUxuckN6WURlMnROcmhlam04VFA5SS00UVdLZkNEZGlkZ0llUGEtNWVMbFhuUG9Xa25rMnpHdFlmcWNWSXhPNEg2R0t4NGc5U2RFb1otcXV2TGdvdmFfaUxndk1XUUxYbVhvMVl5WnZIc2hha3ZDUEtXOHJobFVuS1ppay1jczJkOHk2OVVVaHhVMGd1RU42NmtqeG9TaFZkSmxPbFNBMXo3alVIenVnY3hDNldwS1RkYndvNXd5MDYtbjlPLW5xZWp30gGGAkFVX3lxTFBuY0ozeFAzT1Q0ODdpcTMtUklUTjYyeHhxNFlPeWlJWXlZSnFaakxoN2dQSnRjUHpKUmlYRHN4bDY5WWZNTG5yQ3pZRGUydE5yaGVqbThUUDlJLTRRV0tmQ0RkaWRnSWVQYS01ZUxsWG5Qb1drbmsyekd0WWZxY1ZJeE80SDZHS3g0ZzlTZEVvWi1xdXZMZ292YV9pTGd2TVdRTFhtWG8xWXladkhzaGFrdkNQS1c4cmhsVW5LWmlrLWNzMmQ4eTY5VVVoeFUwZ3VFTjY2a2p4b1NoVmRKbE9sU0ExejdqVUh6dWdjeEM2V3BLVGRid281d3kwNi1uOU8tbnFlanc?oc=5",
+            "source": "Ziua de Vest",
+            "pubDate": "Sat, 14 Nov 2026 08:00:00 GMT",
             "urgency": "low",
             "local": true,
             "lang": "ro"
@@ -915,7 +913,7 @@
     },
     {
       "country": "Turkey",
-      "fetchedAt": "2026-12-08T19:10:23.876059+00:00",
+      "fetchedAt": "2026-12-09T21:53:00.510397+00:00",
       "highCount": 0,
       "feeds": {
         "competitor": [
@@ -961,18 +959,18 @@
             "local": false
           },
           {
-            "title": "Testing, Inspection and Certification study 2025",
-            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3Q5SThzb1FTYU13ellOUGtZOVVFTU9wY3M5d01vNTBWMFRSWVlQNW9TeHZ2ZUQtVkN6TVdvRTlSTktTbnZTcGpoWVpfanJPSnpROXhXb0xERzcwaEY3ZzljTU9vOG81SndYdHoxd0l0dkJzZjFZNG1nWXV2dGRmQVA4Qy1mNHNpQ0Radlg1YjU5VkpNU0NvS3NSZmVhcndHZ2U1YV93?oc=5",
-            "source": "EY",
-            "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT",
-            "urgency": "medium",
-            "local": false
-          },
-          {
             "title": "Global Sustainability Regulations Impacting the Food Industry",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdzR3NWQ4SjBtQVV2ckxydTQ5M3A0NHlKVDFMSVZ6Vk9OYTh3djNRelJLdjEwVGpROC1aRG4wbExfbnNIRlROTThyVGhCS01nMzJHVkxDMHVIMnp0TDczbWlWQnFVTW5lcWFrM3JldWVpaDZNbnpLREFJVDZnaVZ6WmQwUWRQWGpvdWljU1VkdnVjN0FEMC05NXE2clZTSzBVNENia0lLN1M?oc=5",
             "source": "FoodSafetyTech",
             "pubDate": "Tue, 12 Aug 2025 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "europe Sustainability Certification Market Size, Share,Trends, Growth Analysis Report, 2030",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMXNsN3N2UkpsR2xqNFdVb28yazE0b0E5NTRrMGRsMVRVd2Y5aW1nbXhXMVVscE1aSnd3czhiakNqbmQ4NU5sdHloVWRrMHd5d3phbGNTVEw3ZWVWZTZIc29Va19LWklXVnFINnZkbmpDQkhZdzlsTHVnaTBlU0dQaXJ5V1RybWdneW14TVpFMDJ5QVJ1Vi1ibWUwWlNGU0c5djBz?oc=5",
+            "source": "MarketsandMarkets",
+            "pubDate": "Wed, 19 Aug 2026 14:44:24 GMT",
             "urgency": "medium",
             "local": false
           },
@@ -1079,7 +1077,7 @@
     },
     {
       "country": "United Kingdom",
-      "fetchedAt": "2026-12-08T19:10:26.766041+00:00",
+      "fetchedAt": "2026-12-09T21:53:03.208465+00:00",
       "highCount": 1,
       "feeds": {
         "competitor": [],
@@ -1103,18 +1101,18 @@
             "local": false
           },
           {
-            "title": "Testing, Inspection and Certification study 2025",
-            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3Q5SThzb1FTYU13ellOUGtZOVVFTU9wY3M5d01vNTBWMFRSWVlQNW9TeHZ2ZUQtVkN6TVdvRTlSTktTbnZTcGpoWVpfanJPSnpROXhXb0xERzcwaEY3ZzljTU9vOG81SndYdHoxd0l0dkJzZjFZNG1nWXV2dGRmQVA4Qy1mNHNpQ0Radlg1YjU5VkpNU0NvS3NSZmVhcndHZ2U1YV93?oc=5",
-            "source": "EY",
-            "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT",
-            "urgency": "medium",
-            "local": false
-          },
-          {
             "title": "Global Sustainability Regulations Impacting the Food Industry",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdzR3NWQ4SjBtQVV2ckxydTQ5M3A0NHlKVDFMSVZ6Vk9OYTh3djNRelJLdjEwVGpROC1aRG4wbExfbnNIRlROTThyVGhCS01nMzJHVkxDMHVIMnp0TDczbWlWQnFVTW5lcWFrM3JldWVpaDZNbnpLREFJVDZnaVZ6WmQwUWRQWGpvdWljU1VkdnVjN0FEMC05NXE2clZTSzBVNENia0lLN1M?oc=5",
             "source": "FoodSafetyTech",
             "pubDate": "Tue, 12 Aug 2025 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "europe Sustainability Certification Market Size, Share,Trends, Growth Analysis Report, 2030",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMXNsN3N2UkpsR2xqNFdVb28yazE0b0E5NTRrMGRsMVRVd2Y5aW1nbXhXMVVscE1aSnd3czhiakNqbmQ4NU5sdHloVWRrMHd5d3phbGNTVEw3ZWVWZTZIc29Va19LWklXVnFINnZkbmpDQkhZdzlsTHVnaTBlU0dQaXJ5V1RybWdneW14TVpFMDJ5QVJ1Vi1ibWUwWlNGU0c5djBz?oc=5",
+            "source": "MarketsandMarkets",
+            "pubDate": "Wed, 19 Aug 2026 14:44:24 GMT",
             "urgency": "medium",
             "local": false
           },
@@ -1162,18 +1160,18 @@
             "local": false
           },
           {
-            "title": "Lab Tested Coffee: What the Claim Really Means",
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CSk5CUzcwdXBVa0pkbHRPamhHdE90b2ZPMGZwbVV0Rjk1RjE2SjU3YzdWNk5DZmRicGptbS1BdGZpc2hCZWtncnFUWHFzRVo1SkV1Q05JQUg1MFU0UEFlWjFNQVk?oc=5",
-            "source": "balancejournal.co",
-            "pubDate": "Sun, 26 Jul 2026 07:00:00 GMT",
-            "urgency": "low",
-            "local": false
-          },
-          {
             "title": "ILAC MRA: Meaning and the 2026 Global ACI Change",
             "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9qUnZra0ZocTA4UGVnMGRTYW90aERpSUI4NkduaGFqZ2szUWZ6REdiQk5wNWdVZmhfMXg5d1I4MzNMZThTZTFfZVhB?oc=5",
             "source": "CASRAI",
             "pubDate": "Sun, 22 Nov 2026 12:05:00 GMT",
+            "urgency": "low",
+            "local": false
+          },
+          {
+            "title": "Lab Tested Coffee: What the Claim Really Means",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CSk5CUzcwdXBVa0pkbHRPamhHdE90b2ZPMGZwbVV0Rjk1RjE2SjU3YzdWNk5DZmRicGptbS1BdGZpc2hCZWtncnFUWHFzRVo1SkV1Q05JQUg1MFU0UEFlWjFNQVk?oc=5",
+            "source": "balancejournal.co",
+            "pubDate": "Sun, 26 Jul 2026 07:00:00 GMT",
             "urgency": "low",
             "local": false
           }
@@ -1185,6 +1183,14 @@
             "source": "Innovation News Network",
             "pubDate": "Fri, 23 Jan 2026 08:00:00 GMT",
             "urgency": "high",
+            "local": false
+          },
+          {
+            "title": "UK nuclear jobs hit 100,000 for first time as Britain invests in energy security",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNekxxVmVLY09KSTVDUlpybFg3a3ZEWWN5bnJmNDcwd0FMVF9OR3VMc1h5UUZYTzN5SUQ2LUVuYzNYQUJQb1A5S0Nva2tZa3k0WmN1eEd1RFNSM21DVUpZLUpsdWRLUmRRTUdUMkh0LXlMN0tJekwyalFxM0FPR3dMYWVsVEVzVG42dmVlQWp2NWtKbXhvWHJwUW9WMXZWemtoWWQ0bw?oc=5",
+            "source": "Nuclear Industry Association",
+            "pubDate": "Tue, 15 Sep 2026 00:05:01 GMT",
+            "urgency": "medium",
             "local": false
           },
           {
@@ -1204,11 +1210,11 @@
             "local": false
           },
           {
-            "title": "UK nuclear jobs hit 100,000 for first time as Britain invests in energy security",
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNekxxVmVLY09KSTVDUlpybFg3a3ZEWWN5bnJmNDcwd0FMVF9OR3VMc1h5UUZYTzN5SUQ2LUVuYzNYQUJQb1A5S0Nva2tZa3k0WmN1eEd1RFNSM21DVUpZLUpsdWRLUmRRTUdUMkh0LXlMN0tJekwyalFxM0FPR3dMYWVsVEVzVG42dmVlQWp2NWtKbXhvWHJwUW9WMXZWemtoWWQ0bw?oc=5",
-            "source": "Nuclear Industry Association",
-            "pubDate": "Tue, 15 Sep 2026 00:05:01 GMT",
-            "urgency": "medium",
+            "title": "Nuclear Power in Ukraine",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSy1UN1pxekhzekRvTExTc0tJU0E3M241TURVNEIxcDQ4WkhNVEFCZkJXR0toa3pfTk1tQkdQT0pWNlVINjdZT0JzaWZNUGVOR0NEbFBZMExJZC1WRkVsTnhvcVdMNlRsdUc2TTRrUDFhMGlVd01zTjM0czlETU5tLTNUZHFQVGxueE9JSg?oc=5",
+            "source": "World Nuclear Association",
+            "pubDate": "Fri, 23 Oct 2026 07:00:00 GMT",
+            "urgency": "low",
             "local": false
           },
           {
@@ -1224,14 +1230,6 @@
             "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNHkzVTFnRXVCRXpGcmxZZi1NWDVVbTY4VnM5bUY3RzVERGhNZTdOTGR4WWhCWVhEZi1nbW4xQW1zNjh2alptOWRDZ3Rnc19uWWFiZjRNLUFqbkx0TUtVNktOUlpsV1FDZk40NkdiTU1NNDVucTFxWkRUdzBHWDBRY05sTjNXWXFkeEtJYUVfN1gxSVgxRjNZRlY4cXItQ0tJZjJYRDg1WE9sMkdIcURZ?oc=5",
             "source": "The Guardian",
             "pubDate": "Thu, 09 Apr 2026 07:00:00 GMT",
-            "urgency": "low",
-            "local": false
-          },
-          {
-            "title": "Nuclear Power in Ukraine",
-            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSy1UN1pxekhzekRvTExTc0tJU0E3M241TURVNEIxcDQ4WkhNVEFCZkJXR0toa3pfTk1tQkdQT0pWNlVINjdZT0JzaWZNUGVOR0NEbFBZMExJZC1WRkVsTnhvcVdMNlRsdUc2TTRrUDFhMGlVd01zTjM0czlETU5tLTNUZHFQVGxueE9JSg?oc=5",
-            "source": "World Nuclear Association",
-            "pubDate": "Fri, 23 Oct 2026 07:00:00 GMT",
             "urgency": "low",
             "local": false
           }
@@ -1300,7 +1298,7 @@
     },
     {
       "country": "France",
-      "fetchedAt": "2026-12-08T19:10:32.434166+00:00",
+      "fetchedAt": "2026-12-09T21:53:09.020836+00:00",
       "highCount": 0,
       "feeds": {
         "competitor": [
@@ -1368,11 +1366,31 @@
             "lang": "fr"
           },
           {
-            "title": "L'industrie du bois et du meuble est prête à adopter les tendances du marché.",
-            "titleEN": "The wood and furniture industry is ready to embrace market trends.",
-            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWGpGMjNyUV9mV3RWTWgxTjNhN0p1RWNPdHVVMEQtWXRyRWhUSlJwZ2RoYUJUTHB2cF9nNmZLZVh3LXBtWDFCZWxiQnBfcWxFQjlUd0ZCaDJONndYVlVFckxzOEp1WVFVLW5QM3BSOXA3MzBQRy1STHNMTmE2SVNzaElwSXRJdXpral9j?oc=5",
+            "title": "Routeurs Wi-Fi et Bluetooth : les nouvelles règles de certification FCC changent la donne aux États-Unis",
+            "titleEN": "Wi-Fi and Bluetooth routers: new FCC certification rules are a game-changer in the United States",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcXJwZFJOaUo3dVBvbEpFa0Z2OHl1RU5GVm1OQjdWWDAtb01KTmp4TUROVkNHTXBJaXhmWDFwQ3JOaWk4MUYxcGNISjBoOVNjbjlrY0tGLUsxNjFKY0dhX2QwSkVFMmdYUER6WE5qVG5mNGZIaWV4Vm51aUM1SzQ5SE96VmhsVTdlbWJtVGROTFVpdDRmclNlRUZvWmhTUUdKcnNOM294eHZGdTA?oc=5",
+            "source": "Planet Sans Fil",
+            "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT",
+            "urgency": "medium",
+            "local": true,
+            "lang": "fr"
+          },
+          {
+            "title": "Marché des géomembranes imperméables en PEHD à l'horizon 2035 : une demande soutenue par la réglementation - Actualités et statistiques",
+            "titleEN": "HDPE waterproof geomembranes market by 2035: demand supported by regulations - News and statistics",
+            "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNampIWVdJTC1wWlozZ2ZweEI4cXZMbWRxVVZ6dFJDYnRSYmhHa2pINGdEcWxIRVg0dUZrYUJMTGE2N19HelpSMFl1SF82OE41bFJqT1JvWXlQbzFVYWhCWFpoTEw3c04xbE15MmYxNkhUUlNmTUp2SDJoa3haZW41OUVoSFlyMEh4cHllS243cWpPNy1jVDMxYjF3YkFQX3EyeXZkVk0zS2hLQm1sRHFXX0lvblFteFpoOGtDazVyaGVKR1NMbDI1dUFqRkswaGxlRnMtTFotRkRHeXc?oc=5",
+            "source": "IndexBox",
+            "pubDate": "Wed, 09 Dec 2026 12:56:17 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "fr"
+          },
+          {
+            "title": "De nombreux produits bénéficient d'un droit de douane de 0 %, alors pourquoi est-il encore difficile pour les produits vietnamiens de pénétrer le marché des Émirats arabes unis ?",
+            "titleEN": "Many products enjoy 0% customs duty, so why is it still difficult for Vietnamese products to enter the UAE market?",
+            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaXRGeGMxZWItdm4zeFpqcTdUVmNIMXdkN3c0SVdNSXJjaVVyampWT1lzalJ0ekx4VnVmcUQ2dFl4WnZTWUJkUzZmODluX0dWazMtMHVZbW5CMFp1YUd5NmdDVDhiaS05bUV5VkFnZmVmY2tJOS1qNmVUN1JDU1JHYVNnOTdxdnhIYVRoX2RSOEIxYlNha09DQS1OSlQwY1V6M0RpNDBKakFPZw?oc=5",
             "source": "Vietnam.vn",
-            "pubDate": "Tue, 08 Dec 2026 10:35:19 GMT",
+            "pubDate": "Wed, 09 Dec 2026 07:52:06 GMT",
             "urgency": "low",
             "local": true,
             "lang": "fr"
@@ -1383,26 +1401,6 @@
             "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRExsZi1XUE5yXzBfLXh4bmpaZUIwdWtGb2dNM1FXX09YUG5hbHU4dk80bFhMMjdPSXNPMHZQcWgtVWNFb2NGVTVDQkNzaFVDbmZBVGtfRXhnMUZxWVp0RG9TQzRqc3ZrVWU0V0lWWERfV09RQlJFdjloZlctTG13dXlqUFBtSW9ORzBIN1R4R0RHcnFnWVdKREtXLTBuLVI0aWJJQW9FV1hlSjE0YzhtMzlXUGltaXNMOF9ORlhtbVcxM2x6YlVPbQ?oc=5",
             "source": "Direction générale des Entreprises",
             "pubDate": "Thu, 12 Mar 2026 07:00:00 GMT",
-            "urgency": "low",
-            "local": true,
-            "lang": "fr"
-          },
-          {
-            "title": "La nouvelle règle quantique française peut-elle positionner Algorand devant ses concurrents blockchain ?",
-            "titleEN": "Can the new French quantum rule position Algorand ahead of its blockchain competitors?",
-            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0emlsNHFhUU80WkFYN0V0RUU5SVVHWlZYdWdoNThaNlc1UDZyY0Nnd0h3eDkwbER6dm11UGtOLUJoLUpSX2w2cnNMaDNmR0xiRkdjSDJLc2MzU2lxbVZPX0VXS3ZLQ3U4OVVDQzc2VTFHVVZnQ1ZXaQ?oc=5",
-            "source": "BeInCrypto",
-            "pubDate": "Mon, 06 Jul 2026 07:00:00 GMT",
-            "urgency": "low",
-            "local": true,
-            "lang": "fr"
-          },
-          {
-            "title": "Critère environnemental et marché public : les impacts des lois Climat et Industrie verte",
-            "titleEN": "Environmental criteria and public procurement: the impacts of the Climate and Green Industry laws",
-            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOHU3bXA1dzlBOENkNEVxYTBFYk5iVmp0MFV4VmQ4T1BqN0hUSXRUY1NJOXhqaDhkd2RWME53RE1JaUF1YmRsSm5XTnBwOG05NFlTZDBPZGRCVGZ3RVE0WF8yR2ZvSDFPRU1JU3VHcDltT3N6UmRMcFJxS2RXM1VCcW5XUUpmajN1MDJIaTlBSUlQYnNiX0F5WFNuemxmcEpfYXBETVFGVnZWWG9ZSXpJelZ0a0tpTzVScXpCcklxaWZjTnFhS213eWd6ckpYNUU?oc=5",
-            "source": "Lefebvre Dalloz Compétences",
-            "pubDate": "Mon, 29 Dec 2025 08:00:00 GMT",
             "urgency": "low",
             "local": true,
             "lang": "fr"
@@ -1426,18 +1424,18 @@
             "local": false
           },
           {
-            "title": "Testing, Inspection and Certification study 2025",
-            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3Q5SThzb1FTYU13ellOUGtZOVVFTU9wY3M5d01vNTBWMFRSWVlQNW9TeHZ2ZUQtVkN6TVdvRTlSTktTbnZTcGpoWVpfanJPSnpROXhXb0xERzcwaEY3ZzljTU9vOG81SndYdHoxd0l0dkJzZjFZNG1nWXV2dGRmQVA4Qy1mNHNpQ0Radlg1YjU5VkpNU0NvS3NSZmVhcndHZ2U1YV93?oc=5",
-            "source": "EY",
-            "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT",
-            "urgency": "medium",
-            "local": false
-          },
-          {
             "title": "Global Sustainability Regulations Impacting the Food Industry",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdzR3NWQ4SjBtQVV2ckxydTQ5M3A0NHlKVDFMSVZ6Vk9OYTh3djNRelJLdjEwVGpROC1aRG4wbExfbnNIRlROTThyVGhCS01nMzJHVkxDMHVIMnp0TDczbWlWQnFVTW5lcWFrM3JldWVpaDZNbnpLREFJVDZnaVZ6WmQwUWRQWGpvdWljU1VkdnVjN0FEMC05NXE2clZTSzBVNENia0lLN1M?oc=5",
             "source": "FoodSafetyTech",
             "pubDate": "Tue, 12 Aug 2025 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "europe Sustainability Certification Market Size, Share,Trends, Growth Analysis Report, 2030",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMXNsN3N2UkpsR2xqNFdVb28yazE0b0E5NTRrMGRsMVRVd2Y5aW1nbXhXMVVscE1aSnd3czhiakNqbmQ4NU5sdHloVWRrMHd5d3phbGNTVEw3ZWVWZTZIc29Va19LWklXVnFINnZkbmpDQkhZdzlsTHVnaTBlU0dQaXJ5V1RybWdneW14TVpFMDJ5QVJ1Vi1ibWUwWlNGU0c5djBz?oc=5",
+            "source": "MarketsandMarkets",
+            "pubDate": "Wed, 19 Aug 2026 14:44:24 GMT",
             "urgency": "medium",
             "local": false
           },
@@ -1477,9 +1475,17 @@
             "local": false
           },
           {
+            "title": "SFC–HRMS: Application to the Detection of Drugs of Abuse in Oral Fluid",
+            "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQM1lRRnZmRE4xQkRSZTItRW4xX1dXTVRaQkN6blFLYUNpenJJQUU1TEVObVNoNUtDanJQS0xrbDFPSWlDdWtnNzNoNHo2eV9RZTJneHQ0SjJhaWJJOEtOQmYzYm5IMk5teTdndXBibHBQZjMteVFWb0xzOHVKYnFHeFRrd2J0U2lxcEpGWjJmTHdFcWRsaEp0QjZZYXVIclFmNEZrd3RUYU1VSGZNaUpmSjE1LXpGQi1SR2V1Tjk5OV8wZ0pVeTB4UGYwRmcwVE1aeUtpaU1NYmJWMjNuamlOWmY5ZXBjNEp1bWFtVndkRmxEUjdLSHJFaDRMVk1kWHlKQkwyUHFPLUpiNHI1ZE5VOHVn?oc=5",
+            "source": "Chromatography Online",
+            "pubDate": "Mon, 28 Sep 2026 07:00:00 GMT",
+            "urgency": "low",
+            "local": false
+          },
+          {
             "title": "Vilmorin-Mikado unveils new laboratories",
-            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWlY0LXhKWGdiLTlzQTZZeGdaM0x2MlNyVTRVWUIta205MEUxS3dFb282d0RoWGFiUmtZMVAxTnRnMS1UdmNMZ1AtdmpXY1pwVmRPdjJPTFJlbUcwOWlWNXpfTkVjU0VJaDQ4SlpWbFliQ1prM0NubWZNREF1R29OQWJGYmszN3FudFF1UE56VjM3aUUzT0h1QnZmOHRuVEk?oc=5",
-            "source": "FreshPlaza",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM1EtZm1lemw2ZmJlRTF0VUZuQS1LZ0xRdkZSNUtxblBES0FuYi1UbXR2RmJjTkhvR0pJSnVyZ3VDOVJrZENGOHJXcWFjVmZCMkQtLVJDNTJUaXFYeks3V2draTJDaXRTOTVoWUE0S1FzdWNKSW14alNMeDczaC1mSDI5LUhtZF9yeVRkaw?oc=5",
+            "source": "Hortidaily",
             "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT",
             "urgency": "low",
             "local": false
@@ -1491,17 +1497,19 @@
             "pubDate": "Wed, 03 Jun 2026 07:00:00 GMT",
             "urgency": "low",
             "local": false
-          },
-          {
-            "title": "SFC–HRMS: Application to the Detection of Drugs of Abuse in Oral Fluid",
-            "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQM1lRRnZmRE4xQkRSZTItRW4xX1dXTVRaQkN6blFLYUNpenJJQUU1TEVObVNoNUtDanJQS0xrbDFPSWlDdWtnNzNoNHo2eV9RZTJneHQ0SjJhaWJJOEtOQmYzYm5IMk5teTdndXBibHBQZjMteVFWb0xzOHVKYnFHeFRrd2J0U2lxcEpGWjJmTHdFcWRsaEp0QjZZYXVIclFmNEZrd3RUYU1VSGZNaUpmSjE1LXpGQi1SR2V1Tjk5OV8wZ0pVeTB4UGYwRmcwVE1aeUtpaU1NYmJWMjNuamlOWmY5ZXBjNEp1bWFtVndkRmxEUjdLSHJFaDRMVk1kWHlKQkwyUHFPLUpiNHI1ZE5VOHVn?oc=5",
-            "source": "LCGC International",
-            "pubDate": "Mon, 28 Sep 2026 07:00:00 GMT",
-            "urgency": "low",
-            "local": false
           }
         ],
         "investments": [
+          {
+            "title": "L’investissement passe de 50 à 75 millions d’euros : à Baule, le projet d’usine de production de légumineuses d’Intact prend une ampleur inédite",
+            "titleEN": "The investment increases from 50 to 75 million euros: in Baule, the Intact pulse production plant project takes on an unprecedented scale",
+            "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxONUhxMmVCX3V3MkpNZGlQTzFwUElIeFlDY25nbmgxS3FtbzVibUVGbHZRMi0zOHZFdURZME81aHVwMGpPVXJaRldSQzRSOVJNcXhGVUxrRWdjUExYeDFLWnNiNWpwdnlrYXZab3BYSy00TVVjSTRhVGs1ZW1SbUlGVnRxMFRnX0lZWnNBZGRpbk54R3hwTHQ5OEF5b01JOERHbEpJSDhBNnZ3OGtmc0o5Y3pEc0MtM2djdERpZGJNOERhOWhad0tyOXYwb3dTbVNqclFsMkNZUEJQbk8wVlpHRWllb2Jlc2gyZGYxYUlHM3BmYS1IWENUVlBHUVlISWJ6Snd1Rm1DX2xneUdRek01bVo2eDZCb3N4YXdpWE85R0NZWkxzcFdWbWNURlg3SkVrWU1YSFJ4YUZqMHF0cFdCbjliWThYUzQ4MGtVUjZEVjBIVTQ?oc=5",
+            "source": "L'Usine Nouvelle",
+            "pubDate": "Sun, 26 Jul 2026 07:00:00 GMT",
+            "urgency": "medium",
+            "local": true,
+            "lang": "fr"
+          },
           {
             "title": "Industrie – Gros projet d’investissement des Salins du Midi à l‘usine de Dax",
             "titleEN": "Industry – Major investment project from Salins du Midi to the Dax factory",
@@ -1513,14 +1521,12 @@
             "lang": "fr"
           },
           {
-            "title": "Hauts-de-France : ces grands projets d’investissement qui marqueront l’année 2026",
-            "titleEN": "Hauts-de-France: these major investment projects which will mark the year 2026",
-            "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOERYdGdHU0dUa0ZVTkd6Vm9DcHR6dUFNVWtwWXhXVTJOUl82aE5IQmEwUVQwWkl0cF8wcXhrVnhnZ285NFBlSVlldWVNU2pwV05uT0ZYbmwyTDkzRDFxck1vR3NobGVQQWtwTXY3LWwzS282ZmFsWUlqaTBIeXRycldkUlY1UnRrd1BGR2NDTHltR0g4NXZ2ZTR3ejM4SDA5QUlFblE3eFc2QVVsVVhUOThhQkozV3hCSmZpVDY4YVQxV29uNkVTZ3VGR1lKQQ?oc=5",
-            "source": "Le Journal des Entreprises",
-            "pubDate": "Wed, 07 Jan 2026 08:00:00 GMT",
-            "urgency": "medium",
-            "local": true,
-            "lang": "fr"
+            "title": "France’s EDF Projects Steady Nuclear Output For 2026-2027 After Six-year High in 2025",
+            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ1BGb0RRcTVUT28wSEhibG1FLWxzSS1YTlVlSmZuWXk2WVIyalBLRDh5TTRGSFB5aENYX0d1QVFBaDBXemY3T0JrYmoyclQ0VTRjMURYZFg2V1plZU9TQTRlLVN1RUJ6bUYzeGhiS0ZLc01aNHA4d2lQX281MzdxTzI4WFZUQW5zQ0VHQ2owYnBxUnozem54RlBxZjZjRHY5T3dPZlZvNkI5SEZYZ1cwYjMxOFhjMmIxUGc?oc=5",
+            "source": "NucNet",
+            "pubDate": "Mon, 23 Feb 2026 08:00:00 GMT",
+            "urgency": "low",
+            "local": false
           },
           {
             "title": "French regulator approves extending lifespan of 20 nuclear reactors to 50 years",
@@ -1562,16 +1568,6 @@
             "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQR2EyQjMzZ0tidW1KbzRuNEpIYTliTVUydVh0R2VKaGszQS1kU29BRGxfN3RaTUJvYU9MZTYzRkttcUF4VFhELW9lUFp3OFhTUktpbjR2Mk1iQ1ZTVnF6OUU3TWkyZ2wzY1o2RkpaUlRVQWxvc2I3Q0FwYkYtY2cwdmJxcktUcmUzMWZSSHhkSVhyVWdzWmdXenB2U0ZCUXpIeFRRdEpBY21qUmdlb0xuQTFiX1R2cGQzUnZycmU5c0tTd3VSWkRsMGx0T2tfOXZ6SUlxNG9kN3pYeEFYNC1tQ3dGb0lFaVNPb2xtQVBHbnd5REFJZWl4SVNxei1KS2FUTWgwMzZEd2t3aGVu?oc=5",
             "source": "Bpifrance | Presse",
             "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT",
-            "urgency": "low",
-            "local": true,
-            "lang": "fr"
-          },
-          {
-            "title": "Usines de batteries, datacenters, sites chimiques... Où en sont les projets industriels «Choose France»",
-            "titleEN": "Battery factories, data centers, chemical sites... Where are the “Choose France” industrial projects?",
-            "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOb1JmenJEMnFhMzBEcU0yRTZPaXJVN1BxNmVoUVpsWG5RVmJ4SjB1N1Y4UDJ2Sm1JZXg2bE16WlRTVzJDRGtoQnNCLUZveWRTOFEzSGNvZHlnOWVTbG5GWmRKaTE2V0dtTjBobjl4NVprRmZYaGE3em84ajZoQ1NmckZ3SHB2b2lPX1FzY2stREM0aFBDajFUdGxPemxGbnpJQnpONzVpTDktcG4tLXQ5R0lIT3JYbDJwLTNCaWhWeDVCOUowU1Y5N1lPdHJDdDRFZUNkaERWWG1jblgtVjhCaURDa0ZvX05vWi1YRlFKYy0xaW9xZFdlWVVxUzVUVGNSSG9BRUg4Q242NTg?oc=5",
-            "source": "L'Usine Nouvelle",
-            "pubDate": "Thu, 28 May 2026 07:00:00 GMT",
             "urgency": "low",
             "local": true,
             "lang": "fr"
@@ -1641,7 +1637,7 @@
     },
     {
       "country": "Belgium",
-      "fetchedAt": "2026-12-08T19:10:46.497926+00:00",
+      "fetchedAt": "2026-12-09T21:53:35.403325+00:00",
       "highCount": 0,
       "feeds": {
         "competitor": [
@@ -1709,6 +1705,26 @@
             "lang": "fr"
           },
           {
+            "title": "Marché des géomembranes imperméables en PEHD à l'horizon 2035 : une demande soutenue par la réglementation - Actualités et statistiques",
+            "titleEN": "HDPE waterproof geomembranes market by 2035: demand supported by regulations - News and statistics",
+            "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNampIWVdJTC1wWlozZ2ZweEI4cXZMbWRxVVZ6dFJDYnRSYmhHa2pINGdEcWxIRVg0dUZrYUJMTGE2N19HelpSMFl1SF82OE41bFJqT1JvWXlQbzFVYWhCWFpoTEw3c04xbE15MmYxNkhUUlNmTUp2SDJoa3haZW41OUVoSFlyMEh4cHllS243cWpPNy1jVDMxYjF3YkFQX3EyeXZkVk0zS2hLQm1sRHFXX0lvblFteFpoOGtDazVyaGVKR1NMbDI1dUFqRkswaGxlRnMtTFotRkRHeXc?oc=5",
+            "source": "IndexBox",
+            "pubDate": "Wed, 09 Dec 2026 12:56:17 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "fr"
+          },
+          {
+            "title": "De nombreux produits bénéficient d'un droit de douane de 0 %, alors pourquoi est-il encore difficile pour les produits vietnamiens de pénétrer le marché des Émirats arabes unis ?",
+            "titleEN": "Many products enjoy 0% customs duty, so why is it still difficult for Vietnamese products to enter the UAE market?",
+            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaXRGeGMxZWItdm4zeFpqcTdUVmNIMXdkN3c0SVdNSXJjaVVyampWT1lzalJ0ekx4VnVmcUQ2dFl4WnZTWUJkUzZmODluX0dWazMtMHVZbW5CMFp1YUd5NmdDVDhiaS05bUV5VkFnZmVmY2tJOS1qNmVUN1JDU1JHYVNnOTdxdnhIYVRoX2RSOEIxYlNha09DQS1OSlQwY1V6M0RpNDBKakFPZw?oc=5",
+            "source": "Vietnam.vn",
+            "pubDate": "Wed, 09 Dec 2026 07:52:06 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "fr"
+          },
+          {
             "title": "L'industrie du bois et du meuble est prête à adopter les tendances du marché.",
             "titleEN": "The wood and furniture industry is ready to embrace market trends.",
             "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWGpGMjNyUV9mV3RWTWgxTjNhN0p1RWNPdHVVMEQtWXRyRWhUSlJwZ2RoYUJUTHB2cF9nNmZLZVh3LXBtWDFCZWxiQnBfcWxFQjlUd0ZCaDJONndYVlVFckxzOEp1WVFVLW5QM3BSOXA3MzBQRy1STHNMTmE2SVNzaElwSXRJdXpral9j?oc=5",
@@ -1724,26 +1740,6 @@
             "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRExsZi1XUE5yXzBfLXh4bmpaZUIwdWtGb2dNM1FXX09YUG5hbHU4dk80bFhMMjdPSXNPMHZQcWgtVWNFb2NGVTVDQkNzaFVDbmZBVGtfRXhnMUZxWVp0RG9TQzRqc3ZrVWU0V0lWWERfV09RQlJFdjloZlctTG13dXlqUFBtSW9ORzBIN1R4R0RHcnFnWVdKREtXLTBuLVI0aWJJQW9FV1hlSjE0YzhtMzlXUGltaXNMOF9ORlhtbVcxM2x6YlVPbQ?oc=5",
             "source": "Direction générale des Entreprises",
             "pubDate": "Thu, 12 Mar 2026 07:00:00 GMT",
-            "urgency": "low",
-            "local": true,
-            "lang": "fr"
-          },
-          {
-            "title": "Critère environnemental et marché public : les impacts des lois Climat et Industrie verte",
-            "titleEN": "Environmental criteria and public procurement: the impacts of the Climate and Green Industry laws",
-            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOHU3bXA1dzlBOENkNEVxYTBFYk5iVmp0MFV4VmQ4T1BqN0hUSXRUY1NJOXhqaDhkd2RWME53RE1JaUF1YmRsSm5XTnBwOG05NFlTZDBPZGRCVGZ3RVE0WF8yR2ZvSDFPRU1JU3VHcDltT3N6UmRMcFJxS2RXM1VCcW5XUUpmajN1MDJIaTlBSUlQYnNiX0F5WFNuemxmcEpfYXBETVFGVnZWWG9ZSXpJelZ0a0tpTzVScXpCcklxaWZjTnFhS213eWd6ckpYNUU?oc=5",
-            "source": "Lefebvre Dalloz Compétences",
-            "pubDate": "Mon, 29 Dec 2025 08:00:00 GMT",
-            "urgency": "low",
-            "local": true,
-            "lang": "fr"
-          },
-          {
-            "title": "CEE Pompe à chaleur : nouvel agrément à partir du 1er septembre 2026",
-            "titleEN": "CEE Heat pump: new approval from September 1, 2026",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZbUJsVU1UVGlEaUh0b2JDVUxOdEZmUWkwS0VKYlR3RWVBWGE5MTNZWjZYX05ITFNUU25Cc1RXVzJZbjJkYTR6YUVlWm5ZUFF1ekMxLUxwdFdsQ0ZoblRueGZ0X2lheUxiYWlHTWhR?oc=5",
-            "source": "Hellio",
-            "pubDate": "Thu, 09 Jul 2026 07:00:00 GMT",
             "urgency": "low",
             "local": true,
             "lang": "fr"
@@ -1767,18 +1763,18 @@
             "local": false
           },
           {
-            "title": "Testing, Inspection and Certification study 2025",
-            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3Q5SThzb1FTYU13ellOUGtZOVVFTU9wY3M5d01vNTBWMFRSWVlQNW9TeHZ2ZUQtVkN6TVdvRTlSTktTbnZTcGpoWVpfanJPSnpROXhXb0xERzcwaEY3ZzljTU9vOG81SndYdHoxd0l0dkJzZjFZNG1nWXV2dGRmQVA4Qy1mNHNpQ0Radlg1YjU5VkpNU0NvS3NSZmVhcndHZ2U1YV93?oc=5",
-            "source": "EY",
-            "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT",
-            "urgency": "medium",
-            "local": false
-          },
-          {
             "title": "Global Sustainability Regulations Impacting the Food Industry",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdzR3NWQ4SjBtQVV2ckxydTQ5M3A0NHlKVDFMSVZ6Vk9OYTh3djNRelJLdjEwVGpROC1aRG4wbExfbnNIRlROTThyVGhCS01nMzJHVkxDMHVIMnp0TDczbWlWQnFVTW5lcWFrM3JldWVpaDZNbnpLREFJVDZnaVZ6WmQwUWRQWGpvdWljU1VkdnVjN0FEMC05NXE2clZTSzBVNENia0lLN1M?oc=5",
             "source": "FoodSafetyTech",
             "pubDate": "Tue, 12 Aug 2025 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "europe Sustainability Certification Market Size, Share,Trends, Growth Analysis Report, 2030",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMXNsN3N2UkpsR2xqNFdVb28yazE0b0E5NTRrMGRsMVRVd2Y5aW1nbXhXMVVscE1aSnd3czhiakNqbmQ4NU5sdHloVWRrMHd5d3phbGNTVEw3ZWVWZTZIc29Va19LWklXVnFINnZkbmpDQkhZdzlsTHVnaTBlU0dQaXJ5V1RybWdneW14TVpFMDJ5QVJ1Vi1ibWUwWlNGU0c5djBz?oc=5",
+            "source": "MarketsandMarkets",
+            "pubDate": "Wed, 19 Aug 2026 14:44:24 GMT",
             "urgency": "medium",
             "local": false
           },
@@ -1812,11 +1808,21 @@
         ],
         "investments": [
           {
-            "title": "Ethiopie | Investissement : Dangote redimensionne son projet d’usine d’engrais",
-            "titleEN": "Ethiopia | Investment: Dangote resizes its fertilizer factory project",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQckZDV1Zid0xIYlN2dThSaXZPTzZ1UnBERThGLWRHTE9LRmxDQUJtNl9xTUlYd21WRE8xRWVvWURyNVVvR0o0NTlfTmZTeHFRd01iNE9jSzA1STcwQVBUT1RFblRIWElPZ0wtZm9URHhmT3FUTFBNN19JQU1jMWZPNG5UQlVyRHB3dS10Vzc2RS1HTC1JQmgxag?oc=5",
-            "source": "Afrimag",
-            "pubDate": "Mon, 18 May 2026 07:00:00 GMT",
+            "title": "L’investissement passe de 50 à 75 millions d’euros : à Baule, le projet d’usine de production de légumineuses d’Intact prend une ampleur inédite",
+            "titleEN": "The investment increases from 50 to 75 million euros: in Baule, the Intact pulse production plant project takes on an unprecedented scale",
+            "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxONUhxMmVCX3V3MkpNZGlQTzFwUElIeFlDY25nbmgxS3FtbzVibUVGbHZRMi0zOHZFdURZME81aHVwMGpPVXJaRldSQzRSOVJNcXhGVUxrRWdjUExYeDFLWnNiNWpwdnlrYXZab3BYSy00TVVjSTRhVGs1ZW1SbUlGVnRxMFRnX0lZWnNBZGRpbk54R3hwTHQ5OEF5b01JOERHbEpJSDhBNnZ3OGtmc0o5Y3pEc0MtM2djdERpZGJNOERhOWhad0tyOXYwb3dTbVNqclFsMkNZUEJQbk8wVlpHRWllb2Jlc2gyZGYxYUlHM3BmYS1IWENUVlBHUVlISWJ6Snd1Rm1DX2xneUdRek01bVo2eDZCb3N4YXdpWE85R0NZWkxzcFdWbWNURlg3SkVrWU1YSFJ4YUZqMHF0cFdCbjliWThYUzQ4MGtVUjZEVjBIVTQ?oc=5",
+            "source": "L'Usine Nouvelle",
+            "pubDate": "Sun, 26 Jul 2026 07:00:00 GMT",
+            "urgency": "medium",
+            "local": true,
+            "lang": "fr"
+          },
+          {
+            "title": "Industrie – Gros projet d’investissement des Salins du Midi à l‘usine de Dax",
+            "titleEN": "Industry – Major investment project from Salins du Midi to the Dax factory",
+            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeTk1NGx0SkFpSDdUUC1Sa0hhVzJITzJCMmgtTm1XZ2d1Tm9iaks0ZHlJNm5SOXNUYmtxUkY0ZFY4SVQ0cnFWVHZhNlFXVGk2WTZUTEZFd3FXYldfMlZXdUN5ajhpUVZINDUyakwxSDJLLUdabzJRdVVySzN4dXBVTnhsdXJzbmV1RkZrUGxDWjNXb2VENy04bnYxbXRmeURyODNhQVZFQXJZRmpMUWZZM3FDX3pLV0gtbzFZ?oc=5",
+            "source": "Les Annonces Landaises",
+            "pubDate": "Sat, 01 Aug 2026 07:00:00 GMT",
             "urgency": "medium",
             "local": true,
             "lang": "fr"
@@ -1850,21 +1856,11 @@
             "lang": "fr"
           },
           {
-            "title": "Usines de batteries, datacenters, sites chimiques... Où en sont les projets industriels «Choose France»",
-            "titleEN": "Battery factories, data centers, chemical sites... Where are the “Choose France” industrial projects?",
-            "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOb1JmenJEMnFhMzBEcU0yRTZPaXJVN1BxNmVoUVpsWG5RVmJ4SjB1N1Y4UDJ2Sm1JZXg2bE16WlRTVzJDRGtoQnNCLUZveWRTOFEzSGNvZHlnOWVTbG5GWmRKaTE2V0dtTjBobjl4NVprRmZYaGE3em84ajZoQ1NmckZ3SHB2b2lPX1FzY2stREM0aFBDajFUdGxPemxGbnpJQnpONzVpTDktcG4tLXQ5R0lIT3JYbDJwLTNCaWhWeDVCOUowU1Y5N1lPdHJDdDRFZUNkaERWWG1jblgtVjhCaURDa0ZvX05vWi1YRlFKYy0xaW9xZFdlWVVxUzVUVGNSSG9BRUg4Q242NTg?oc=5",
-            "source": "L'Usine Nouvelle",
-            "pubDate": "Thu, 28 May 2026 07:00:00 GMT",
-            "urgency": "low",
-            "local": true,
-            "lang": "fr"
-          },
-          {
-            "title": "Égypte : un projet industriel chinois de 550 millions $ va générer 1600 emplois",
-            "titleEN": "Egypt: a $550 million Chinese industrial project will generate 1,600 jobs",
-            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ1h6LUZoNnlBOERzNW9oTzNPb3RZZEUtOUVCblFmcWs2OWRVREdmQ1ZPQ3hFb1JrOEptcWpGUVVZcE9yYVFVOU9zeGxEd21kNVBuY2N0RXppeWNsT1hjMEhzSm9ieGJmUm1FVWl6MDU1QUx4cnNFM0JYanFiNzNaRndqNFZTaG1ZWm1oWXdwc3Q5bVVRY1NGNzZPY3VBSkFUcHZNOHF0UlB1VmJFVEw1Y1plUnhiNEdSc2tEVk5lQW1oY0RTdTdOZnk0NVJ6OEM0aXN2VA?oc=5",
-            "source": "AGENCE ECOFIN",
-            "pubDate": "Thu, 11 Jun 2026 07:00:00 GMT",
+            "title": "Le projet de GNL de Marinvest Energy présenté à des investisseurs à Toronto",
+            "titleEN": "Marinvest Energy LNG project presented to investors in Toronto",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcVQxVGNfU19nemYzRVRsNnRHa3E1SS1LUDVCdFdJekhMaWVwS1l3ZzlGekhiOUVTcVpsOGtsWnhyQ2U2TmtRajdzaGZBTEZ4WkNtWUlvYVRWUk5WRldha3pScFRjOFRtbWpud0dycGs4Q0pJOU5fWGYtbXhsVnE3ci1ER1I0Z1FkOFRmdzhpd0E2YmptWFZsOWhDcEVPaF9QbkUwaDl5Y2ExanRmQVJ4dFlhZEp5OGM?oc=5",
+            "source": "Le Devoir",
+            "pubDate": "Mon, 14 Sep 2026 07:00:00 GMT",
             "urgency": "low",
             "local": true,
             "lang": "fr"
@@ -1900,14 +1896,14 @@
       },
       "macro": {
         "gdp": {
-          "value": 0.98,
+          "value": 0.28,
           "year": "2025",
-          "source": "World Bank"
+          "source": "World Bank (NY.GDP.PCAP.KD.ZG)"
         },
         "inflation": {
-          "value": 2.47,
+          "value": 2.56,
           "year": "2025",
-          "source": "World Bank"
+          "source": "World Bank (NY.GDP.DEFL.KD.ZG)"
         },
         "interestRate": {
           "bank": "ECB",
@@ -1918,7 +1914,7 @@
     },
     {
       "country": "Italy",
-      "fetchedAt": "2026-12-08T19:10:54.738046+00:00",
+      "fetchedAt": "2026-12-09T21:53:41.530454+00:00",
       "highCount": 0,
       "feeds": {
         "competitor": [
@@ -1928,6 +1924,16 @@
             "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSVhXRDNmNkxuU2t3YlVZMzJSSVRMUnVVRzBTV2xndlhodG0zZ19HaTJySTZPN0twbGlmU29VQkVxcV92eVBPQmo0ZnhLc3BieDYwQXA4ODl3SWdEV0FwcGhOaml5Vk5lQkhWTzFHOXdkN3o0cmVGVVluaE9UQ2thdlJoN2tyMUhLZW9Zb3pkb3NNUQ?oc=5",
             "source": "Unite.AI",
             "pubDate": "Tue, 01 Dec 2026 20:43:03 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "it"
+          },
+          {
+            "title": "Accreditamento SECO per tipo: Laboratorio di prova STS",
+            "titleEN": "SECO accreditation by type: STS testing laboratory",
+            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51VUVYLTB2R0hHR0xEbFB0Q0NEZGtLa3ZRSGt5X2h1NkhPUmt5b04xdmVJWUxOWHYwYVE1MFRDYmFzRWhYUUlSTFctTURoTFpsaTBaVjRQeVFKWF9vbDNRQ1NaZXZiNFFUTUIwTEFNQkdmSlJHVGNBbldmM3NjUQ?oc=5",
+            "source": "Staatssekretariat für Wirtschaft SECO",
+            "pubDate": "Tue, 09 Jun 2026 10:52:17 GMT",
             "urgency": "low",
             "local": true,
             "lang": "it"
@@ -1961,20 +1967,20 @@
             "urgency": "low",
             "local": true,
             "lang": "it"
-          },
-          {
-            "title": "Lodi, Sal conferma l’eccellenza del laboratorio analisi",
-            "titleEN": "Lodi, Sal confirms the excellence of the analysis laboratory",
-            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZVUlaTXVzSDF6bW1PMm1RQzZGV1ZoVU1vSzZ4cm12cHI5X25hV3NsSWdXUXFNSEF5UVRjQWtjY2RnMjlscE9hRVhYeEpQUFV1RVhNS3luXzRmSlR3dk9FcU8teXNCSnRJckEtbjN0NURDckNTMmtVbw?oc=5",
-            "source": "Il Giorno",
-            "pubDate": "Fri, 24 Jan 2025 08:00:00 GMT",
-            "urgency": "low",
-            "local": true,
-            "lang": "it"
           }
         ],
         "ma": [],
         "market": [
+          {
+            "title": "Mercato globale degli analizzatori di cloriti: Dimensioni, Tendenze e Previsioni fino al 2035",
+            "titleEN": "Global Chlorite Analyzers Market: Size, Trends and Forecast to 2035",
+            "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOaF9lU1FsdVdtRGpORFI2dGRHNF9jU3cwSG9nbGZFVWw4elg3dEs0ZlBPNUtjMzQ2VGdSeTJvc0JpRFRCTXI0cm5WcDBsb0dxX0sxSlVOQmtDR3gza1h0NVdWQnpfUUU0OEV2WXFFMl9nV1JoN1F3ZXpoNV9CX2gzYzN4eTJnQzAwLVlodUlqSGJ4elNHX2RXN0o5bS1vT1MwTTlTSFlNU1dvRV9XdHdKQWJHU2UyT0pxMHB4M3NHU1ktTVUwWmtBdzBZODR3RWM1TTZlU2tESkR6RnNRMHZ4ZEJrNFZKUi1uc29teEZPeExGSXJPeENyZA?oc=5",
+            "source": "IndexBox",
+            "pubDate": "Wed, 09 Dec 2026 11:06:12 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "it"
+          },
           {
             "title": "EU ETS, nuove regole sul carbonio: più investimenti e nuovi obblighi per le imprese",
             "titleEN": "EU ETS, new rules on carbon: more investments and new obligations for businesses",
@@ -1996,31 +2002,21 @@
             "lang": "it"
           },
           {
+            "title": "Ccus e CO2 utilization: mercato da 69 miliardi entro 2036",
+            "titleEN": "Ccus and CO2 utilization: 69 billion market by 2036",
+            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2QVNYdi1taUlGS21SMHM3dW1EeGduVjViSzNESXZ2eWs3VGY1U3publVtX29aTDNnbnNrUWNFOGhOR1FuZXI1clpSQXpySzBNUnZhWVYzQmFaaXZNd0J0OUNGUjJpdWZya3ZlTFFWV3VyS2RmNmE4?oc=5",
+            "source": "GreenPlanner Magazine",
+            "pubDate": "Thu, 21 May 2026 07:00:00 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "it"
+          },
+          {
             "title": "Certificazioni EMAS, Ecolabel, Made Green in Italy: un convegno sulla nuova normativa europea in tema di Ecodesign e “Green Claims”",
             "titleEN": "EMAS, Ecolabel, Made Green in Italy certifications: a conference on the new European legislation on Ecodesign and \"Green Claims\"",
             "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOV19QdkVwVnlleTJUTWc5Z0lLalQ5V3lwdUM2bGRFLXpYclhBQlVGT0NrN0dJZGJ6QWFnZHRlelU2eHJHUWdQdzRVWl9oa3BkSTB0UHZRa3ZMQkVja2FiQXlobF9WX0tvSkZHcjJ1QUVtdWF0RGFXQWc1bmszWGFfNkRCampYdmNSbm96dkwzNUx3SFd3TFpoOHNoWVg5c1puMlhYSkZjSWZZaGlTZGVKSlVwbnRnM1JmbWpkdHZtckVMVjFpQ0sxMFdBT3NZa0Z0cUhTQXNRU2xpcUpoVGhoVFluOGJaVy1xa2ZRemRSU3A?oc=5",
             "source": "Ministero dell'Ambiente e della Sicurezza energetica",
             "pubDate": "Mon, 26 May 2025 18:04:40 GMT",
-            "urgency": "low",
-            "local": true,
-            "lang": "it"
-          },
-          {
-            "title": "Regolamento Macchine: nuova normativa UE per l’Industria 4.0 e la sicurezza intelligente",
-            "titleEN": "Machinery Regulation: new EU regulation for Industry 4.0 and intelligent safety",
-            "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdk1hV1dYZVp1WGhHcEtoUWtGVnZVREg0b2pmYzdvcF9tY2VsNHREM0JwbkRDMk1rMmxUZldDbXUxcENSTnp6OWt5MGFrbmllRHFfTWV0ZHNqMDJZR0N2QUNhazVNMi0zX3UwWGFfblU5R0Vsd1BIN0hZb19fZGkwYTFrYTQxYWJvalBiOVRmaldJc1VobzE4VFlWTGg1ZXdKRl81ZTZvRG5zZWp6bWFsNm9OVUo1RGcxTm1GTm11bklQWFNOVWc?oc=5",
-            "source": "Leyton",
-            "pubDate": "Tue, 29 Jul 2025 07:00:00 GMT",
-            "urgency": "low",
-            "local": true,
-            "lang": "it"
-          },
-          {
-            "title": "Crediti di carbonio: pubblicato il regolamento per il mercato volontario interno all’Unione Europea",
-            "titleEN": "Carbon credits: the regulation for the voluntary market within the European Union has been published",
-            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVHhqUmJySE9sNFJJQjMxRXBONkpCX1N1OTZmMEwtWHU2WjNVRUpnRjB1SlQzbkhyMy03T3JUTXlWMTlDcDd4bXUwT0RXdU81VGdsMnVxQjMyS2dLTkJMVTZZTHU5aVgtOG0tTEZNb1pTLUZfalZTVXFENnNoS0hlb280UDJpeEpVd2lUOVhn?oc=5",
-            "source": "EconomiaCircolare.com",
-            "pubDate": "Wed, 03 Dec 2025 08:00:00 GMT",
             "urgency": "low",
             "local": true,
             "lang": "it"
@@ -2044,18 +2040,18 @@
             "local": false
           },
           {
-            "title": "Testing, Inspection and Certification study 2025",
-            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3Q5SThzb1FTYU13ellOUGtZOVVFTU9wY3M5d01vNTBWMFRSWVlQNW9TeHZ2ZUQtVkN6TVdvRTlSTktTbnZTcGpoWVpfanJPSnpROXhXb0xERzcwaEY3ZzljTU9vOG81SndYdHoxd0l0dkJzZjFZNG1nWXV2dGRmQVA4Qy1mNHNpQ0Radlg1YjU5VkpNU0NvS3NSZmVhcndHZ2U1YV93?oc=5",
-            "source": "EY",
-            "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT",
-            "urgency": "medium",
-            "local": false
-          },
-          {
             "title": "Global Sustainability Regulations Impacting the Food Industry",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdzR3NWQ4SjBtQVV2ckxydTQ5M3A0NHlKVDFMSVZ6Vk9OYTh3djNRelJLdjEwVGpROC1aRG4wbExfbnNIRlROTThyVGhCS01nMzJHVkxDMHVIMnp0TDczbWlWQnFVTW5lcWFrM3JldWVpaDZNbnpLREFJVDZnaVZ6WmQwUWRQWGpvdWljU1VkdnVjN0FEMC05NXE2clZTSzBVNENia0lLN1M?oc=5",
             "source": "FoodSafetyTech",
             "pubDate": "Tue, 12 Aug 2025 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "europe Sustainability Certification Market Size, Share,Trends, Growth Analysis Report, 2030",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMXNsN3N2UkpsR2xqNFdVb28yazE0b0E5NTRrMGRsMVRVd2Y5aW1nbXhXMVVscE1aSnd3czhiakNqbmQ4NU5sdHloVWRrMHd5d3phbGNTVEw3ZWVWZTZIc29Va19LWklXVnFINnZkbmpDQkhZdzlsTHVnaTBlU0dQaXJ5V1RybWdneW14TVpFMDJ5QVJ1Vi1ibWUwWlNGU0c5djBz?oc=5",
+            "source": "MarketsandMarkets",
+            "pubDate": "Wed, 19 Aug 2026 14:44:24 GMT",
             "urgency": "medium",
             "local": false
           },
@@ -2091,6 +2087,14 @@
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVFZ2SzRqNTZhOUltOUREbDcwMThjb1hBOE9feWRLaEJyU05EdTZKQUJabUYwWUxyaHlkMnhBRzU0bG91bV9DaWpHeEpvVENpZUVBQ245TkVYMlFuS3BnTUJjNjktRXl2Z1dER3JIejZCOE1rS29qMmxfTnBCWlp1akM0anVTNWRTd285TnhMSEstWjVYRm5YdHpBcUNkaXRZSkRRalNEdVg?oc=5",
             "source": "www.greatitalianfoodtrade.it",
             "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
+            "urgency": "low",
+            "local": false
+          },
+          {
+            "title": "European Solar Test Installation",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFF4eV9OdS1Tel9fRi1KV01tcXRWNWlkenkyY1BBRzdlVm5XTVhVNE41NFcwYjBmS01YZUJ3S3MtVWx0Z2hqc0VsMDdsRmdHLThTYkdYUFIxa2lqNGMwanR6SUtWdXVWLUoxdF9teXcxNTBFVE1FR1gwMlREUDAxa1hZSG5abldtVVROYjl3Z0hJcGQxMXNZNWxvcm93b0duclpzVw?oc=5",
+            "source": "EU Science Hub",
+            "pubDate": "Tue, 18 Aug 2026 14:57:48 GMT",
             "urgency": "low",
             "local": false
           }
@@ -2201,22 +2205,12 @@
             "local": false
           },
           {
-            "title": "Rewiring Sustainability: Driving a Greener Future in Hi-tech",
-            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWnlRcWpsNDJFN2lPcnhhMnM4SF85SVZsblFOeGEwcWRqdDNkaE54Z0xYTF91clZFNC1SMG9oWV9vMW4xcnpFc3VYOXlCdGpXSExzbFRLVGVMeUF1SXJUSElCUGpKSTBxOXJtYmZIOTdZMWQxb2hia0tEbVZ1YkhlWW1XZ3h1U0tOa1RaMzJzQTVkMWZUMkhtdWo2S2psWGhYU1lqbEw1dEdVb0lIOWZFWkg1RFQydXlieWxiOHNSTC03Wmc?oc=5",
-            "source": "Tata Consultancy Services",
-            "pubDate": "Tue, 08 Jul 2025 11:51:50 GMT",
+            "title": "Matthew Ekholm | DPP and Circularity Specialist | Protokol",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUlBBNTRnS01nWE13M2M4blByTmIzTWZNbk1qQTlhMTJGMktEMTFwTWFUa2JJMTI3YUN5cnFLdHRGcVJ5XzV1NnRQZjJ1YlVZMDNnTk5FaTRmV3paQ1JRR0h2dFI5R0xjb3Y1ZG05eDVLZ0QzWUhKcTYyZXlaLUViWVVJcUlhVE5GdHBmUXRB?oc=5",
+            "source": "Fibre2Fashion",
+            "pubDate": "Mon, 09 Jun 2025 07:00:00 GMT",
             "urgency": "low",
             "local": false
-          },
-          {
-            "title": "Sustainability Leaders Milan 2026: AI e ROI degli investimenti ESG al MADE il 3 dicembre",
-            "titleEN": "Sustainability Leaders Milan 2026: AI and ROI of ESG investments at MADE on 3 December",
-            "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNVVxWE9uLXljTEgta3hDQTdHR01DSGtfYXd4VGdmTm9jMHFNTGc2SVpWV2dlWE1mR2FieDZLUnN1N3dGOW1Fd01LSkc1SlBRWHI5NXRMdFVhUGVwTE56SWd2Y09nODRFLWYyUTU4c3dWcTdLampPTU9rZVltOEw4a0pEV0VBWW0xNm1Kc2FZLW52aEc3NWZyTi1lbllrRnNfRU5zeVZyZHo3M0FBOGRSUE1xODJzQzFrcEhvcUlNS0o0Qlp4Wk5UOURFOVpCOWJEcC1oWFNBOE9ENm1KNnpVWXF3?oc=5",
-            "source": "GazzettadiMilano.it",
-            "pubDate": "Thu, 26 Nov 2026 06:36:49 GMT",
-            "urgency": "low",
-            "local": true,
-            "lang": "it"
           },
           {
             "title": "Idrogeno • Scarica il whitepaper",
@@ -2224,6 +2218,16 @@
             "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aNXJ2SUJGMTg4cFBRQ1NsNm5Rb0tZZnU2YWJGcFQ4Y1hFcW9oV1hPVnRWTUNBOFBMRU4ta2hHbnlwNzRKTmdySUttR0dHbkNzSVU0Q3pLY2pRNlBZYU1PdmNfbmZjMXVDWHd0VU9qRjdGQW1NQ1dz?oc=5",
             "source": "Bureau Veritas Italia",
             "pubDate": "Thu, 14 May 2026 07:00:00 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "it"
+          },
+          {
+            "title": "Sustainability Leaders Milan 2026: AI e ROI degli investimenti ESG al MADE il 3 dicembre",
+            "titleEN": "Sustainability Leaders Milan 2026: AI and ROI of ESG investments at MADE on 3 December",
+            "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNVVxWE9uLXljTEgta3hDQTdHR01DSGtfYXd4VGdmTm9jMHFNTGc2SVpWV2dlWE1mR2FieDZLUnN1N3dGOW1Fd01LSkc1SlBRWHI5NXRMdFVhUGVwTE56SWd2Y09nODRFLWYyUTU4c3dWcTdLampPTU9rZVltOEw4a0pEV0VBWW0xNm1Kc2FZLW52aEc3NWZyTi1lbllrRnNfRU5zeVZyZHo3M0FBOGRSUE1xODJzQzFrcEhvcUlNS0o0Qlp4Wk5UOURFOVpCOWJEcC1oWFNBOE9ENm1KNnpVWXF3?oc=5",
+            "source": "GazzettadiMilano.it",
+            "pubDate": "Thu, 26 Nov 2026 06:36:49 GMT",
             "urgency": "low",
             "local": true,
             "lang": "it"
@@ -2261,7 +2265,7 @@
     },
     {
       "country": "Switzerland",
-      "fetchedAt": "2026-12-08T19:11:00.268448+00:00",
+      "fetchedAt": "2026-12-09T21:53:50.860776+00:00",
       "highCount": 0,
       "feeds": {
         "competitor": [
@@ -2298,6 +2302,16 @@
         ],
         "ma": [],
         "market": [
+          {
+            "title": "HDPE-Dichtungsbahnen bis 2035: Regulatorik stützt das Wachstum - Nachrichten und Statistiken",
+            "titleEN": "HDPE waterproofing membranes to 2035: Regulation supports growth - news and statistics",
+            "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRW1Sa2FRX3lKcjVCSDd3RGNyMFNJSE44SDVHYVM2dnlERFJ2S21uNGxNMi1reGpEUzRvSzNEUXlrVEF5RU9hTzdwaC1FZDgwckdIcFIza2F4LTZ0aWU4S0g4dHJUMHBCOU42dENMR1ZmOGpRY1VXUXdFS3VSSGxPUFpxLUxXaXl4X05wajA2OXZfZF9xVDM2ZWp1aDl2QzdCWXlMa3l4bldTZW9mOGh4UTBfelkxbkpwb1I1cG8zb1dmTnh4SXNDbnRWV2NMUlI5TUhXNnhRZXZRejA?oc=5",
+            "source": "IndexBox",
+            "pubDate": "Wed, 09 Dec 2026 12:56:17 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "de"
+          },
           {
             "title": "\"Macht mir Angst\": Warum Kinderärzte um lebenswichtige Medizinprodukte zittern",
             "titleEN": "“Scares me”: Why pediatricians are worried about vital medical devices",
@@ -2337,16 +2351,6 @@
             "urgency": "low",
             "local": true,
             "lang": "de"
-          },
-          {
-            "title": "Wolltest du Galaxy Buds On Zu Weihnachten? Vergiss es! Sie werden höchstens auf zwei Märkten Glück haben.",
-            "titleEN": "Did you want Galaxy Buds On for Christmas? Forget it! You will have luck in two markets at most.",
-            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OVTNQbmRENVh1MU5JU1pDV0liSFhfbHpqMHhaX016Vkk1eFBETmx5U3EtUk1BMjI4MmQzcFRCU21iVFU3U01vM2x5cWZQbk02cnZ1STZfY29TNmxuZlFJQTIySE1ZU1k5ZWVyR2ZzRWNmbWRNbXhEdg?oc=5",
-            "source": "Samsung Magazine",
-            "pubDate": "Thu, 29 Oct 2026 07:00:00 GMT",
-            "urgency": "low",
-            "local": true,
-            "lang": "de"
           }
         ],
         "regulatory": [
@@ -2367,18 +2371,18 @@
             "local": false
           },
           {
-            "title": "Testing, Inspection and Certification study 2025",
-            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3Q5SThzb1FTYU13ellOUGtZOVVFTU9wY3M5d01vNTBWMFRSWVlQNW9TeHZ2ZUQtVkN6TVdvRTlSTktTbnZTcGpoWVpfanJPSnpROXhXb0xERzcwaEY3ZzljTU9vOG81SndYdHoxd0l0dkJzZjFZNG1nWXV2dGRmQVA4Qy1mNHNpQ0Radlg1YjU5VkpNU0NvS3NSZmVhcndHZ2U1YV93?oc=5",
-            "source": "EY",
-            "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT",
-            "urgency": "medium",
-            "local": false
-          },
-          {
             "title": "Global Sustainability Regulations Impacting the Food Industry",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdzR3NWQ4SjBtQVV2ckxydTQ5M3A0NHlKVDFMSVZ6Vk9OYTh3djNRelJLdjEwVGpROC1aRG4wbExfbnNIRlROTThyVGhCS01nMzJHVkxDMHVIMnp0TDczbWlWQnFVTW5lcWFrM3JldWVpaDZNbnpLREFJVDZnaVZ6WmQwUWRQWGpvdWljU1VkdnVjN0FEMC05NXE2clZTSzBVNENia0lLN1M?oc=5",
             "source": "FoodSafetyTech",
             "pubDate": "Tue, 12 Aug 2025 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "europe Sustainability Certification Market Size, Share,Trends, Growth Analysis Report, 2030",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMXNsN3N2UkpsR2xqNFdVb28yazE0b0E5NTRrMGRsMVRVd2Y5aW1nbXhXMVVscE1aSnd3czhiakNqbmQ4NU5sdHloVWRrMHd5d3phbGNTVEw3ZWVWZTZIc29Va19LWklXVnFINnZkbmpDQkhZdzlsTHVnaTBlU0dQaXJ5V1RybWdneW14TVpFMDJ5QVJ1Vi1ibWUwWlNGU0c5djBz?oc=5",
+            "source": "MarketsandMarkets",
+            "pubDate": "Wed, 19 Aug 2026 14:44:24 GMT",
             "urgency": "medium",
             "local": false
           },
@@ -2522,28 +2526,79 @@
     },
     {
       "country": "Spain",
-      "fetchedAt": "2026-12-08T19:11:04.527479+00:00",
+      "fetchedAt": "2026-12-09T21:53:59.728293+00:00",
       "highCount": 0,
       "feeds": {
-        "competitor": [],
+        "competitor": [
+          {
+            "title": "Altera busca obtener la certificación de seguridad de FPGA a través del laboratorio NVIDIA Halos",
+            "titleEN": "Altera seeks FPGA security certification through NVIDIA Halos lab",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeDFoeVpZczlVT2c2amlnMDJiLXpFWWlmNWVtUll1emVTcl82MEtjZ3RCbTduaXp1QmVsYU43dFlkMmRYS1E2M3hLYU1yT3lHUXR5RlZoUHAtYU4zREZ3dXFKSHhDWmM5LWZCcXc5dHd2MGlFeDhhM3ljU1FXV3M5M1JzbGZpVWlDQ21JWWJFRFV6QQ?oc=5",
+            "source": "Unite.AI",
+            "pubDate": "Tue, 01 Dec 2026 20:43:03 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "es"
+          },
+          {
+            "title": "Informe de participación de mercado de pruebas, inspección y certificación, 2034",
+            "titleEN": "Testing, Inspection and Certification Market Share Report, 2034",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT2c0MFItZm1feGVBTVBkME1xZEdCdnNBNlE5U0JWa3BSU0gtSVZ2NW1TMjEyT0NsVG9GZV9YdGZwRlJ1OGthWlZ5NGdCWW1Kb0t5RFJrZWdJVnhsMHVwRmRoVXFRUk5LSVptM2h5ZkZ3TERqdzlQSW5RNGpyeWVGQTdQOEYta0VTUTZodngzU3o1QjBsLUxHMw?oc=5",
+            "source": "Fortune Business Insights",
+            "pubDate": "Mon, 02 Nov 2026 08:00:00 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "es"
+          },
+          {
+            "title": "Llegó el tercero y el más grande: otro laboratorio minero se instaló en San Juan",
+            "titleEN": "The third and largest arrived: another mining laboratory was installed in San Juan",
+            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQ3BFVFl1VHloQVNpeHF3aWs1ZzV4RUVXQXhSaFlMQm12cVR4NDQ1T2tnZktqcVUxQktjSnpJTlVUQWpwOVp1WlhUVS1zbzlSTldhaG1UMnVuVDVkM09CNUstdU5aY0hfeXNFYzdTNGljcFhoaHlTRmVmRGR2dWVOeWNxRTJaalczQUxad1U3aFVIMkltRTI4elI2cWlRYXlBUDk2RWJyVE5fRzVPOHB4OUxHMTNhd0pMQ21mUVpOLVdDaTVWZVdwazkydw?oc=5",
+            "source": "Tiempo de San Juan",
+            "pubDate": "Fri, 25 Sep 2026 07:00:00 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "es"
+          },
+          {
+            "title": "Laboratorio geoquímico San Juan impulsa análisis minero",
+            "titleEN": "San Juan geochemical laboratory promotes mining analysis",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxeUVnRXN2QThOZzJiWlp5ZWV0eWJhdktINzFKRUwzZ1RZUnNoRHkxVW90VHc4eGtMV0VlcTJzelJGMEtqUzd3djlsWTRFek1YQTYxQ1RjcVgxNWhJT3ktdTFJRHdqel9xbDA5RTFndW1zSVJU?oc=5",
+            "source": "Acero y Roca | Magazine Minero",
+            "pubDate": "Tue, 28 Apr 2026 07:00:00 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "es"
+          },
+          {
+            "title": "Directora de Digemid: En 6 a 8 meses ningún medicamento ingresará al Perú sin certificación de su planta de fabricación",
+            "titleEN": "Director of Digemid: In 6 to 8 months no medicine will enter Peru without certification of its manufacturing plant",
+            "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcjFKQl9ZOXNKcFpNTy1WWUVsZlhCdVlNWXBybERHOXJxTlRna0RGVTVjVXctUFVEUjhHb042Zk1oQ3JKcmNOVGVna3ZqaTREYThxSnVIajlRdHY4THpsVTRMMjdMSGU3a2Y2RzJjVjF6U2lSaFhEUW5HLU9CRnR2dDc1ODg3Ui1MN1l3MHFoY2wzUGZHN1VLMkFmRUFrOHIyOUx5V05NWW5jMzNrZ1UtVVFIbEpTd01ISEY0dmZueGF0d2RSS2RaUGZqZm1fcnF0U3VkQVZBT1U3OFFPT0Q1c01lOXNGZUlR?oc=5",
+            "source": "Salud con lupa",
+            "pubDate": "Thu, 12 Mar 2026 07:00:00 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "es"
+          }
+        ],
         "ma": [],
         "market": [
+          {
+            "title": "Mercado mundial de láminas de geomembrana impermeable de HDPE: tamaño, tendencias y previsiones hasta 2035",
+            "titleEN": "Global HDPE Waterproof Geomembrane Sheet Market: Size, Trends and Forecast to 2035",
+            "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTzVyNGJzaFVOOExtSHFqdVpDVkQ0SmNYUW8zTDFqTXcweEU5SVdEREwwZTYycVZqZzJvdk5aZ1BmNk9YWHJ5NmtMUEt4UVFhYmZwMHZoeE5NVWU3a1pwZlBGNlFfejA3MExsblc1NkozWmt1Y2dLUGJ4cGp2NWRmRVZFWlpGMHpLenVYUVRDM18tclZpZzcxV195MjJiWW16RWh2enNjS1JacGhNSjZJaVpBTlNvUVNVcjA0TERQWG1fOHdvUkVjanUwbXN3cWNscjJqa0gzdkVwLVE?oc=5",
+            "source": "IndexBox",
+            "pubDate": "Wed, 09 Dec 2026 12:56:17 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "es"
+          },
           {
             "title": "Estupor en el mercado por el certificado de amianto que exige Cataluña para vender o alquilar una vivienda",
             "titleEN": "Stupor in the market due to the asbestos certificate that Catalonia requires to sell or rent a home",
             "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcDlIUkJYX2MxeUIxZ3JRWU1wSl9ZQXhOdkNlNjl6N09pcjJOX0pTdHhvQmppd2lMT3NWSWl2NzV2TU9LU2t0YzVpRWdzYk1faWJTQmpRQWFyWERJdWs1YzIxSUFXZlo5Rjc5YTRCeHhsX19VVVV5V214akpFUlF3WlNLdGczUUppejkzdXdBdkFfZncycG9PYWt4NzNzTXFEZ1NENDl2b21CQVY3RXZabF9iMVpIb29iT01xbnFVUG5yLWZNUDB4ZUNIVHVxNmZwenBrZmMzeVcxejZKOGZXSmpGYlhycGF20gHuAUFVX3lxTFAxSXcwcWhEaFVQLXc5ZmNSV21taGZFWjJSQXJxaHZaVUNXa2hka0RmZ1BKc0UwcWUzSVJPZmpKOElDSmlmT1BGclplbVRuemg3QkNxa21Sdm1KcmhsYVU1QVRJTHVLd0FQR1BBS1ZDMlNjOWp6WFpjbUV5aGxJQVBGNlBES2NhcVpGMVV3NDZRVTgtcDR5LWlhdm8wSG1oVEtzcm5BbktFRkwtdU0xamd5TzVDVHRBajRGdl9FYzFFaFF1YmlnMFE0Nm9Id1c1NTAyaElTczJSejduUUx0eE1JLU9BVmR5QmRaZTNJQmc?oc=5",
             "source": "Idealista",
             "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT",
-            "urgency": "low",
-            "local": true,
-            "lang": "es"
-          },
-          {
-            "title": "Las empresas deberán certificar la sostenibilidad de sus envases a partir del 12 de agosto",
-            "titleEN": "Companies must certify the sustainability of their packaging starting August 12",
-            "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSEFRWXF2Skw2Yk51TTIxWDh0Z3pKNDhjd1E4WHZ0X2IydDRoNjdRR0MzUUxuMTl6Ml9VS0h4V2tVVGlWX2lLMkZzWDhINkJ2eG0tZ0Z6VnB6Tl8zY0I4MDFWejlCczZOSUt4LUgwRVpLb1BKUTFwX2stNFIwenBiSkpsdEFoOERzUE5zeDdQbnB4UzJoLTEwOGVPQ3laWjdKZ001Q29md2RRTXp0SGcxTVNKTldmQlN5MUxnU2xNOFRFY3ZndkMydHJ2Z2xkMWJNVUp1SnE2MExFQQ?oc=5",
-            "source": "Interempresas Media",
-            "pubDate": "Wed, 20 May 2026 07:00:00 GMT",
             "urgency": "low",
             "local": true,
             "lang": "es"
@@ -2559,11 +2614,11 @@
             "lang": "es"
           },
           {
-            "title": "DOG 25 del 6/2/2026 - ORDEN de 9 de enero de 2026 por la que se establecen las bases reguladoras con carácter plurianual (2026-2027) para la concesión, en régimen de concurrencia no competitiva, de las ayudas al posicionamiento de las empresas gal",
-            "titleEN": "DOG 25 of 6/2/2026 - ORDER of January 9, 2026 establishing the regulatory bases on a multi-year basis (2026-2027) for the granting, under a non-competitive competition regime, of aid for the positioning of gal companies",
-            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMTc1VzJBT2xlcnBSdDdHSnVlb0pKcTAtVnp2UWF6NGxDd1ZlWVExQVhSRHhocGJUbVlBLU5MRDh2aktOQk1CcDdLbTM3Smt6bUZ6VHZkZUVCd01paF9HQjQ2cHQ4WlBxZGcxeDVXWU80NzJmbW9aMXZhLWg1WU1VMDBOZ1ZZblYxWDFF?oc=5",
-            "source": "Xunta de Galicia",
-            "pubDate": "Fri, 06 Feb 2026 08:00:00 GMT",
+            "title": "MINEM acelera regulación de hidrógeno verde para consolidar al Perú en el mercado energético global",
+            "titleEN": "MINEM accelerates regulation of green hydrogen to consolidate Peru in the global energy market",
+            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbG9ISlozdnhvYnhFVHpBUHRLR3F3S1poY2g1TWFmU1Bwc3BXaU5xT3FmTGxwTWN6RUw3UEZwYXhka3BZNFVwS2VyVDJNY2NkVE9jS3Roc21hRlhjMmhhd1pEOXdFVzZ6N3l5RzVvemVoSlN5UXozWV80QndOVUdqT3VOTDBFcUI1Q2VfdjUyTEE0UldPV3hOZzZkMEZBVm1RVGJxSGhJQzdwaV9mMmVpQWEwdENkLVVGcGthUVdxdXdVRVFXMlg2NktSQlhDaEpSdjllYQ?oc=5",
+            "source": "BNamericas",
+            "pubDate": "Mon, 19 Oct 2026 07:00:00 GMT",
             "urgency": "low",
             "local": true,
             "lang": "es"
@@ -2597,18 +2652,18 @@
             "local": false
           },
           {
-            "title": "Testing, Inspection and Certification study 2025",
-            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3Q5SThzb1FTYU13ellOUGtZOVVFTU9wY3M5d01vNTBWMFRSWVlQNW9TeHZ2ZUQtVkN6TVdvRTlSTktTbnZTcGpoWVpfanJPSnpROXhXb0xERzcwaEY3ZzljTU9vOG81SndYdHoxd0l0dkJzZjFZNG1nWXV2dGRmQVA4Qy1mNHNpQ0Radlg1YjU5VkpNU0NvS3NSZmVhcndHZ2U1YV93?oc=5",
-            "source": "EY",
-            "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT",
-            "urgency": "medium",
-            "local": false
-          },
-          {
             "title": "Global Sustainability Regulations Impacting the Food Industry",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdzR3NWQ4SjBtQVV2ckxydTQ5M3A0NHlKVDFMSVZ6Vk9OYTh3djNRelJLdjEwVGpROC1aRG4wbExfbnNIRlROTThyVGhCS01nMzJHVkxDMHVIMnp0TDczbWlWQnFVTW5lcWFrM3JldWVpaDZNbnpLREFJVDZnaVZ6WmQwUWRQWGpvdWljU1VkdnVjN0FEMC05NXE2clZTSzBVNENia0lLN1M?oc=5",
             "source": "FoodSafetyTech",
             "pubDate": "Tue, 12 Aug 2025 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "europe Sustainability Certification Market Size, Share,Trends, Growth Analysis Report, 2030",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMXNsN3N2UkpsR2xqNFdVb28yazE0b0E5NTRrMGRsMVRVd2Y5aW1nbXhXMVVscE1aSnd3czhiakNqbmQ4NU5sdHloVWRrMHd5d3phbGNTVEw3ZWVWZTZIc29Va19LWklXVnFINnZkbmpDQkhZdzlsTHVnaTBlU0dQaXJ5V1RybWdneW14TVpFMDJ5QVJ1Vi1ibWUwWlNGU0c5djBz?oc=5",
+            "source": "MarketsandMarkets",
+            "pubDate": "Wed, 19 Aug 2026 14:44:24 GMT",
             "urgency": "medium",
             "local": false
           },
@@ -2632,10 +2687,26 @@
             "local": false
           },
           {
+            "title": "The Spanish accreditation system grows by 3%, reinforcing its progress in the health sector",
+            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQVZSZzc0bVIwcFQ1cTk2bng1eXUyTDBxY3hUdFEwVklUdnZQXzNZaVZWWnBlYmhtdEwzU3VVZ1BVNmUwRkVfUzViMmVvZF9ZbGxtUGZ1Vi1JVlh1eGNlTEVhMERpenFQbFFrWG1CNmxjc1VHUGhLMk5lOE5Zc3VXaEVlaWZzQ1QxTVFJYmlyaGZUT3ZWbVFHd1VGWDBWeFJaOElBcTA0YUlCTFFJVTM0dldOTGd5RnQzZkJVOXUwTDFLeTZkQ21nZzFnLVNydTg?oc=5",
+            "source": "Junta de Andalucía",
+            "pubDate": "Tue, 21 Jul 2026 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
             "title": "Spain ended 2025 with 135 accredited clinical laboratories and other diagnostic services",
             "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45ME90T0NMdHZoai16anVwM0pLRDhIOS1ISjBOczBsVDVyWm9RTjdQVXExbzFhLVM0TjBxT1hHTWhxOEQ4Y2N4VG9zUmh3YWhyalcwSHBGTzNMSDBvUm9Zb01rcXJ4TE1uWmc?oc=5",
             "source": "Junta de Andalucía",
             "pubDate": "Fri, 10 Jul 2026 07:00:00 GMT",
+            "urgency": "low",
+            "local": false
+          },
+          {
+            "title": "Gas Detection Data Loggers Market in Spain: Size, Trends and Forecast to 2035",
+            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUlJWMDZNSTVQVjkxTV9fRnpQRDZZaGozaUFVQ0JQcjk1UnRjWEJlUjFQak5zZ0pieVg3NEFnSTljbVNEdWhnVDNIbkJVb3RWUV8tVHpidkdwUlZJZlNPQ2RaTlZPcF9CYkxqQW1ZWkd3TG5STjJGNXJpWFc3UUd5NEhIZmxXOGoxdGZUWlBjWFZna2xQVzk2Ym1nOEtKUS1lR3V1T2R4YVNPQWRzZnc1RUhXcw?oc=5",
+            "source": "IndexBox",
+            "pubDate": "Wed, 09 Dec 2026 10:39:25 GMT",
             "urgency": "low",
             "local": false
           }
@@ -2647,6 +2718,14 @@
             "source": "Energy-Storage.News",
             "pubDate": "Fri, 17 Apr 2026 07:00:00 GMT",
             "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "Berkeley Energia Files Increased $1.25 Billion Claim Over Uranium Project In Spain",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMkJtZ0N6U0IyZGlCYThURVZlbllia0ItS2MybGVEWWU2Y2ZlQ1NwOXdYbzl6a2JKaGhxNHN1Uzd0Q0QxNS0wYVlDejA3Q1VMck1IYWZoSVVtT3hVMlFKdk5wU2tjd3FKbnp4UXdYbll4bTFKdm8tZm5OdVBNNWx0Tjk0SU55N0hYODVuMGsyZVlrOXJTNS1vSFliTm56ZnIwb0hkZmJiYmswUmJNamVDZlp6akt4cTVHMEwxaUp3?oc=5",
+            "source": "NucNet",
+            "pubDate": "Fri, 06 Feb 2026 08:00:00 GMT",
+            "urgency": "low",
             "local": false
           },
           {
@@ -2680,6 +2759,26 @@
             "pubDate": "Wed, 26 Nov 2025 08:00:00 GMT",
             "urgency": "low",
             "local": false
+          },
+          {
+            "title": "Cinco grandes inversiones y proyectos chinos dibujan el nuevo mapa industrial de Extremadura",
+            "titleEN": "Five major Chinese investments and projects draw the new industrial map of Extremadura",
+            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY01McFVzbndWU0Y3TkxqRWN0S21PWlg1M3JsaUEtdDVJSDY4a1U2cWx6eXJjSFUxSUdXR3hVRUFPcFdFcmswdUo3QnZUX2g4LUpPTE9SaUxXbUtkMVVNRl9HMUowQkphVTMtaXExaG1tWlM5OTVFRTlOYWtDVkF3NzJhYjV0RHdjMU5BOXJfb0w2UTUxVk1hR254RjEyNnowXzhOSWN5REhjcFZkRXQ4QkZrOGRnNWlUVnBZ0gHAAUFVX3lxTFBfSEJDV0VKZjRwcDRGQjBROFhsTnh6dE1jeDRFMXlUTW9KMEU2c0V4cWRiQkJPNmo5Wmo1UDNtLXRiZ2ZpUE9nUW04UDVCS2pOb285RXo4VXA2dUVpVnkweWxUdmU0N05BT295Zkd2MUV6WTZtN2dGMVlKcThPMERPOWpGQjFjOHlmMTNTbGpaVDQzRm5XaFZqUkdQQWU3TS0zNVNkUTdEWXM2Y254VDZtaXp1MmQxVkpHSDNzWEh4eQ?oc=5",
+            "source": "El Periódico Extremadura",
+            "pubDate": "Tue, 22 Sep 2026 07:00:00 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "es"
+          },
+          {
+            "title": "La fábrica de cátodos en Mérida aumenta un 70% la inversión prevista",
+            "titleEN": "The cathode factory in Mérida increases the planned investment by 70%",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbWVWOTROZjlhbFhsTFRGbHd5VU5xeDBFQ0drNzE0NXBMVEVNMFppZW9aVHFzbmN5ZjhvX1pkLWlaUVpJZTJUNkp0b0NWM2RxSU1ORGZTdnliWlJrN1lmR2VjNFJJR2YyemJoeldPMXpUOWFyQllyaWI4ODQzTnFzb1ZjYWVhdkpVR2RWWG9WaHdpblh1eUFmZklIZ0ZoRFRNb1BOMlF0a09LbFZLdWlXN9IBtgFBVV95cUxNRkNHWTlVZWFsWFFvcTVVRld4WV9ibmVPLThOYjd4OXJBbzNiTlFSR2FmRC04a2xzTVkyQXcxQ3JIV3N6bDl1UzBuZzJTSVBDLUNsNVJkU2JOLXFTQkxfMHFlRXJXQ2YzM2s1UWh2ZF9XMDYydFBoOUJCVzRENER0QWM4aDY2RWowMW54Z3Q0ZWpYSXBwQ1BraFlJR1FfbEZLWGV3VXRQTEV6VGY2SGZLc0pjSV84QQ?oc=5",
+            "source": "Hoy",
+            "pubDate": "Wed, 14 Oct 2026 07:00:00 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "es"
           }
         ],
         "emerging": [
@@ -2736,21 +2835,21 @@
             "lang": "es"
           },
           {
-            "title": "El sector del gas renovable pide a España que acepte las pruebas de sostenibilidad sin exigir garantías de origen",
-            "titleEN": "The renewable gas sector asks Spain to accept sustainability tests without requiring guarantees of origin",
-            "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPQjdUMmZiNnQ1cmFzSk5BemhrbTZtaFJhSWRtM0ZVWlR1eE1KQVg4ZXdLRTVwUXRwSGNmMDBsT2R2ZWlUTFFKTU43X2Q3NFJHMW05SmxCVFNYcjctRG85eVlIM1YtbGh2X0lBQTk0M1FEcG5Fb214V2Rqa0dJRDhBQXJKcE11Mzl6TXo2aFgyZmY3VEZjU1prV0puNXA5b2FQd1JRcFdRcmVFejB2TW8wQjg1eFItTVNuWGdLUXJZVDZBQVJCdG03ZW94R3FBRjV5TWJmWkxtR01vMTh1Z0Q1QVRqVDBrSzRPamRwQ0pfaDcwUTIzQUdkLTQ0cWhodjl6YTJnclJWa2xLZ9IB9AFBVV95cUxNb0tOQjZzdktKWUZXMDZzTGNZRFVFcWp2dFI4LUdXRVRSeUZ0ZkxXdkVzaF9GdG1pWWEzQlZCbm1vZGg0WS13Zl96Z0xhbUgtdnBkcmVueWk5d2ZVdnNzLTdHNUpod1NiRUszY2RWbFF0RGlfM1BIUGV4REM4QzZ2cDNCQUFIYXp1MzVyc2hURkxkdnRFczRobkp2QUI2ZXhieEVWQVpEaEJmc3VzODk5S2hNa05IMnkzMU9LY19JUzNkdmJpVGgtaTE1dUNqYWlwMlNXQmI1SkxXNUphLW5NWkFxQXdDOXgwY2Z5Y2R2N0prYzRt?oc=5",
-            "source": "El Economista",
-            "pubDate": "Thu, 11 Jun 2026 07:00:00 GMT",
-            "urgency": "low",
-            "local": true,
-            "lang": "es"
-          },
-          {
             "title": "EECE Expo 2027 llega a Monterrey para impulsar negocios en energía y economía circular",
             "titleEN": "EECE Expo 2027 arrives in Monterrey to promote business in energy and circular economy",
             "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNV90elJ0cFNfdmFaWFNGRi1MVUgyRHY4YXlzY2RiaG9Na1pLZ2VncjJDbW5lVk1GU0xHbUc5dVlZQmxFakYzX3dkdVdqMDYtT2NPYWd6ZkdiTElualNFRUtJMkV2ZDdfX0VkQ2RVSWMzQS1wd2pQdnFFeUVwT2syUlY2d0l5b0pJZ0U0cXJiMWVZYTZqUkZ1OGJaTWQ5eU5nM3d3NUlETnNXMmR6OUdlX1cxbVQzMkVxbHBBaVJ3?oc=5",
             "source": "MexicoIndustry",
             "pubDate": "Tue, 13 Oct 2026 07:00:00 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "es"
+          },
+          {
+            "title": "El Hidrógeno y su Potencial en la Eficiencia Energética del Real Estate",
+            "titleEN": "Hydrogen and its Potential in the Energy Efficiency of Real Estate",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcEdRSUxHbkFIUDdIUHd6amlUTXIwdHhwMWFiNkVmU1c4QXVCV0Y1WmpKMDdOLW91VWlRQjUzb2pxZkttTGM4cHI2QUlKc01jRkcweDdvekN4SUlxRE95QTlTYjgtTTBoeFNwRTVfUW5VbU4wNjNJRzNhOTBYVjFVZTkxd0oza1k1YmxoaE51bThiQ0ZQV2U2dXAwbFk?oc=5",
+            "source": "Inmobiliare",
+            "pubDate": "Sun, 16 Nov 2025 13:44:57 GMT",
             "urgency": "low",
             "local": true,
             "lang": "es"
@@ -2778,7 +2877,7 @@
     },
     {
       "country": "Austria",
-      "fetchedAt": "2026-12-08T19:11:07.732227+00:00",
+      "fetchedAt": "2026-12-09T21:54:07.793870+00:00",
       "highCount": 0,
       "feeds": {
         "competitor": [
@@ -2814,8 +2913,100 @@
           }
         ],
         "ma": [],
-        "market": [],
-        "regulatory": [],
+        "market": [
+          {
+            "title": "HDPE-Dichtungsbahnen bis 2035: Regulatorik stützt das Wachstum - Nachrichten und Statistiken",
+            "titleEN": "HDPE waterproofing membranes to 2035: Regulation supports growth - news and statistics",
+            "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRW1Sa2FRX3lKcjVCSDd3RGNyMFNJSE44SDVHYVM2dnlERFJ2S21uNGxNMi1reGpEUzRvSzNEUXlrVEF5RU9hTzdwaC1FZDgwckdIcFIza2F4LTZ0aWU4S0g4dHJUMHBCOU42dENMR1ZmOGpRY1VXUXdFS3VSSGxPUFpxLUxXaXl4X05wajA2OXZfZF9xVDM2ZWp1aDl2QzdCWXlMa3l4bldTZW9mOGh4UTBfelkxbkpwb1I1cG8zb1dmTnh4SXNDbnRWV2NMUlI5TUhXNnhRZXZRejA?oc=5",
+            "source": "IndexBox",
+            "pubDate": "Wed, 09 Dec 2026 12:56:17 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "de"
+          },
+          {
+            "title": "\"Macht mir Angst\": Warum Kinderärzte um lebenswichtige Medizinprodukte zittern",
+            "titleEN": "“Scares me”: Why pediatricians are worried about vital medical devices",
+            "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPal9MY2RJb1hVY0NibTBWZ1FqSi0xLVZsemNaejgwb3A4XzlmZHRqbzZPVER2dWZfaEhqa0J3M01GaVhia2xocmtMS0dWVTJuWkhFZG9pSzRsSUNkcDFFMHYyQmF2cXFzbG53X3lkY1NiNEd0Skp2LUZIZWFKcE1reXVJakpIcXZTSVZ3S0NMeDEyRzEzZE1vaEpVNHBKMnlrUzdHaGxfUmUwN3NSaEd1dzBmNi1pSzV0aG16dG5jd0w5ZlQxMXFUTzk5OHdqbXAzOEp5X284Q2E5UURaaGxDaFJqdDBlRlZ1YnVQdUZR?oc=5",
+            "source": "NDR.de",
+            "pubDate": "Sat, 14 Feb 2026 08:00:00 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "de"
+          },
+          {
+            "title": "Lummis-Gesetz: Krypto-Regulierung in den USA ab Januar 2026",
+            "titleEN": "Lummis Law: Crypto regulation in the USA from January 2026",
+            "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQlR5STYwbTlnNDhDbDB0LWE2ZzZGRHdLS0pCMm1sNzk0bEZBcFIxZ0RYcGREaFpWejR4Q0gyWTdYamJpQlFZTDNuYzZkbktnTXh6ckpnWldIM19JcHdOOHp3TXZEUGhBMzl4QjVScGxvUlF2ZXF0NV9DSHdpMW9aU3htOEl3YXVZMFdNV3VBcy1pTlVKdk9yU2xhWEhCU0hCQThWdWJpcVptWVdSNmt3OTBhblJvakJkb21RQ3Y3TUl4Qi1UcEFYc0dLUGg1VEoxdUNVRkp3cFNNNmJNQ1gxVW5MRWkyYXQxVmtEQ2lrWW1aakFSblE?oc=5",
+            "source": "Finanzen.net",
+            "pubDate": "Wed, 14 Jan 2026 08:00:00 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "de"
+          },
+          {
+            "title": "Indien verschärft Importregeln: Ab 2026 BIS-Zertifizierung für Maschinen Pflicht",
+            "titleEN": "India is tightening import rules: BIS certification for machines will be mandatory from 2026",
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcUs4OXZXc0VLOGo1NkJpMFJlaE5GeEZiVmVmYmVHZW1DczBDOTM5cExjU05ZOW5sUnB0ME5Xbk5CbTQtQ25rTVQ0eEV2RDVuUmVMLVJTRUJLUzBIWmExZEpfdXFoc0wzckRMQ0l3U2xNNWNNdEFDVjNkRGRhVVhkby1DLS11ZHBacDUtQXh0ZVY3b0RkTS1HeTRNUlBWWEFsMUpyMmoxUUNSaTJGTk5iV2VScmdudDNIM0NUT2xEZWs5Y3c?oc=5",
+            "source": "Produktion Online",
+            "pubDate": "Thu, 13 Nov 2025 08:00:00 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "de"
+          },
+          {
+            "title": "Marktgrößenprognosen für Prüfung, Inspektion und Zertifizierung bis 2037",
+            "titleEN": "Testing, Inspection and Certification Market Size Forecasts to 2037",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMzg0Rkx3bjNXNUQzUndZbDREWTdBUlV6NXhGcldoTjNldVdKQXNQSE1pNHo4RnRudEdIa3I1c0gtbWt6WWtIWDJVRG5fRVpqbUtUOXpBZnRYNUQwempydzI1b1FCVGhURXFsWU42OWlRUjZsT0YwY1h2WXRldC1GQ1l0bTM2bTBVQmllemRHVWdvS0VH?oc=5",
+            "source": "Research Nester",
+            "pubDate": "Wed, 10 Sep 2025 07:00:00 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "de"
+          }
+        ],
+        "regulatory": [
+          {
+            "title": "Europe Testing, Inspection, and Certification (TIC) Market Size, Share,Trends, Growth Analysis Report, 2031",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSlMtTlo3Q2Nmd1FseWt1YUYwbndjRHBaa2tuams4XzZqX1pTenpEc2dzbkt4Vmk0elRjT3FuclVIMHNfNC1ycmJjaDNBb3BkSUl2Vm84SGhya2JVY3JEY0dKMzVVLWQyaDJzb3ZrVWZMNUJ4WUE3WC1PV1pMbVVtOEtvcGR3X1k2NmNMRDBzWV9lSjFFeldKa0dkMnRWMkh3ZWllM04xOUI?oc=5",
+            "source": "MarketsandMarkets",
+            "pubDate": "Fri, 17 Jul 2026 14:00:21 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "Apparel Regulations Overview 2026: Care Label, Safety Testing, and Sustainability",
+            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbDV6WjBxU3BualZjWjctMzMwQllvQWNRSExZSHgyN0xzdzUxTURpZzJWTjZYdWEtUUJOZkVTR3ZxTXh3TUpwT0VGc1VzaUF6TVZWY1U1eXdqaDVjUE9sdFo4cm1GNWtjaU50a0l0cVdqS3IwZExvQjZsNEdrOXFrVURMbnN4OFgwYkpCMm9jekhMckl1c3R0d1FUd0dWNG9WWVhOU0dTWkQ3VXlFd3VZUlpWcElzRVV2QUd0bHUtdkQxMm5WSHdZRnhFYw?oc=5",
+            "source": "Fashion United",
+            "pubDate": "Thu, 16 Jul 2026 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "Global Sustainability Regulations Impacting the Food Industry",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdzR3NWQ4SjBtQVV2ckxydTQ5M3A0NHlKVDFMSVZ6Vk9OYTh3djNRelJLdjEwVGpROC1aRG4wbExfbnNIRlROTThyVGhCS01nMzJHVkxDMHVIMnp0TDczbWlWQnFVTW5lcWFrM3JldWVpaDZNbnpLREFJVDZnaVZ6WmQwUWRQWGpvdWljU1VkdnVjN0FEMC05NXE2clZTSzBVNENia0lLN1M?oc=5",
+            "source": "FoodSafetyTech",
+            "pubDate": "Tue, 12 Aug 2025 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "europe Sustainability Certification Market Size, Share,Trends, Growth Analysis Report, 2030",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMXNsN3N2UkpsR2xqNFdVb28yazE0b0E5NTRrMGRsMVRVd2Y5aW1nbXhXMVVscE1aSnd3czhiakNqbmQ4NU5sdHloVWRrMHd5d3phbGNTVEw3ZWVWZTZIc29Va19LWklXVnFINnZkbmpDQkhZdzlsTHVnaTBlU0dQaXJ5V1RybWdneW14TVpFMDJ5QVJ1Vi1ibWUwWlNGU0c5djBz?oc=5",
+            "source": "MarketsandMarkets",
+            "pubDate": "Wed, 19 Aug 2026 14:44:24 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "Europe Battery Energy Storage System (BESS) TIC Market Size, Share,Trends, Growth Analysis Report, 2031",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQU5jclZ6Z01vVUhhQV9VNWh5MVVuQ2RfUFh5XzNzNGMyWnlDUzRvWWhYa0lOZVo5cmNaYWFPSktwV1BBOXdPRXpOSmNlZXphN1lGSm53N0hUNEtiVmEtM3V1TGRBRkdqQW1hX0EtRC1xdUp1bGRtb19mZE5nYjk5aHQ5NTRqRGNH?oc=5",
+            "source": "MarketsandMarkets",
+            "pubDate": "Thu, 01 Oct 2026 07:35:20 GMT",
+            "urgency": "low",
+            "local": false
+          }
+        ],
         "tenders": [],
         "standards": [],
         "investments": [
@@ -2873,7 +3064,7 @@
     },
     {
       "country": "Denmark",
-      "fetchedAt": "2026-12-08T19:11:11.330780+00:00",
+      "fetchedAt": "2026-12-09T21:54:13.082655+00:00",
       "highCount": 0,
       "feeds": {
         "competitor": [],
@@ -2897,18 +3088,18 @@
             "local": false
           },
           {
-            "title": "Testing, Inspection and Certification study 2025",
-            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3Q5SThzb1FTYU13ellOUGtZOVVFTU9wY3M5d01vNTBWMFRSWVlQNW9TeHZ2ZUQtVkN6TVdvRTlSTktTbnZTcGpoWVpfanJPSnpROXhXb0xERzcwaEY3ZzljTU9vOG81SndYdHoxd0l0dkJzZjFZNG1nWXV2dGRmQVA4Qy1mNHNpQ0Radlg1YjU5VkpNU0NvS3NSZmVhcndHZ2U1YV93?oc=5",
-            "source": "EY",
-            "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT",
-            "urgency": "medium",
-            "local": false
-          },
-          {
             "title": "Global Sustainability Regulations Impacting the Food Industry",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdzR3NWQ4SjBtQVV2ckxydTQ5M3A0NHlKVDFMSVZ6Vk9OYTh3djNRelJLdjEwVGpROC1aRG4wbExfbnNIRlROTThyVGhCS01nMzJHVkxDMHVIMnp0TDczbWlWQnFVTW5lcWFrM3JldWVpaDZNbnpLREFJVDZnaVZ6WmQwUWRQWGpvdWljU1VkdnVjN0FEMC05NXE2clZTSzBVNENia0lLN1M?oc=5",
             "source": "FoodSafetyTech",
             "pubDate": "Tue, 12 Aug 2025 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "europe Sustainability Certification Market Size, Share,Trends, Growth Analysis Report, 2030",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMXNsN3N2UkpsR2xqNFdVb28yazE0b0E5NTRrMGRsMVRVd2Y5aW1nbXhXMVVscE1aSnd3czhiakNqbmQ4NU5sdHloVWRrMHd5d3phbGNTVEw3ZWVWZTZIc29Va19LWklXVnFINnZkbmpDQkhZdzlsTHVnaTBlU0dQaXJ5V1RybWdneW14TVpFMDJ5QVJ1Vi1ibWUwWlNGU0c5djBz?oc=5",
+            "source": "MarketsandMarkets",
+            "pubDate": "Wed, 19 Aug 2026 14:44:24 GMT",
             "urgency": "medium",
             "local": false
           },
@@ -2923,7 +3114,16 @@
         ],
         "tenders": [],
         "standards": [],
-        "investments": [],
+        "investments": [
+          {
+            "title": "Danish Industry Groups Announce Alliance To Promote Nuclear Energy",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMGJrajBhS3BoRWd3U3I2Uno0bzhXdmFkeW1uZldZUkZRU0xLbWdIdk1xRVYwbWNwbm8yM3Y2U3Jmb3hBcENreFVkc2ZNV0ZRRXg1RHV3NkR1QVg2NGROS1hzNHIzUnA0Z0dIaW4wTm14LVM5T09scmJVUmtoV3dOeTJCajM4QnQzRWtVbzF6SjRDOVBsNHNOUWx6NkZrXzhyRUlPYXJSRQ?oc=5",
+            "source": "NucNet",
+            "pubDate": "Mon, 01 Dec 2025 08:00:00 GMT",
+            "urgency": "low",
+            "local": false
+          }
+        ],
         "emerging": [
           {
             "title": "10 Top ESG Startups and Companies to Watch in 2026",
@@ -2956,7 +3156,7 @@
     },
     {
       "country": "Slovenia",
-      "fetchedAt": "2026-12-08T19:11:17.721534+00:00",
+      "fetchedAt": "2026-12-09T21:54:17.347735+00:00",
       "highCount": 0,
       "feeds": {
         "competitor": [],
@@ -2980,18 +3180,18 @@
             "local": false
           },
           {
-            "title": "Testing, Inspection and Certification study 2025",
-            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3Q5SThzb1FTYU13ellOUGtZOVVFTU9wY3M5d01vNTBWMFRSWVlQNW9TeHZ2ZUQtVkN6TVdvRTlSTktTbnZTcGpoWVpfanJPSnpROXhXb0xERzcwaEY3ZzljTU9vOG81SndYdHoxd0l0dkJzZjFZNG1nWXV2dGRmQVA4Qy1mNHNpQ0Radlg1YjU5VkpNU0NvS3NSZmVhcndHZ2U1YV93?oc=5",
-            "source": "EY",
-            "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT",
-            "urgency": "medium",
-            "local": false
-          },
-          {
             "title": "Global Sustainability Regulations Impacting the Food Industry",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdzR3NWQ4SjBtQVV2ckxydTQ5M3A0NHlKVDFMSVZ6Vk9OYTh3djNRelJLdjEwVGpROC1aRG4wbExfbnNIRlROTThyVGhCS01nMzJHVkxDMHVIMnp0TDczbWlWQnFVTW5lcWFrM3JldWVpaDZNbnpLREFJVDZnaVZ6WmQwUWRQWGpvdWljU1VkdnVjN0FEMC05NXE2clZTSzBVNENia0lLN1M?oc=5",
             "source": "FoodSafetyTech",
             "pubDate": "Tue, 12 Aug 2025 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "europe Sustainability Certification Market Size, Share,Trends, Growth Analysis Report, 2030",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMXNsN3N2UkpsR2xqNFdVb28yazE0b0E5NTRrMGRsMVRVd2Y5aW1nbXhXMVVscE1aSnd3czhiakNqbmQ4NU5sdHloVWRrMHd5d3phbGNTVEw3ZWVWZTZIc29Va19LWklXVnFINnZkbmpDQkhZdzlsTHVnaTBlU0dQaXJ5V1RybWdneW14TVpFMDJ5QVJ1Vi1ibWUwWlNGU0c5djBz?oc=5",
+            "source": "MarketsandMarkets",
+            "pubDate": "Wed, 19 Aug 2026 14:44:24 GMT",
             "urgency": "medium",
             "local": false
           },
@@ -3010,7 +3210,7 @@
             "title": "Food Safety Testing Market Size, Share, and Growth by 2035",
             "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVWNCcDVUX292RXFNMzdpS29IRWhLcmFTS1BNQWtPYWtZZ0s3dHVsVWVVMmxyN1NnanBfVXJKTjU0Mk1OWkUyREpMdXFnelVMUVJKUzV6RXBNUmttNnpZdnl2LUJRNmJuNGcxNXhkXzY1SkFXQkFoR1hMMXMzeURJZkV4UmxVNUZtX0E?oc=5",
             "source": "Market Research Future",
-            "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT",
+            "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
             "urgency": "medium",
             "local": false
           }

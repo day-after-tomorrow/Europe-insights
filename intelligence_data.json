@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-18T13:31:40.974420+00:00",
+  "generatedAt": "2026-12-21T16:31:29.007869+00:00",
   "countries": [
     {
       "country": "Poland",
-      "fetchedAt": "2026-12-18T13:28:40.018731+00:00",
-      "highCount": 1,
+      "fetchedAt": "2026-12-21T16:25:05.691455+00:00",
+      "highCount": 2,
       "feeds": {
         "competitor": [
           {
@@ -12,7 +12,7 @@
             "titleEN": "Altera is seeking FPGA security certification from the NVIDIA Halos lab",
             "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTDdVaFFxOEpEX0VMX1RHWjl0bGxDOWR0UWRPRUJoQy1FeVh2SEptalJNdVBoazN2ajlCczVOeUlxbXB1eGxfQlJNdGhFYzFydWFKQXBPbF9IeDByY2V1ODZxeVRjRXhPR3hPU2hranJWSFlWV05HaVM0NjJTZVg1ZHZieUtaS0RpVzIxLXRZRmQ2QQ?oc=5",
             "source": "Unite.AI",
-            "pubDate": "Tue, 01 Dec 2026 20:43:03 GMT",
+            "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
             "urgency": "low",
             "local": true,
             "lang": "pl"
@@ -21,12 +21,12 @@
         "ma": [],
         "market": [
           {
-            "title": "Wodór w Polsce wchodzi w nowy etap. Gaz-System pierwszym certyfikowanym operatorem w UE",
-            "titleEN": "Hydrogen in Poland is entering a new stage. Gaz-System is the first certified operator in the EU",
-            "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORDVjOHdseUFWQ1NTZ25McEx6OEZ6Uk1PZnlqUjM2bnVySTFnVEpQaXd2c3d2OUsxeGJpUlJuM2hNSUZ2U2pUQnFjc3N0X2FKZElacTRUUDBEVXh0MHQyMk92MlVWZDdFb1FPR0llVzNxVVFlbnY0djd2V3lPUGpoSXFmc3lEMDEzTEZwM2pEa3JMYlpBZGxnZ1g1LVdZMnlRRW9abENJWDZGblY3V2VyNTU5eWoya0JKR3A0RTA1bkhrUi04R0tjV0lWbnVNZ0k4dWRFaklXWU9jYy1STEEyZnpjOXRGb2xESS16ZUxQNm12eXIyV2xj?oc=5",
-            "source": "Gazeta Prawna",
-            "pubDate": "Tue, 28 Jul 2026 07:00:00 GMT",
-            "urgency": "low",
+            "title": "Alert europejski: Komisja certyfikuje usuwanie CO2",
+            "titleEN": "European alert: Commission certifies CO2 removal",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPclp0MkZWbmNiUnNPTkRCYmVtbHVYT0cyd2YzTU5JTVdHZWhkZEtyMG9SLVVsQ2gwcFpkVlREZmdkc1FVRTA3RmNpR0REbmNIbjB2djdrX1pLc1lDWjAwbkQyeXBKY1loa3hkNjREbThZelFTT2liQmxZRUUySk5xZjljbUgzUmF0Q190R3ljZDVNbXh1OXc?oc=5",
+            "source": "Strefa Inwestorów",
+            "pubDate": "Tue, 17 Feb 2026 06:53:26 GMT",
+            "urgency": "high",
             "local": true,
             "lang": "pl"
           },
@@ -36,6 +36,16 @@
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkNXWXNUNnduME52TE5vdzNtT2c3Tzl6S2d2Vk9iRmtSNFU4dGRpR082ZFo1WHAzOFlRUHRURHhiY1ZMXzRtaENiV2JmX1Q0VGNYN0hHMHdiWVJDM1FFQ2lud0NSLWZSU2xUR3pwV0RNQVhkeHFsX0JDT192ajh3cnFickp3Rm1hN0pCZmFFN2NwOXBXNVFKTUFwcHlTcndCVGY2Nlg2SE4?oc=5",
             "source": "Rynek Lotniczy",
             "pubDate": "Fri, 10 Apr 2026 05:04:16 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "pl"
+          },
+          {
+            "title": "Wodór w Polsce wchodzi w nowy etap. Gaz-System pierwszym certyfikowanym operatorem w UE",
+            "titleEN": "Hydrogen in Poland is entering a new stage. Gaz-System is the first certified operator in the EU",
+            "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORDVjOHdseUFWQ1NTZ25McEx6OEZ6Uk1PZnlqUjM2bnVySTFnVEpQaXd2c3d2OUsxeGJpUlJuM2hNSUZ2U2pUQnFjc3N0X2FKZElacTRUUDBEVXh0MHQyMk92MlVWZDdFb1FPR0llVzNxVVFlbnY0djd2V3lPUGpoSXFmc3lEMDEzTEZwM2pEa3JMYlpBZGxnZ1g1LVdZMnlRRW9abENJWDZGblY3V2VyNTU5eWoya0JKR3A0RTA1bkhrUi04R0tjV0lWbnVNZ0k4dWRFaklXWU9jYy1STEEyZnpjOXRGb2xESS16ZUxQNm12eXIyV2xj?oc=5",
+            "source": "Gazeta Prawna",
+            "pubDate": "Tue, 28 Jul 2026 07:00:00 GMT",
             "urgency": "low",
             "local": true,
             "lang": "pl"
@@ -51,27 +61,25 @@
             "lang": "pl"
           },
           {
-            "title": "Chiny opóźniają odbiory Airbusów. Powodem certyfikacja COMAC-a C919 przez EASA?",
-            "titleEN": "China delays Airbus pickups. The reason for EASA's certification of COMAC C919?",
-            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM3BsWjhacUFYLXdxbHpRUVlZUFYxSUdJYzBMS2lOWFpDYkNzX2g4UlYzNU5feXJxbFlscGhmRnFHYnM1enNsZ1JVUEs1UVZkNlFCeElfb2x4NVFVVTBwMnNfb09RU3hzZWpTSk51YkRYUTFOUEZLVVpXVW1BT1pXcmxkendFSXhSUTdtaXlEaUR5TmYyN2FHb1VBRVBkdWdBOG9CMC1qb0FGaXBPNDhEOTJROWpoRkhwRktPMzJxV2lGVjZmc1dF?oc=5",
-            "source": "Rynek Lotniczy",
-            "pubDate": "Fri, 29 May 2026 04:34:50 GMT",
-            "urgency": "low",
-            "local": true,
-            "lang": "pl"
-          },
-          {
-            "title": "Bombardier: Global 8000 z certyfikatem typu od FAA",
-            "titleEN": "Bombardier: Global 8000 type certified by FAA",
-            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcHlWeWVTYUFIOHV3RnZSaC1PcUJRZTByZ1ZNM090bDE2d2MzRlV0ZWNTQlJBX0dWalV1TmcxUUtmM1pUdXQyZFl3NGtGQ21WT1VleEMzc1FscXRsZ2JRVE8wdDF6UDdUSkg4eGUyRndBQUR3MHM3Y05yaFJMNEtfdmVIZGdhMFB5Y0JVQ2I2ZWJnbDBqWm5FWTlES25vamV0YTlF?oc=5",
-            "source": "Rynek Lotniczy",
-            "pubDate": "Sun, 28 Dec 2025 07:04:46 GMT",
+            "title": "Budowa rynku wodoru w Polsce przyspiesza. Osiągnięto dwa kamienie milowe",
+            "titleEN": "The construction of the hydrogen market in Poland is accelerating. Two milestones were achieved",
+            "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTnBPM0lPSWFtcXhodFpaczJ5eHVMU1hvbHJHUndGa0hOYkxPdW9sejhkZmtKUVZzVnVPNHRJM1pzdkcyVW90aVQxTTh6anN3Um5rWENxcUptTXlia2Z5QkJKOTVHcGtQUXZJN3pOZXoyeHBRalZQV1NQRzQ5bkYwbzlxQU1ValdmYWo5eDZkZXRZdzd3UmpxdW1PUng0eXdlckpidnRHZzVJSmQ2QmlDR0hOWlRIR29iLUtlUms4ZE1KWnZlcFNXcGF2RkdDd3B1NnRZdUpBTEVPYVdsclhsUWFOcjlla1NKYUp0SA?oc=5",
+            "source": "Rynek Infrastruktury",
+            "pubDate": "Fri, 17 Jul 2026 09:05:10 GMT",
             "urgency": "low",
             "local": true,
             "lang": "pl"
           }
         ],
         "regulatory": [
+          {
+            "title": "Global Hydrogen Technology Testing, Inspection and Certification Market to Reach $11.8 Billion by 2031",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMlQxZnRxeGpVb2l1WThtMDNTbGh1a01EMW1YLW5xWnJ2REMtZlRNS3RXUWFIc19hZDdBRi1EaTlhQ016NzZ0X3pHdzdEZjMwTko4M0ttU3Q5YVVxbFlZMDRHUUJNajY1TnBYdTdmRDV1S2NBb1ZwUTQyZ09ScFFfZ0J0a0lxZ200N3h3cU91R21XYzJLSzJBNUladFY0OERLbWxadg?oc=5",
+            "source": "Yahoo Finance",
+            "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
           {
             "title": "Europe Testing, Inspection, and Certification (TIC) Market Size, Share,Trends, Growth Analysis Report, 2031",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSlMtTlo3Q2Nmd1FseWt1YUYwbndjRHBaa2tuams4XzZqX1pTenpEc2dzbkt4Vmk0elRjT3FuclVIMHNfNC1ycmJjaDNBb3BkSUl2Vm84SGhya2JVY3JEY0dKMzVVLWQyaDJzb3ZrVWZMNUJ4WUE3WC1PV1pMbVVtOEtvcGR3X1k2NmNMRDBzWV9lSjFFeldKa0dkMnRWMkh3ZWllM04xOUI?oc=5",
@@ -103,14 +111,6 @@
             "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT",
             "urgency": "medium",
             "local": false
-          },
-          {
-            "title": "Europe Battery Energy Storage System (BESS) TIC Market Size, Share,Trends, Growth Analysis Report, 2031",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQU5jclZ6Z01vVUhhQV9VNWh5MVVuQ2RfUFh5XzNzNGMyWnlDUzRvWWhYa0lOZVo5cmNaYWFPSktwV1BBOXdPRXpOSmNlZXphN1lGSm53N0hUNEtiVmEtM3V1TGRBRkdqQW1hX0EtRC1xdUp1bGRtb19mZE5nYjk5aHQ5NTRqRGNH?oc=5",
-            "source": "MarketsandMarkets",
-            "pubDate": "Thu, 01 Oct 2026 07:35:20 GMT",
-            "urgency": "low",
-            "local": false
           }
         ],
         "tenders": [],
@@ -121,6 +121,14 @@
             "source": "Hydrogen Europe",
             "pubDate": "Thu, 30 Apr 2026 07:00:00 GMT",
             "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "Reliable Measurement as the Foundation for Safe Decisions. UDT Experts at",
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVVI0cUdOUVhVTm1vRzIwT0RlMzgzYkdnazJmM09pdkRNR05ZaU5ONFl3Z091YjVYRkMydVkyTGdENFgtbmpwQlJNREwzWlh0QjB4RVFXX1pJMWx6NVViMGs0MkMtVElkZWRPSTZoSmpwRE9GUEh2TGlQV2xDUzMtdVUyeUJtOXEzQ3NxZlpRYnlYM2M1WUNSWmRKUzdvN1AwOVU2cFN2VEY0LVN0R1p0cGJ5Y0NUVjVxWlg5LVdXTQ?oc=5",
+            "source": "Expo Kielce",
+            "pubDate": "Tue, 22 Sep 2026 07:00:00 GMT",
+            "urgency": "low",
             "local": false
           }
         ],
@@ -134,6 +142,16 @@
             "local": false
           },
           {
+            "title": "Wietnamski przemysł motoryzacyjny wita falę inwestycji wartych miliardy dolarów.",
+            "titleEN": "Vietnam's automotive industry welcomes a wave of billion-dollar investments.",
+            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mMlp1OHpKNERQUVlvQ0xaNXBrWDBxakI1Z3VwYjNBdDNoV3ZUTlJYb3FPWl9hRFRySVZmZDZuZDdkbUM5RWxRSW9lWWxKakt1UUVVV290d2xGNWp1eVp5TDgxNVNWQTVlOVcxcV94dmRubnlnNmhv?oc=5",
+            "source": "Vietnam.vn",
+            "pubDate": "Thu, 17 Dec 2026 03:47:05 GMT",
+            "urgency": "medium",
+            "local": true,
+            "lang": "pl"
+          },
+          {
             "title": "Pół miliarda złotych inwestycji w Szczecinie. Wielka inwestycja PKP Cargo i partnerów z Korei",
             "titleEN": "Half a billion zlotys of investments in Szczecin. A great investment by PKP Cargo and partners from Korea",
             "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdnM5RWowY2paR1lXaUh0anB0ZFlwbFpkWm5KWUVnRnVSYlFPMTRnYXZXeDluSGpaTlhHaW11ZEJTamFEeHp4ZDBUSkgtWEtVYXpkQmg2TWNTZ2ZlZGVtNzZxUGlnV1dOeHdvMHhiNEQ4SFhzcUo1VVZ6WTlrT3FBV2Q5REZfdDBiT2ZKSVZzN3ZfaE93Q0tBZjlKU3c0MDdMZ2xITnNIdTd0ZWMwU1p1ZzRyUzREb2d5dERvaV9yazdpQTQ?oc=5",
@@ -144,30 +162,12 @@
             "lang": "pl"
           },
           {
-            "title": "LG Energy Solution Wroclaw Marks 10 Years in Poland: Its Impact on Poland and Europe’s Battery Industry",
-            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3aDg3SE1CeXd5MEFES2wwY0tETE9qbjdTRER6Sjg3ZzQ4MmJvS2xQSzc2dGhMX2l6N1JnN2NEdmNnVExOT3o5ZVdMNFJTM05QYUtjWC1uUEJvY29Kci1kb0JBbXJVQkZQdHUxbnVjMTV1SVk?oc=5",
-            "source": "LG Energy Solution Newsroom",
-            "pubDate": "Fri, 20 Nov 2026 08:00:00 GMT",
-            "urgency": "low",
-            "local": false
-          },
-          {
             "title": "PGE’s 900MWh BESS will be first to use LG’s ESS batteries produced in Poland",
             "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOTFxbkFPcHNFZVNWaUVhd0licC1tMWtXOTIyaHhNalJOTHJYRFZ3YzNMOEE5ckhfYnlqRlh5ZjRMU2NYVk82ci1xUTBpTEFOMzBHWjItY18xZDBGc3FSalhFa2xlZUlYLVAyQVUxLXJmNGJUV0d0bXdrZFluWVJiX0QwZTZEYkFXRUZxSDZlZEJ2U1FiMnBWYzhERHhGRkZTVWVwZVRrVnV2R2M?oc=5",
             "source": "Energy-Storage.News",
             "pubDate": "Tue, 25 Mar 2025 07:00:00 GMT",
             "urgency": "low",
             "local": false
-          },
-          {
-            "title": "Miasto Hue: Nowy projekt dodaje impulsu rozwojowi przemysłu.",
-            "titleEN": "Hue City: New project gives impetus to industrial development.",
-            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN3JuRExfdjBYWjNQZ24xcmhLcDN3YVlEZzdhRFI1R29ybjFmekVRYXl0Tmx3TTE4SEdJVlpXdzFPR0o5MWg1bFJzOVRNc1dHSGVzQlFBSjhFeXh4X3QwS3Fhd0N5UjkxeVI4V0xyWHFCMTE0TVpGVXItT1pMTGwxZkNzSUdHVXdESmhmYTRYaUZQdlU?oc=5",
-            "source": "Vietnam.vn",
-            "pubDate": "Mon, 14 Dec 2026 07:35:34 GMT",
-            "urgency": "low",
-            "local": true,
-            "lang": "pl"
           },
           {
             "title": "Pratt & Whitney nie stawia nowej fabryki pod Krakowem. Za 76 mln zł rozbuduje zakład w Niepołomicach",
@@ -208,24 +208,12 @@
             "pubDate": "Wed, 19 Aug 2026 14:44:24 GMT",
             "urgency": "medium",
             "local": false
-          },
-          {
-            "title": "ESG Knowledge Update | May 2026",
-            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zSGhUQWpNSnRrR3diM29Rb0JOWFpxLVZ1allVWVJ1c3pIRUhfT05GWEtDTVdkd0E3aTd5dDgxN3ktQWxpbC1UR09CNXRPRlROZ3ZIcWYxb0NrSnlueDJkSjhkTWthcVU3NzFTdTFkeXNXdFJzS0Iw?oc=5",
-            "source": "Osborne Clarke",
-            "pubDate": "Tue, 19 May 2026 07:00:00 GMT",
-            "urgency": "low",
-            "local": false
           }
         ],
         "esg": []
       },
       "macro": {
-        "gdp": {
-          "value": 3.83,
-          "year": "2025",
-          "source": "World Bank"
-        },
+        "gdp": null,
         "inflation": {
           "value": 3.81,
           "year": "2025",
@@ -240,8 +228,8 @@
     },
     {
       "country": "Czech Republic",
-      "fetchedAt": "2026-12-18T13:28:45.475775+00:00",
-      "highCount": 1,
+      "fetchedAt": "2026-12-21T16:25:40.749489+00:00",
+      "highCount": 0,
       "feeds": {
         "competitor": [
           {
@@ -270,6 +258,14 @@
         ],
         "regulatory": [
           {
+            "title": "Global Hydrogen Technology Testing, Inspection and Certification Market to Reach $11.8 Billion by 2031",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMlQxZnRxeGpVb2l1WThtMDNTbGh1a01EMW1YLW5xWnJ2REMtZlRNS3RXUWFIc19hZDdBRi1EaTlhQ016NzZ0X3pHdzdEZjMwTko4M0ttU3Q5YVVxbFlZMDRHUUJNajY1TnBYdTdmRDV1S2NBb1ZwUTQyZ09ScFFfZ0J0a0lxZ200N3h3cU91R21XYzJLSzJBNUladFY0OERLbWxadg?oc=5",
+            "source": "Yahoo Finance",
+            "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
             "title": "Europe Testing, Inspection, and Certification (TIC) Market Size, Share,Trends, Growth Analysis Report, 2031",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSlMtTlo3Q2Nmd1FseWt1YUYwbndjRHBaa2tuams4XzZqX1pTenpEc2dzbkt4Vmk0elRjT3FuclVIMHNfNC1ycmJjaDNBb3BkSUl2Vm84SGhya2JVY3JEY0dKMzVVLWQyaDJzb3ZrVWZMNUJ4WUE3WC1PV1pMbVVtOEtvcGR3X1k2NmNMRDBzWV9lSjFFeldKa0dkMnRWMkh3ZWllM04xOUI?oc=5",
             "source": "MarketsandMarkets",
@@ -300,27 +296,11 @@
             "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT",
             "urgency": "medium",
             "local": false
-          },
-          {
-            "title": "Europe Battery Energy Storage System (BESS) TIC Market Size, Share,Trends, Growth Analysis Report, 2031",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQU5jclZ6Z01vVUhhQV9VNWh5MVVuQ2RfUFh5XzNzNGMyWnlDUzRvWWhYa0lOZVo5cmNaYWFPSktwV1BBOXdPRXpOSmNlZXphN1lGSm53N0hUNEtiVmEtM3V1TGRBRkdqQW1hX0EtRC1xdUp1bGRtb19mZE5nYjk5aHQ5NTRqRGNH?oc=5",
-            "source": "MarketsandMarkets",
-            "pubDate": "Thu, 01 Oct 2026 07:35:20 GMT",
-            "urgency": "low",
-            "local": false
           }
         ],
         "tenders": [],
         "standards": [],
         "investments": [
-          {
-            "title": "Czech Consortium Wins Contract To Modernise I&C Systems At Dukovany Nuclear Plant",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQX0UwQjBhdm5IS1gyOW9IV3ZXc0VOdkJkV0lSaFVicHluVUNGMTU3YzRBRmVHNjB4bm1oeU5OWjVqMmZWblRuNWd2a0VLNXpCbjhCSkRXT2g1eTdhcXlKcWtabmNnX2hodnRmaTBPYzNZNFZZNkxJUmQ4SmU5ZEJrQ21CNzQxVkZ4Tkx4ZV82NUhWT2lVejdpYjJPUV9YRngtU1hvSVEzUHFqZ0ppNWNQaFVuU09hbzlZV1laMnBwYw?oc=5",
-            "source": "NucNet",
-            "pubDate": "Thu, 05 Mar 2026 08:00:00 GMT",
-            "urgency": "high",
-            "local": false
-          },
           {
             "title": "Tchajwanské investice hlásí Ústí i Žatec. Čipová továrna TSMC v Drážďanech pomůže i Česku",
             "titleEN": "Taiwanese investments are reported by Ústí and Žatec. The TSMC chip factory in Dresden will also help the Czech Republic",
@@ -340,24 +320,6 @@
             "local": false
           },
           {
-            "title": "Support For Nuclear Reaches Record 85% In Czech Republic",
-            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT3FMNmhFMEtIbm1jYXJ4cmkxVVNHUjdWRTk0eFRqTy1xU2lhUHNfUXFkLWhQdk1uUjlWeU04MUNDeEdlaDZhVHRIbXdoTnZpbWdLYVJrY18xa24zWDd3LUdaUldrLVpoR1d2cklNTHNMTnhaZmhnSUh3VllLRGRwZlVFZTBtVVVESWN0Ui1iYVhfY3JfbW5B?oc=5",
-            "source": "NucNet",
-            "pubDate": "Thu, 21 May 2026 07:00:00 GMT",
-            "urgency": "low",
-            "local": false
-          },
-          {
-            "title": "Město Hue: Nový projekt dodává impuls průmyslovému rozvoji.",
-            "titleEN": "Hue City: New project boosts industrial development.",
-            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTVV4U2FON3Y4Y3I2R0gyS3RTOEhabGV0eUhheGo1ai0wcXpSM25wMlZKenhXV25seGhWSXA3M2g4WnE4LVFJZDBvcEFON0FMRVZpUkIyUzk5WXNacFJGM0F3MXhCNHN1R3hJOHNWT0IwY2c4RVplZ0NYRE80aGxmaGVlV3FScHVhM21KWi1YSVpvNmc?oc=5",
-            "source": "Vietnam.vn",
-            "pubDate": "Mon, 14 Dec 2026 07:53:37 GMT",
-            "urgency": "low",
-            "local": true,
-            "lang": "cs"
-          },
-          {
             "title": "V zóně u Kolína vyroste další výrobní závod. Vytvoří přes 200 nových pozic",
             "titleEN": "Another production plant will be built in the zone near Kolín. It will create over 200 new positions",
             "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWFdRY0k1VWFLVHlLTEw1NGx1czFfclNGbjk0REM5MG9zRDFjMWl6d0ZxX3NtMnEyVm5SWnVlRGV6c2NzckUtRUJkM19vNFo5NXpwNExLdW9NalVaVVF4eU1zTFgxTGtLaWM4NVV2Sk5pSlA3X3Z5VlVhdC1GZjdIMVhaLVBzYmNmekhHS0pleEctZzd2YUdpOG43WVZWT3BVdDJCWnYyT2dMOGdnLUE?oc=5",
@@ -373,6 +335,16 @@
             "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMFdFbmpMajk0bHpSZUNXMUUxOFItckVNenNZM3FoYmJPMFA1RnNmbzRzZV9nNVlPQmQ2bXh2bHZweU5VZndXdGljUi1ja2hpR2FBN3pMM21peTFZQjJqenM3djhvczBMTDA1ZUhjZUJlVldXMTM1bUlkdkU5ZjFHZ19yTGp6RTVxbGxfNWxTaHQzSjFkek41QUpMMVlzWnpiOWg4VHM3TXU4eTRJWjVSRFZtNjhUcFltQnc?oc=5",
             "source": "iDNES.cz",
             "pubDate": "Wed, 17 Jun 2026 07:00:00 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "cs"
+          },
+          {
+            "title": "Rozšiřování prostoru pro růst",
+            "titleEN": "Expanding room for growth",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PQWRteXdOMEo5UjdDOWRLT3Nkd1gxMGE1VlR3Q2hQc3hzOTVHTUNmem4tYXQtb2FaMEdGTm5NZHUzT2pRUEUwUTJBUlJyMDZJMGQ1TWFfcUFlM0xOcThNem84SnpSRzZXVmJWLQ?oc=5",
+            "source": "Vietnam.vn",
+            "pubDate": "Fri, 18 Dec 2026 23:15:00 GMT",
             "urgency": "low",
             "local": true,
             "lang": "cs"
@@ -401,16 +373,8 @@
         "esg": []
       },
       "macro": {
-        "gdp": {
-          "value": 2.58,
-          "year": "2025",
-          "source": "World Bank"
-        },
-        "inflation": {
-          "value": 2.46,
-          "year": "2025",
-          "source": "World Bank"
-        },
+        "gdp": null,
+        "inflation": null,
         "interestRate": {
           "bank": "CNB",
           "value": "3.75%",
@@ -420,13 +384,21 @@
     },
     {
       "country": "Slovakia",
-      "fetchedAt": "2026-12-18T13:29:19.365465+00:00",
+      "fetchedAt": "2026-12-21T16:26:14.693842+00:00",
       "highCount": 0,
       "feeds": {
         "competitor": [],
         "ma": [],
         "market": [],
         "regulatory": [
+          {
+            "title": "Global Hydrogen Technology Testing, Inspection and Certification Market to Reach $11.8 Billion by 2031",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMlQxZnRxeGpVb2l1WThtMDNTbGh1a01EMW1YLW5xWnJ2REMtZlRNS3RXUWFIc19hZDdBRi1EaTlhQ016NzZ0X3pHdzdEZjMwTko4M0ttU3Q5YVVxbFlZMDRHUUJNajY1TnBYdTdmRDV1S2NBb1ZwUTQyZ09ScFFfZ0J0a0lxZ200N3h3cU91R21XYzJLSzJBNUladFY0OERLbWxadg?oc=5",
+            "source": "Yahoo Finance",
+            "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
           {
             "title": "Europe Testing, Inspection, and Certification (TIC) Market Size, Share,Trends, Growth Analysis Report, 2031",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSlMtTlo3Q2Nmd1FseWt1YUYwbndjRHBaa2tuams4XzZqX1pTenpEc2dzbkt4Vmk0elRjT3FuclVIMHNfNC1ycmJjaDNBb3BkSUl2Vm84SGhya2JVY3JEY0dKMzVVLWQyaDJzb3ZrVWZMNUJ4WUE3WC1PV1pMbVVtOEtvcGR3X1k2NmNMRDBzWV9lSjFFeldKa0dkMnRWMkh3ZWllM04xOUI?oc=5",
@@ -457,14 +429,6 @@
             "source": "EY",
             "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT",
             "urgency": "medium",
-            "local": false
-          },
-          {
-            "title": "Europe Battery Energy Storage System (BESS) TIC Market Size, Share,Trends, Growth Analysis Report, 2031",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQU5jclZ6Z01vVUhhQV9VNWh5MVVuQ2RfUFh5XzNzNGMyWnlDUzRvWWhYa0lOZVo5cmNaYWFPSktwV1BBOXdPRXpOSmNlZXphN1lGSm53N0hUNEtiVmEtM3V1TGRBRkdqQW1hX0EtRC1xdUp1bGRtb19mZE5nYjk5aHQ5NTRqRGNH?oc=5",
-            "source": "MarketsandMarkets",
-            "pubDate": "Thu, 01 Oct 2026 07:35:20 GMT",
-            "urgency": "low",
             "local": false
           }
         ],
@@ -511,7 +475,7 @@
           },
           {
             "title": "Plány stroskotali, z megainvestície zostalo torzo. Kraj investoval do kreatívneho centra milión",
-            "titleEN": "The plans fell apart, the torso remained from the mega-investment. The region invested one million in the creative center",
+            "titleEN": "The plans failed, the torso remained from the mega-investment. The region invested one million in the creative center",
             "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTmNnazVNNjdxTWxYYW1ZYXdIcDJlSW1QU2dGOUt0aTduazhiNTZtTnZLODV3ZHVLQ200RjdHalI5V1h1cllGSndDN1BKbzVrQXdPZGMxUlpveVdIRm8wQnhsZ05vLUcwMk5abjJQbnNhZGJ1N2JacF8yVktQcEx5NkpveWRJT1prcjU3cGllN0djejlYcjZqYnpFUVBtMjhTN0t0eWRmYkw2VDhQS2JOVTY3VWI4QVZFdXhxb0NwYmVMUQ?oc=5",
             "source": "Korzár",
             "pubDate": "Wed, 20 May 2026 07:00:00 GMT",
@@ -535,7 +499,11 @@
       },
       "macro": {
         "gdp": null,
-        "inflation": null,
+        "inflation": {
+          "value": 4.0,
+          "year": "2025",
+          "source": "World Bank"
+        },
         "interestRate": {
           "bank": "ECB",
           "value": "4.50%",
@@ -545,7 +513,7 @@
     },
     {
       "country": "Hungary",
-      "fetchedAt": "2026-12-18T13:29:23.892415+00:00",
+      "fetchedAt": "2026-12-21T16:26:49.489146+00:00",
       "highCount": 1,
       "feeds": {
         "competitor": [
@@ -563,6 +531,14 @@
         "ma": [],
         "market": [],
         "regulatory": [
+          {
+            "title": "Global Hydrogen Technology Testing, Inspection and Certification Market to Reach $11.8 Billion by 2031",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMlQxZnRxeGpVb2l1WThtMDNTbGh1a01EMW1YLW5xWnJ2REMtZlRNS3RXUWFIc19hZDdBRi1EaTlhQ016NzZ0X3pHdzdEZjMwTko4M0ttU3Q5YVVxbFlZMDRHUUJNajY1TnBYdTdmRDV1S2NBb1ZwUTQyZ09ScFFfZ0J0a0lxZ200N3h3cU91R21XYzJLSzJBNUladFY0OERLbWxadg?oc=5",
+            "source": "Yahoo Finance",
+            "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
           {
             "title": "Europe Testing, Inspection, and Certification (TIC) Market Size, Share,Trends, Growth Analysis Report, 2031",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSlMtTlo3Q2Nmd1FseWt1YUYwbndjRHBaa2tuams4XzZqX1pTenpEc2dzbkt4Vmk0elRjT3FuclVIMHNfNC1ycmJjaDNBb3BkSUl2Vm84SGhya2JVY3JEY0dKMzVVLWQyaDJzb3ZrVWZMNUJ4WUE3WC1PV1pMbVVtOEtvcGR3X1k2NmNMRDBzWV9lSjFFeldKa0dkMnRWMkh3ZWllM04xOUI?oc=5",
@@ -594,14 +570,6 @@
             "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT",
             "urgency": "medium",
             "local": false
-          },
-          {
-            "title": "Europe Battery Energy Storage System (BESS) TIC Market Size, Share,Trends, Growth Analysis Report, 2031",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQU5jclZ6Z01vVUhhQV9VNWh5MVVuQ2RfUFh5XzNzNGMyWnlDUzRvWWhYa0lOZVo5cmNaYWFPSktwV1BBOXdPRXpOSmNlZXphN1lGSm53N0hUNEtiVmEtM3V1TGRBRkdqQW1hX0EtRC1xdUp1bGRtb19mZE5nYjk5aHQ5NTRqRGNH?oc=5",
-            "source": "MarketsandMarkets",
-            "pubDate": "Thu, 01 Oct 2026 07:35:20 GMT",
-            "urgency": "low",
-            "local": false
           }
         ],
         "tenders": [],
@@ -625,11 +593,11 @@
         ],
         "investments": [
           {
-            "title": "Befektetési roham az energiatárolásban: új „aranyláz” formálja a piacot",
-            "titleEN": "Investment rush in energy storage: a new \"gold rush\" is shaping the market",
-            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObmNPRW12N2RjcWVQZllGc0lKYy1QXzEzRkpGVUs0RDRPdWpYeXowNDlKaXRkRUh4WXZDQjZoNUZGcnh3THQ5bGc3MEJ3YUxZT2hFY2hqU2NTZ2RaM2dlTmdtVUYxX1VoSmxKNnNwTXpQbHJXVTZra1BhNm9CM2d0YUNYTS1iYjlDanMtUG9aaFljRWpkZGlNS01HbzE5N3h1NXhmbWdMV3E4MGlzOWc0cGp0OGc1djFaOUE?oc=5",
-            "source": "Portfolio.hu",
-            "pubDate": "Thu, 30 Apr 2026 07:00:00 GMT",
+            "title": "A vállalkozások több mint 15 milliárd dolláros beruházást ígértek Da Nang városában.",
+            "titleEN": "Businesses have pledged to invest more than $15 billion in Da Nang city.",
+            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcmhfWUVtNkR2VDAyM3ZGUUhKMnFUTXl0dUJTSDJhN196T1hua3J5elhPNWRkX3RYbWtwVmEzaVlySDRFamtSdGMyNGExeGFkUWtIMkR2RnctLTQzVklRWWNsMkNBMHZ2ZXY3LTlxd1o0YVJXVzdKRk5ZLTB6dzQtNENNSFlzaTlRQWI0RUhVTkRfUWs?oc=5",
+            "source": "Vietnam.vn",
+            "pubDate": "Tue, 15 Dec 2026 09:56:02 GMT",
             "urgency": "high",
             "local": true,
             "lang": "hu"
@@ -647,6 +615,14 @@
             "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTmE1ZlZEN0VfUDFLcWxoS3oxbWNOYmtsMF9DUU5RVWhCdmtWVkN3c0dJc2RSSU55Y2Z4dm8xNi05YW1jc3pDR1RTX202RDJtSGNrd19YVDNVU3lsWlFGeTdib0lUWkduNU03X0EyOFZwSjd3Q1U1bHBrdi13Nkw3WEJR?oc=5",
             "source": "fDi Intelligence",
             "pubDate": "Thu, 12 Feb 2026 08:00:00 GMT",
+            "urgency": "low",
+            "local": false
+          },
+          {
+            "title": "The EU Is Coming for Hungary's Chinese Factories",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNlhPa042S0h0WUNVeHk1THVUYktIeGRyREoxS18yaUZRV09NLTFMQ0RhUDJQaHcxOGZGSERsekhWZUxFaU13UmdmV0trY1g5Q2g4TXVpTXZFQTBkSzU1YXlOcEwyaXQ1X05zRk1oS2Zrb3VpMy1sNm5TNzQ0X040SkRXNHpCSG15X2pn?oc=5",
+            "source": "Veridica.ro",
+            "pubDate": "Sat, 20 Jun 2026 07:00:00 GMT",
             "urgency": "low",
             "local": false
           },
@@ -671,27 +647,17 @@
             "titleEN": "Attracting investment and achieving breakthroughs from new industrial projects.",
             "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOenJFV3kyNkg3TEh0aVEzVDFVRFczZUFqeE9pamcxbWhPWHFzZGdnSWd2bHZOaWhGTGl6blFSeXZmYjVoem9Vcmh5VHllTWlnbWQyV0ItaVFYS2ZGdjF6OGRDakd6TWxhSzVpOEhGUDk2VmtWUHFIWjBHMjBtT082WllyaV8tRzhT?oc=5",
             "source": "Vietnam.vn",
-            "pubDate": "Wed, 16 Dec 2026 11:37:56 GMT",
+            "pubDate": "Fri, 18 Dec 2026 02:57:35 GMT",
             "urgency": "low",
             "local": true,
             "lang": "hu"
           },
           {
-            "title": "Tan Cang Ipari Park Infrastruktúra Projekt: „Ha a befektetők betartják ígéreteiket, a Thanh Hoa zöld sávot nyit.”",
-            "titleEN": "Tan Cang Industrial Park Infrastructure Project: \"If investors keep their promises, Thanh Hoa will open a green lane.\"",
-            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd0FrT3pOVGdoTTVlUm5nZVdCWmdCckN4UDhOTTR0VERGTVpndW9vOXhxcUxaWGt6eDRFNGN5ekl0U091ajhndGk4dkRIeko1LXphWmhpVVhhdzhOdzFuNEQ1eThZdnZEa05lM05vWFhvblNLZ1RpODB1dFpUaDIzOWhGQzJiYktEZzJWRDRFV0lXUFZHRlhiM0xB?oc=5",
+            "title": "Növekvő tér a növekedéshez",
+            "titleEN": "Growing space for growth",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQcFlNUzlHNWl6LVVNVGNpMXVDaGFJOGUzM21rNmdIMW51eU1nTkhVeXI5STc3U29SdFJQeng1WmxUcTRIRlMxQkxwRXB3dlhBWGdTVXJuaGNWclRBRzRpSTJQaXgzT3RQWTFJUg?oc=5",
             "source": "Vietnam.vn",
-            "pubDate": "Fri, 18 Dec 2026 09:46:26 GMT",
-            "urgency": "low",
-            "local": true,
-            "lang": "hu"
-          },
-          {
-            "title": "A GELEXIMCO egy csúcstechnológiás ipari komplexumot fejleszt, exportra összpontosítva.",
-            "titleEN": "GELEXIMCO is developing a high-tech industrial complex with a focus on export.",
-            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcm9RUTVLOFUyNnpNdEdyNl9qaE41MHpZNldFd1NQVnhOaTdWWlN4SGZWWS0zTmZDVzREUlpTRUQySk91bWZ1LUVxYkI0NkJZSnp1MVJ2X0ZXNGg0YUZhVTJIRFVmX2FiR3Rnb2ZBd0FQTFlWNERPSDVZTFRGR0ExZWpveWlKLXAwejVUUUd2VHdXanViSVRmcExWblA0OEdR?oc=5",
-            "source": "Vietnam.vn",
-            "pubDate": "Sun, 29 Nov 2026 08:00:00 GMT",
+            "pubDate": "Fri, 18 Dec 2026 23:05:15 GMT",
             "urgency": "low",
             "local": true,
             "lang": "hu"
@@ -701,16 +667,8 @@
         "esg": []
       },
       "macro": {
-        "gdp": {
-          "value": 0.51,
-          "year": "2025",
-          "source": "World Bank"
-        },
-        "inflation": {
-          "value": 4.41,
-          "year": "2025",
-          "source": "World Bank"
-        },
+        "gdp": null,
+        "inflation": null,
         "interestRate": {
           "bank": "MNB",
           "value": "6.50%",
@@ -720,7 +678,7 @@
     },
     {
       "country": "Romania",
-      "fetchedAt": "2026-12-18T13:29:58.564141+00:00",
+      "fetchedAt": "2026-12-21T16:27:23.990486+00:00",
       "highCount": 1,
       "feeds": {
         "competitor": [
@@ -735,21 +693,21 @@
             "lang": "ro"
           },
           {
-            "title": "Pentru o agricultură mai sigură și mai competitivă SGS România, alături de fermieri, agricultori și procesatori la INDAGRA 2026",
-            "titleEN": "For a safer and more competitive agriculture SGS Romania, together with farmers, agriculturists and processors at INDAGRA 2026",
-            "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQN0FnNmdGTnhtWU11dTJnWVhoNVdQZUZvT1dpOG1ZSF9MbV9EVE1ObklhaUVMOER0YlpHWTNneXRMUkZOVTNrUzFTcTA0d0JhRnVjOUpyUnNRdUZua1FXNVdMQWlkaHlPd2ZkVU0taFI2SU9vWGhvZkFnUmU0VktuSUtLQW42Tk9PUUxVd25tX1hMb19aRjg1Tlp2RWdla2V2S2RRRWh5bmc4R3RxZFVzbU41T2k3b2c5X1FEOXNicnkzcmdsano2ZE40LV8?oc=5",
-            "source": "Agerpres",
-            "pubDate": "Thu, 29 Oct 2026 07:00:00 GMT",
-            "urgency": "low",
-            "local": true,
-            "lang": "ro"
-          },
-          {
             "title": "Acreditarea RENAR, garanția calității și siguranței. De ce este esențială pentru protejarea consumatorilor și a economiei",
             "titleEN": "RENAR accreditation, guarantee of quality and safety. Why it is essential to protect consumers and the economy",
             "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRFUxQzV5V0tGTzJsUUNDd1hxbjhVc043c1hRNUplNEx1TGF4aXpQWGFLemdpaDlXaEVuTXdzcmZTdzFlQXdoWk1Vb0wwaFVyUlF3eXJtbWppMjk1SGZxazdvT0Z5TVBzX3dqZ0VKT05kT2tkcUxqZ3hPYUtOWUhUeTRSNEVEVTNuamM2RzhsSnZaZzM0M2V1ZjFYcDhBc0tuTG9RNVd6NzZkM2RrX3RORFlKTldEMVZBSGVtR2VtY21IdWpfR2R6cERwWHQtZEhjY1oxUDF0STluQTVoeS1WOEs2WEJSbFpaNnBKRmRzNGw0RUlab0ZOdG45OGRHQdIB7AFBVV95cUxONGtCZnZoME05ZzJVbi11ZFRMUkQxS1FoaHdqMkltZ29FMEtXZjVwYW5LTVVyOWVvVmN5ZHgySnRpdW1oMVJibWw1MnhrbW9qY0lPa2lFVUxDOFRWVkVoTWg5OEI0WHl1UHg0NlZJa1VVMUd6T2gzbmgzMnZ3MnhQblQ1UXVQMzdwUllhckp4WFFybmx6QkgyX2lXU2JacG4xYmdNSTNzbTZ2OVRfakFSbV80UEFOYVZFazhUcW00S3ZrVXV4M2RZSEZ3b291T1BXYlZhcWFDU3AtLTZXV0tiRXdLbElSakwyN2ZpZQ?oc=5",
             "source": "Jurnalul",
             "pubDate": "Fri, 18 Sep 2026 07:00:00 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "ro"
+          },
+          {
+            "title": "Pentru o agricultură mai sigură și mai competitivă SGS România, alături de fermieri, agricultori și procesatori la INDAGRA 2026",
+            "titleEN": "For a safer and more competitive agriculture SGS Romania, together with farmers, agriculturists and processors at INDAGRA 2026",
+            "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQN0FnNmdGTnhtWU11dTJnWVhoNVdQZUZvT1dpOG1ZSF9MbV9EVE1ObklhaUVMOER0YlpHWTNneXRMUkZOVTNrUzFTcTA0d0JhRnVjOUpyUnNRdUZua1FXNVdMQWlkaHlPd2ZkVU0taFI2SU9vWGhvZkFnUmU0VktuSUtLQW42Tk9PUUxVd25tX1hMb19aRjg1Tlp2RWdla2V2S2RRRWh5bmc4R3RxZFVzbU41T2k3b2c5X1FEOXNicnkzcmdsano2ZE40LV8?oc=5",
+            "source": "Agerpres",
+            "pubDate": "Thu, 29 Oct 2026 07:00:00 GMT",
             "urgency": "low",
             "local": true,
             "lang": "ro"
@@ -790,6 +748,14 @@
         ],
         "regulatory": [
           {
+            "title": "Global Hydrogen Technology Testing, Inspection and Certification Market to Reach $11.8 Billion by 2031",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMlQxZnRxeGpVb2l1WThtMDNTbGh1a01EMW1YLW5xWnJ2REMtZlRNS3RXUWFIc19hZDdBRi1EaTlhQ016NzZ0X3pHdzdEZjMwTko4M0ttU3Q5YVVxbFlZMDRHUUJNajY1TnBYdTdmRDV1S2NBb1ZwUTQyZ09ScFFfZ0J0a0lxZ200N3h3cU91R21XYzJLSzJBNUladFY0OERLbWxadg?oc=5",
+            "source": "Yahoo Finance",
+            "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
             "title": "Europe Testing, Inspection, and Certification (TIC) Market Size, Share,Trends, Growth Analysis Report, 2031",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSlMtTlo3Q2Nmd1FseWt1YUYwbndjRHBaa2tuams4XzZqX1pTenpEc2dzbkt4Vmk0elRjT3FuclVIMHNfNC1ycmJjaDNBb3BkSUl2Vm84SGhya2JVY3JEY0dKMzVVLWQyaDJzb3ZrVWZMNUJ4WUE3WC1PV1pMbVVtOEtvcGR3X1k2NmNMRDBzWV9lSjFFeldKa0dkMnRWMkh3ZWllM04xOUI?oc=5",
             "source": "MarketsandMarkets",
@@ -820,14 +786,6 @@
             "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT",
             "urgency": "medium",
             "local": false
-          },
-          {
-            "title": "Europe Battery Energy Storage System (BESS) TIC Market Size, Share,Trends, Growth Analysis Report, 2031",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQU5jclZ6Z01vVUhhQV9VNWh5MVVuQ2RfUFh5XzNzNGMyWnlDUzRvWWhYa0lOZVo5cmNaYWFPSktwV1BBOXdPRXpOSmNlZXphN1lGSm53N0hUNEtiVmEtM3V1TGRBRkdqQW1hX0EtRC1xdUp1bGRtb19mZE5nYjk5aHQ5NTRqRGNH?oc=5",
-            "source": "MarketsandMarkets",
-            "pubDate": "Thu, 01 Oct 2026 07:35:20 GMT",
-            "urgency": "low",
-            "local": false
           }
         ],
         "tenders": [],
@@ -840,16 +798,6 @@
             "pubDate": "Tue, 21 Apr 2026 07:00:00 GMT",
             "urgency": "high",
             "local": false
-          },
-          {
-            "title": "Investiție uriașă lângă Cluj-Napoca. Noua fabrică de cosmetice va costa 70 de milioane de euro",
-            "titleEN": "Huge investment near Cluj-Napoca. The new cosmetics factory will cost 70 million euros",
-            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa2hzZ0ZycVlFZksyejg1X2d3NGZ4UlF3TmdRWlUyVWlXaGI5ZXJLelN2eDFTemlEbHpnWjJqNE0yZGRzTWZhVUNydHoyRlBBX1JXb1BOZkR2Y0V6WHByWFZoTjBSTllRX096RnpHN1N3VjNXV0dWcnlrLVp3bVN6cE9tX3VlVlR3UXVVbmp0ekxrbDFTU1Fqd2xuOFpVRkFPMlBFRXBJak10VW5PT0Y0Rml6X3FUcDJ2dEl5dTdB0gGyAUFVX3lxTE9fWTZFeUQyd1RodkJVWHpDX20zNG9Tal9CLXp5cEFCSmN6RFA2bnRUSzVKelRkdU5mVGh2MlhZb2RxR0JybFBPQXZkTGVVQVNzcjd0NE9famFxY21mVTg4eF9ubFVBMm1IYlJMQW5ZbTZkRFdhQU00YmYyQkxwTkZjRndVODAxV2FrUzZfaHpPRWktaHBxaEZXekNMY0Z0SXBzR05XMzhLWjd3YTJVZVJmZFE?oc=5",
-            "source": "Jurnalul",
-            "pubDate": "Mon, 14 Dec 2026 18:00:01 GMT",
-            "urgency": "medium",
-            "local": true,
-            "lang": "ro"
           },
           {
             "title": "Investiție de peste 500 de milioane de lei la Medgidia. Primarul Valentin Vrabie anunță construirea unei noi fabrici",
@@ -872,18 +820,10 @@
             "lang": "ro"
           },
           {
-            "title": "EUR 20bn for the Development of Romanian Nuclear Energy",
-            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVVpWYmJNTEV1aHJPM1Fzc2xnOXVPbVV1cUNBZnA0Vy1yVFpWQXhtbklkZTI5Tk9mMzZEdXg2dERwLTMtcGxtVU44QjdHcldOUnlPUjR0WUU1QVdHazBQNnFlQXAyT01mQU9sYVZ3N2djWElDWHdWOHhvZm92SkNBZHJ1dnVyRkl0TTlleTM0aEdoNGhqWExvaEZ6RQ?oc=5",
-            "source": "Energy Industry Review",
-            "pubDate": "Thu, 02 Oct 2025 07:00:00 GMT",
-            "urgency": "low",
-            "local": false
-          },
-          {
-            "title": "Consortium Begins Work On €1.9 Billion Lifetime Extension For Romania Nuclear Plant",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWUZ1RWNjV1pfYW1oTDJ6SGRtX3JhaHJ1Qjh0aDJBX3hDdm5zaUl4YkcyX2JBUEZlYzE4cmNYRzVjWFRxNEZGS3ZEUXZSMTZJNzc2SVIwZEQ0ZXdGNGZIOFh4QUVBTmp3dTljOWE1TUp4X0ZHWkVpWWF3bDBycWloc3pYMHBtOXdWdVh2LUR5TW9FYUE2SGkzMEZaV0RBbkpXYWNEc1BDVFduWDNhYjN1ZURMYW1sNjk2dWVHXy1wbw?oc=5",
-            "source": "NucNet",
-            "pubDate": "Fri, 05 Sep 2025 07:00:00 GMT",
+            "title": "Vestas Wins 141 MW Wind Turbine Orders from Premier Energy in Romania and JUWI in Germany",
+            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZHlsQmlySTRNeW5yaGJidUU1ck9vNm0zQl9mS0ZNdVRER0dnRHhTbHFsR3ZPbTFxanZlaXZBZkh4aUpRUnZKWUFtWGVIaXdaSTRneEZJZV9yTFZMOVIzenVPanpxOEZBcVN2TTZZVFdfZWg2TlVLMlNyUk12WHgwWGRDdGtKQ2Q3WjVNcnVhbVhUZlZndFc3SklzWEY5MzM3dGtNcGdTbDFFb2toeUs0Qk9OOGlEVWNYQVVTS3VqQnJValhU?oc=5",
+            "source": "GreentechLead",
+            "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT",
             "urgency": "low",
             "local": false
           },
@@ -896,11 +836,27 @@
             "local": false
           },
           {
-            "title": "Primăria Medgidia susține dezvoltarea industriei locale. Valentin Vrabie a semnat autorizația de construire pentru o fabrică de peste 500 de milioane de lei",
-            "titleEN": "Medgidia City Hall supports the development of local industry. Valentin Vrabie signed the construction permit for a factory worth over 500 million lei",
-            "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPYkNXdGdIRjhGZDBCTjk2NkRySVh2ekEyNTdjcXhwaVFwSHpxZkJ3QzkwQXM2dmg4MnBkMlBSSHRvcWw0OGdoMVVmMkZqXzB2Qi0yWWpNeUV3NHQzcEFQTGFhdDZ1dmV6dFg1S0U5TVVUbUs4a1htLTMxeXF3Y3ZXVHVDMXpLQ0JOai1hY3UtRGJJc2dDNERJZklRcFI3WllndWQ1dEpDWU1kNDN4SVBJSl9qQi1qTlFZVml3UE0zMVhlczhER2phWnA5SWkweGUzTFIwS2FMVEhfdHRidE9WV3Zicno5VU5uZXFjMGZ0cG5PWDU5aE5LZzgtVnpiOWdBWmZCV2JBcnhxUQ?oc=5",
-            "source": "Constanta News",
-            "pubDate": "Wed, 16 Dec 2026 08:49:55 GMT",
+            "title": "Romania’s Coal-to-NuScale SMR Conversion Secures FID, Moves Into Implementation with Caveats",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSzJHOGl1aUZaTzdZcDl1NFhLUURWT25nTUJmMFI3YXJLUV90MTZrWHhzbGc0VUFMV3pxUXdSMGlJVW1yVjAxRV96R3ExVERIdXJZbWFhRmZ6aHI5X3V2YjF0RFc0Ny1vOFcxYmUzZXVDbnRNRldSd3BUOFItcFJXQjBfdDlWNnFVeFBEa2NIRk1GS2k4M1pXbFFVZC1YQ0hzT21wZmltcUtaUGNrWFNxbUNXNVkyeVk?oc=5",
+            "source": "POWER Magazine",
+            "pubDate": "Wed, 25 Feb 2026 08:00:00 GMT",
+            "urgency": "low",
+            "local": false
+          },
+          {
+            "title": "EUR 20bn for the Development of Romanian Nuclear Energy",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVVpWYmJNTEV1aHJPM1Fzc2xnOXVPbVV1cUNBZnA0Vy1yVFpWQXhtbklkZTI5Tk9mMzZEdXg2dERwLTMtcGxtVU44QjdHcldOUnlPUjR0WUU1QVdHazBQNnFlQXAyT01mQU9sYVZ3N2djWElDWHdWOHhvZm92SkNBZHJ1dnVyRkl0TTlleTM0aEdoNGhqWExvaEZ6RQ?oc=5",
+            "source": "Energy Industry Review",
+            "pubDate": "Thu, 02 Oct 2025 07:00:00 GMT",
+            "urgency": "low",
+            "local": false
+          },
+          {
+            "title": "Investiții uriașe într-un județ din România. Un gigant american dechide 5 fabrici și angajează sute de oameni",
+            "titleEN": "Huge investments in a Romanian county. An American giant opens 5 factories and hires hundreds of people",
+            "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSHBqUUFiNlhNY3pGVWplMGR2VzE0QXVfVTNsaUtUdzFZLUJ6Qkwxa28ySjZWZDRoNEptckx0UDNhQXI2R1N6MG45RkFmQ3FCMTZxWHRrS1lFM3Y2cWNaZDFvVS1KeUxnY2phaHJRYW8xOXVFcGtIV2l4NXE0NnZWNE4tcmxSb19WMmszdVFUaWpVcl9QNHEzM0NKVk5fRkRuZTJ3ZkU4LS1LQkpwLWdubE9VLVdLdVh1eWJUOUFVQnFDT05CdFHSAasBQVVfeXFMT0dIYTd2c2tWM0tXRWFMMFR0dy1sWTJBUW9pSUw5SmFzRjdKOXpDbUVXUG05cmNzOUFvZWNDR0w2bVlGc1p4WWNGYkprUmk0bktFbjdaWmtWaXlyQVlScmdFVE43UThsbTkxVFZzZkRZM0VWR2xUaUZ6bWdvemhENEkzanNkOUdFbm90TlpqbkRaa2tqTlctcFpjR0x6bGJkbHU2SkpCWFdRX3M0?oc=5",
+            "source": "Jurnalul",
+            "pubDate": "Mon, 21 Dec 2026 11:30:01 GMT",
             "urgency": "low",
             "local": true,
             "lang": "ro"
@@ -920,7 +876,11 @@
       },
       "macro": {
         "gdp": null,
-        "inflation": null,
+        "inflation": {
+          "value": 7.19,
+          "year": "2025",
+          "source": "World Bank"
+        },
         "interestRate": {
           "bank": "BNR",
           "value": "6.50%",
@@ -930,7 +890,7 @@
     },
     {
       "country": "Turkey",
-      "fetchedAt": "2026-12-18T13:30:35.145744+00:00",
+      "fetchedAt": "2026-12-21T16:28:00.751508+00:00",
       "highCount": 0,
       "feeds": {
         "competitor": [
@@ -960,6 +920,14 @@
         ],
         "regulatory": [
           {
+            "title": "Global Hydrogen Technology Testing, Inspection and Certification Market to Reach $11.8 Billion by 2031",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMlQxZnRxeGpVb2l1WThtMDNTbGh1a01EMW1YLW5xWnJ2REMtZlRNS3RXUWFIc19hZDdBRi1EaTlhQ016NzZ0X3pHdzdEZjMwTko4M0ttU3Q5YVVxbFlZMDRHUUJNajY1TnBYdTdmRDV1S2NBb1ZwUTQyZ09ScFFfZ0J0a0lxZ200N3h3cU91R21XYzJLSzJBNUladFY0OERLbWxadg?oc=5",
+            "source": "Yahoo Finance",
+            "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
             "title": "Europe Testing, Inspection, and Certification (TIC) Market Size, Share,Trends, Growth Analysis Report, 2031",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSlMtTlo3Q2Nmd1FseWt1YUYwbndjRHBaa2tuams4XzZqX1pTenpEc2dzbkt4Vmk0elRjT3FuclVIMHNfNC1ycmJjaDNBb3BkSUl2Vm84SGhya2JVY3JEY0dKMzVVLWQyaDJzb3ZrVWZMNUJ4WUE3WC1PV1pMbVVtOEtvcGR3X1k2NmNMRDBzWV9lSjFFeldKa0dkMnRWMkh3ZWllM04xOUI?oc=5",
             "source": "MarketsandMarkets",
@@ -989,14 +957,6 @@
             "source": "EY",
             "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT",
             "urgency": "medium",
-            "local": false
-          },
-          {
-            "title": "Europe Battery Energy Storage System (BESS) TIC Market Size, Share,Trends, Growth Analysis Report, 2031",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQU5jclZ6Z01vVUhhQV9VNWh5MVVuQ2RfUFh5XzNzNGMyWnlDUzRvWWhYa0lOZVo5cmNaYWFPSktwV1BBOXdPRXpOSmNlZXphN1lGSm53N0hUNEtiVmEtM3V1TGRBRkdqQW1hX0EtRC1xdUp1bGRtb19mZE5nYjk5aHQ5NTRqRGNH?oc=5",
-            "source": "MarketsandMarkets",
-            "pubDate": "Thu, 01 Oct 2026 07:35:20 GMT",
-            "urgency": "low",
             "local": false
           }
         ],
@@ -1031,6 +991,16 @@
             "lang": "tr"
           },
           {
+            "title": "ASELSAN’dan 5 fabrikalık yatırım! Cumhurbaşkanı Erdoğan talimatı verdi",
+            "titleEN": "Investment in 5 factories from ASELSAN! President Erdoğan gave the instruction",
+            "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLWRnOWVFZXdQa3JQQTBkVm5CZ2toMVNPcEprMmV6dUZvQVI2VWZwRU9IbDRORGFDekx1Q2RyY2xXX1NTNmhIcmlqNTROTnpoRElIYi0tSWVQTHBJQzZNUmxoYkJvUmJlUmZMTXo1QUZiOFFxaDUwZHN3Mk5fNmFybXRaOXVzYkdBNUZuX0hDcnN3NlBxd2s1SzRoRzlFQkxYVnNEdUN1a0RPczlvZnIwTE9BbFNjUFZFZ0haRjRrRDgxczdvc1pCcE9jdWdEZGRjSkU4?oc=5",
+            "source": "Bigpara",
+            "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
+            "urgency": "medium",
+            "local": true,
+            "lang": "tr"
+          },
+          {
             "title": "BYD puts Turkey plant plans on hold – and seeks alternative in Europe",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR2ptSV9Cb2FGX0p0ZVA5eVJId3NQeTByU0VRdGYtU1ZkRE9XUlRla1h1TU94czlUNENNaWo5WnpMUDFwM2w5d1IydnZ1dU0xZnFUcVptOWQ4a3llNVM3ZWRWM2F5SWJwVEdBX1VZV0tnODRRNkFVd1RxUVNzQ3dkcGxsODFJNFlpX0FORzdNZEhfVklNNkhaV2h5a3ptTDNMempPWmZWVS0?oc=5",
             "source": "electrive.com",
@@ -1049,31 +1019,21 @@
             "lang": "tr"
           },
           {
-            "title": "İzmir Atatürk Organize Sanayi Bölgesi’nden sanayicilere 7 yeni fabrika",
-            "titleEN": "7 new factories for industrialists from Izmir Ataturk Organized Industrial Zone",
-            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbTA1RUw4UEpvb3BDRzdackt5MkRqc2RiUFpNQkhzZlBPVmR3VjRDRi02SkgweTBsSkJaa2owYm9BWFFVTmhzZVgyTnFtMHktaDB4Sl9mS2dUTGVSdmRWMlRRYzhGMFFUUXRVNWd3RTVnbi1fUi1UMC1XQVJJTmNmaHRiVWlveVo0bTNRMlF3N0o1ZmlqVHg3Z2VTSFpLTlFBUkhNa0d5Wmh2Nml2dmVsbHBIUXhhanc?oc=5",
-            "source": "Ekonomi Gazetesi",
-            "pubDate": "Mon, 23 Nov 2026 07:08:42 GMT",
+            "title": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni",
+            "titleEN": "Tender Magazine | Tender News | Tender Results | Tender Bulletin",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM3ZkdHA3Nl8tV2RmQkJ1b3ZTRkl1ZW9RMjI1OC1ieWFEaEtCMmpLSzFUZjUxcEF4WmpNS2lBY3BsUms4RlJKdjdScjJxQlM1VmZoNS1RTjNuQXVmNTMyZlhfNW9jOGtHMi04SDFxbW5TWmZqNnZtaE0tZHdLamtWMDlHN0twaEFDdUFpblRkV29selEwNkR3U2VEcGF4ZHpwY0NBLXJ2RF83ZzJsWWc?oc=5",
+            "source": "Yatırımlar Dergisi",
+            "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
             "urgency": "low",
             "local": true,
             "lang": "tr"
           },
           {
-            "title": "Samsun Teknoloji OSB'de 2 Milyar TL'lik Trafo Merkezi ve Fabrika İnşaatı Başladı",
-            "titleEN": "2 Billion TL Transformer Center and Factory Construction Started in Samsun Technology OIZ",
-            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQek9CRnFUempINzFIUTJiOHhLejJuYmhUY19fZW9YeDQyWHRFWUZvOFpwUm9IMXF0SnFKRm01dFZPelpodXpzT0p1d0J6YUtHVzZNeWJVUVBwQTFvSTVac1dQYWFuZ3NwR084ZHh2OGI4WE5Sdkt6TTNxdTFPZkFmcnF5VDU1aUxSTXRoNmhjWXJBSHIwTDVZX0tsTnVWS2E4V0lvTy1XTFZFTlZsMGVRQ2VHTGVzR1BjSjVN0gFXQVVfeXFMTXZhQlZqUlN6UVAxMGlBTXIyZTNValhJb3lBZjZvcFdTektvNkJ5bXNKdGpVNUR4TnhvWkZXb1BuUVctRk1wQkh5bm9sZG1QVHhpeFV3TEgw?oc=5",
-            "source": "Mersin Haber",
-            "pubDate": "Thu, 10 Dec 2026 07:11:00 GMT",
-            "urgency": "low",
-            "local": true,
-            "lang": "tr"
-          },
-          {
-            "title": "Bitlis'te sanayi-üniversite iş birliğinde yeni dönem!",
-            "titleEN": "A new era in industry-university cooperation in Bitlis!",
-            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeTVNb3hPMUZfbzB6NFRzaUpCdjVBbTMyRHhoLXlwLXV1SXlLTVdjQm81TGwxMmNPcVhlSk9uSWpqd2VYdHFJS0ZOdjNvQ1VPcGlqQURFNEl5LUxwV2ZHa1FTcWtmNHB2QVZLQXNYTXpxQ09wRmZ1R0oxWDRLZ04xOHkzUkp3Rm5zU19iR1RneWMyQQ?oc=5",
-            "source": "MİA Haber",
-            "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT",
+            "title": "Anadolu şehrine 2400 fabrika kurulacak! 40 bin kişiye iş imkanı sunulacak",
+            "titleEN": "2400 factories will be established in the Anatolian city! Job opportunities will be provided to 40 thousand people",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTlQ0VUJRaDJKeHVhX2dabHhXWHJQcGdEU3NrZDh3SXVfb0s3eU9XMjZiMG5UeXJhQzc0SlhiVnU5ellqSkktaU1PWWFBYnMtSzJOMjlGSElYajVnR1pvdFZEaUFQbmJ3MlJPWTYwOXpJcXZyaTZ2TE5zTjNtV1FtYnJMS3g5SVhnZFdObXEzbGRSVGJiU0Y1YTh0QkhwSGtNNl9pTjFKWllMMzBzSDhFNnZMVTfSAcQBQVVfeXFMUFVFa3RfbmlRWml4aS0yaXJRRXFhZlduUFpxX0xESlhaQ21UUGE0RFpycVliZU5JYklYa0JsMmZSeWpab1RBSTVScloySXVsTG1qMTB5Z0djeUR1cVhxUGp4bTh2djlSTGFpNWZDTmFPY0hIWXM1QjRINU1pY1BmcUFmdjREdFk0Vm5CREJmTWtmTEpFWkNYR0paTkVESkl0X1k1VHVpemwyYW5DOHh2MS1iR2gtVGM1ZmJfVXVWZ2hCLXNCag?oc=5",
+            "source": "Merhaba Gazetesi",
+            "pubDate": "Tue, 27 Oct 2026 07:00:00 GMT",
             "urgency": "low",
             "local": true,
             "lang": "tr"
@@ -1081,19 +1041,25 @@
         ],
         "emerging": [
           {
-            "title": "Turkish SME lists AI-powered IIoT and MES platform on EU innovation network, seeking manufacturing partners",
-            "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcDllcnhtaWRZTmxJbGxCVjFvNWRpMHB6TlhtTjdrT0dzTmhuWmFzN0R4UTg0Rm5MbWZ0SjNqYk04eTdENzFSTHo3cGRETmo4MjR6b3pSeTVwbVQ0RWdDZF9mZzcyRVpuNkRpczV0X0JEYTJKVTlpRkt2LTNtV1VoTmJtVHRKaEtmWGNqdHpGOEpCMHQ0S0hEakFpS1FzU0Rsa1JUdE56RmxZZEZiaFd6cFUtQjdCamkzeDZLcG5lX25KaVhOY0ZSakNvWWlleEI2VUl4MlVfcjlkWjJjWlBRNTFBZWxnOEYwU2t1SmdBX2lUUQ?oc=5",
-            "source": "MarketScale",
-            "pubDate": "Sat, 11 Jul 2026 07:00:00 GMT",
+            "title": "Galata Wind sürdürülebilirlik puanında 1. sırada",
+            "titleEN": "Galata Wind ranks 1st in sustainability score",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQURsUi1VYUhmREJUSlV0WmNuVkRyU0YzSV8zX1ZoNmF2MDNSV2VYYzRqTGRxV2tGWFliVjBPQmdmdW9FTTB6NGh2b0E2ZzhoNVVfRUpIdGZYZHR1Z2h0aF9PdktCMEd6ZW96b0hRZHVFa3pkYUhKRG11Z0YwajFkcXBwNlQ5b0cya3VqMjlqbnZCUm9IRVZlNldB0gGqAUFVX3lxTE9SMjR1czFHRW93SDhNaFIxeXkyV3c1UDdLaFRZRUt0WUpZLWVwNnZqLTlWQnF3RVNpN1FabmE4VFhXS01Xb2JWOFd1ZjNtRWMtbFI0bDYzM2tqNHdkS0g4SWVjWlVmRmlEWHZLSTg4RVl3NUdtcklnLXhCV3Z3WW9fQVl5d0kyMFJxelc3LTdXdXhrZlRZTlJrUEEtdWJESkRVSnFIak80SWVB?oc=5",
+            "source": "Enerji Günlüğü",
+            "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
             "urgency": "low",
-            "local": false
+            "local": true,
+            "lang": "tr"
           }
         ],
         "esg": []
       },
       "macro": {
         "gdp": null,
-        "inflation": null,
+        "inflation": {
+          "value": 34.88,
+          "year": "2025",
+          "source": "World Bank"
+        },
         "interestRate": {
           "bank": "CBRT",
           "value": "42.50%",
@@ -1103,13 +1069,21 @@
     },
     {
       "country": "United Kingdom",
-      "fetchedAt": "2026-12-18T13:30:37.744980+00:00",
+      "fetchedAt": "2026-12-21T16:28:03.459264+00:00",
       "highCount": 1,
       "feeds": {
         "competitor": [],
         "ma": [],
         "market": [],
         "regulatory": [
+          {
+            "title": "Global Hydrogen Technology Testing, Inspection and Certification Market to Reach $11.8 Billion by 2031",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMlQxZnRxeGpVb2l1WThtMDNTbGh1a01EMW1YLW5xWnJ2REMtZlRNS3RXUWFIc19hZDdBRi1EaTlhQ016NzZ0X3pHdzdEZjMwTko4M0ttU3Q5YVVxbFlZMDRHUUJNajY1TnBYdTdmRDV1S2NBb1ZwUTQyZ09ScFFfZ0J0a0lxZ200N3h3cU91R21XYzJLSzJBNUladFY0OERLbWxadg?oc=5",
+            "source": "Yahoo Finance",
+            "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
           {
             "title": "Europe Testing, Inspection, and Certification (TIC) Market Size, Share,Trends, Growth Analysis Report, 2031",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSlMtTlo3Q2Nmd1FseWt1YUYwbndjRHBaa2tuams4XzZqX1pTenpEc2dzbkt4Vmk0elRjT3FuclVIMHNfNC1ycmJjaDNBb3BkSUl2Vm84SGhya2JVY3JEY0dKMzVVLWQyaDJzb3ZrVWZMNUJ4WUE3WC1PV1pMbVVtOEtvcGR3X1k2NmNMRDBzWV9lSjFFeldKa0dkMnRWMkh3ZWllM04xOUI?oc=5",
@@ -1141,23 +1115,15 @@
             "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT",
             "urgency": "medium",
             "local": false
-          },
-          {
-            "title": "Europe Battery Energy Storage System (BESS) TIC Market Size, Share,Trends, Growth Analysis Report, 2031",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQU5jclZ6Z01vVUhhQV9VNWh5MVVuQ2RfUFh5XzNzNGMyWnlDUzRvWWhYa0lOZVo5cmNaYWFPSktwV1BBOXdPRXpOSmNlZXphN1lGSm53N0hUNEtiVmEtM3V1TGRBRkdqQW1hX0EtRC1xdUp1bGRtb19mZE5nYjk5aHQ5NTRqRGNH?oc=5",
-            "source": "MarketsandMarkets",
-            "pubDate": "Thu, 01 Oct 2026 07:35:20 GMT",
-            "urgency": "low",
-            "local": false
           }
         ],
         "tenders": [],
         "standards": [
           {
-            "title": "Abingdon Analytical: UKAS ISO/IEC 17025 Accreditation",
-            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWWFvbVlmSG13ZzI3UGh4ZHVkcGIySkotbzJHbWlJYl92ekMzNGozVXp6cjB3SzhOUUs3bGdWYUNjbVZDMXdydTVWb0hqRTRBZWFJSHoyREVTOW40WkJuUHRqaUJUNF9GMWF5alhkbjhObDZkRS12WUItamVXcEJEUjV4bG9rSGw5UTg2STlmTHZmU3c?oc=5",
+            "title": "Why ISO/IEC 17025 Accreditation Matters to Your Regulatory Submission",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUTRvMkVnYnVQZG5tVGI5SzJCc3I0QmY3UWhFLUQzMWlTQ01seGpBT0ZuNGgxcENsWEZZS3RFTWZvSWd2RFBndUt6Wk03TXloVUhsWVdJU2lvU2VWMWU2WVBkS0FoZkQxa0RlUDJ4RnZHQlVYXzB3cXMwM29iRnZyaVdKbGtzSElOVUNsRTI4N3RvTnBFWTlxaktYWEZGUQ?oc=5",
             "source": "Abingdon Health",
-            "pubDate": "Tue, 29 Sep 2026 07:00:00 GMT",
+            "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT",
             "urgency": "medium",
             "local": false
           },
@@ -1178,18 +1144,10 @@
             "local": false
           },
           {
-            "title": "Why ISO/IEC 17025 Accreditation Matters to Your Regulatory Submission",
-            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUTRvMkVnYnVQZG5tVGI5SzJCc3I0QmY3UWhFLUQzMWlTQ01seGpBT0ZuNGgxcENsWEZZS3RFTWZvSWd2RFBndUt6Wk03TXloVUhsWVdJU2lvU2VWMWU2WVBkS0FoZkQxa0RlUDJ4RnZHQlVYXzB3cXMwM29iRnZyaVdKbGtzSElOVUNsRTI4N3RvTnBFWTlxaktYWEZGUQ?oc=5",
+            "title": "Abingdon Analytical: UKAS ISO/IEC 17025 Accreditation",
+            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWWFvbVlmSG13ZzI3UGh4ZHVkcGIySkotbzJHbWlJYl92ekMzNGozVXp6cjB3SzhOUUs3bGdWYUNjbVZDMXdydTVWb0hqRTRBZWFJSHoyREVTOW40WkJuUHRqaUJUNF9GMWF5alhkbjhObDZkRS12WUItamVXcEJEUjV4bG9rSGw5UTg2STlmTHZmU3c?oc=5",
             "source": "Abingdon Health",
-            "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT",
-            "urgency": "medium",
-            "local": false
-          },
-          {
-            "title": "Redditch laboratory achieves prestigious UKAS accreditation",
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMWFwWTNTdmh4aUI4emxYalgyS0dMNjMyUEhpQy1PZEZMZHN6ZWxHQ2pVWXlrNGNJeTNQOW5TbHROemRuVTJRR29WT3NKRjFxNTJ6eFg5T0x0cHBYRjlhNkN3TlhHZGk5Q2VLTC1USTk3NVRMcWxOT05OTUN3SlJoQWJfRVVpbHVfdU5aeHYya2VzWUZaMmdleXYzSi1JbzlmX0t2eg?oc=5",
-            "source": "The Redditch Standard",
-            "pubDate": "Mon, 26 Oct 2026 07:00:00 GMT",
+            "pubDate": "Tue, 29 Sep 2026 07:00:00 GMT",
             "urgency": "medium",
             "local": false
           },
@@ -1198,6 +1156,14 @@
             "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CSk5CUzcwdXBVa0pkbHRPamhHdE90b2ZPMGZwbVV0Rjk1RjE2SjU3YzdWNk5DZmRicGptbS1BdGZpc2hCZWtncnFUWHFzRVo1SkV1Q05JQUg1MFU0UEFlWjFNQVk?oc=5",
             "source": "balancejournal.co",
             "pubDate": "Sun, 26 Jul 2026 07:00:00 GMT",
+            "urgency": "low",
+            "local": false
+          },
+          {
+            "title": "MSL celebrates 25 years of scientific and regulatory excellence",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRC1jNFM2c0dKT1l5QXB5cmlaOXJ3VWdFLUUyQVN1TktULTZuc2htNmdvRm1CcWZ2bjVROEtXZ2ZmWVZPbF9VcXRwbUlzWGg4UUVqa0JKaXAxUTRmV0dUME10OUx4RUttYUV2Szc4NHJ0bjVydnJBOUcxUGpWSHctSWhLNG11OThWb3otdVNLNHZsdw?oc=5",
+            "source": "Cleanroom Technology",
+            "pubDate": "Mon, 08 Jun 2026 07:00:00 GMT",
             "urgency": "low",
             "local": false
           }
@@ -1300,14 +1266,6 @@
             "pubDate": "Wed, 29 Jan 2025 08:00:00 GMT",
             "urgency": "low",
             "local": false
-          },
-          {
-            "title": "AI and geopolitics creating ‘perfect storm’ for cyber attacks",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTnBjN24wcXJKak1ER3N6VUlKRDU2RGszUDRNUGRLelFQaVpMUXJpZGtlemlLWmtHbk9rRWIxemxacU5iTndHWDVWTF9aQ3lwVVhEbE1rVTZZRGVhbndvWFp6SGZGOGFTdUtSZWRqTl9rZzh5WXZ2ZGpHS2ZnaTdHYlBQWWRPaS14RUJYc25WREJYcFV5SjJjRHNraWVvbk1BdmVOelYzMEd6REE?oc=5",
-            "source": "gasworld",
-            "pubDate": "Wed, 22 Apr 2026 07:00:00 GMT",
-            "urgency": "low",
-            "local": false
           }
         ],
         "esg": []
@@ -1332,7 +1290,7 @@
     },
     {
       "country": "France",
-      "fetchedAt": "2026-12-18T13:30:42.092307+00:00",
+      "fetchedAt": "2026-12-21T16:28:07.987238+00:00",
       "highCount": 0,
       "feeds": {
         "competitor": [
@@ -1390,21 +1348,11 @@
         "ma": [],
         "market": [
           {
-            "title": "Taille du marché des tests, de l’inspection et de la certification à distance [2034]",
-            "titleEN": "Remote Testing, Inspection and Certification Market Size [2034]",
-            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ0xtYjEzczZYWkxzVVFHYkZncExyZXA4M0NlZkktMDRBX2pqWmpMOUpHT3NzTUtPLU1tbXZHZHpYb01DdTRDajk5eDRYLXBxYjl4cWQ0eTIzakJkMXRVa0k5VkE5bll1clNsN3pYbGdyV3Z4R3gxRG5CV3k0NnF5czh3aExZSGQ1V3FXZmc5ZEJXMW9oYm9OemszYUlBalJLLU9PWF9tTQ?oc=5",
-            "source": "Fortune Business Insights",
-            "pubDate": "Mon, 19 Oct 2026 07:00:00 GMT",
-            "urgency": "medium",
-            "local": true,
-            "lang": "fr"
-          },
-          {
-            "title": "Cartouches d’élimination du fluorure : la croissance d’ici 2035 portée par les normes sur l’eau et l’industrie de précision",
-            "titleEN": "Fluoride Removal Cartridges: Growth to 2035 Driven by Water Standards and Precision Industry",
-            "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNakgyTmRrMlJteGdqZG1ZajV2RWswNll3XzBWMTMwR0tFeW1mZW5USGVjd0I2QktGa3dNREU3VmV5RWlfWW5HSlRLOEpJTnUtUWlYLXJibjNxYUxnZ0Z2UW8xX0dHdVA2QnJ3ZEJhcFotU0ZZaTBNalh4Sm1YZDBzT3VyMDJHaUt4NklLNm0wd1NJZDdrWS1vUVEwTkVkM3RVbmFab1U5MlkyM1V2cVV3RzNRTlMxaFRoS3ppUUtOVmZscnc3MW9hQzJ6dkJlSFBBSEM0U3dWbm9TSTBhOEY3U0VZNVE?oc=5",
-            "source": "IndexBox",
-            "pubDate": "Fri, 18 Dec 2026 07:56:25 GMT",
+            "title": "Marché européen : les règles du jeu évoluent pour les industriels tunisiens",
+            "titleEN": "European market: the rules of the game are changing for Tunisian manufacturers",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdndHY2l3MWZSVE1tTXk5djlxRm5lVmFFdDcybmhzQUdCMWU1dHowZTh4djlOYW96SXlFQzk4R09kaUh6aEw5Q0Iwazl2X05XNnYwcW40LUNwaGJfbk1uckpqU3ZlU3pBbGRnRVlUeGcyUlpaRnk5MGdhZ0NfcGIzeS1nUmFIZ1cwQlBjaXQySFdwZ3dfWXJrZUFkZkJFeXNQdE4taWJrX3NOcU5oa0E?oc=5",
+            "source": "La Presse de Tunisie",
+            "pubDate": "Mon, 21 Dec 2026 13:59:53 GMT",
             "urgency": "low",
             "local": true,
             "lang": "fr"
@@ -1420,11 +1368,11 @@
             "lang": "fr"
           },
           {
-            "title": "Le Congrès adopte un projet de loi sur le vol supersonique, visant un marché aéronautique de 18 milliards de dollars",
-            "titleEN": "Congress passes supersonic flight bill, targeting $18 billion aviation market",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbkFNTDdxcEhFeUlxdGlXQTN4YlN4OHhQUHdPLXhRS18tTWlGQlBlV1FjNnlrOHBDWFEtbkR1OG1WRXBLQXhMTWc2SGt0c0tBMU5nQ3NUcVZ4UW5GUDNZSTZUVTVEMUYtUnZrZUdKekNqS3BqcDhfLU1aV1NCQS1qLUh6SXBNS3AzQndaMzlYWTlpZDNva0liUEFfNjF4TDM4U3ZhY3BvX1lwa3M?oc=5",
-            "source": "Cryptopolitan",
-            "pubDate": "Tue, 15 Dec 2026 04:08:36 GMT",
+            "title": "Cartouches d’élimination du fluorure : la croissance d’ici 2035 portée par les normes sur l’eau et l’industrie de précision",
+            "titleEN": "Fluoride Removal Cartridges: Growth to 2035 Driven by Water Standards and Precision Industry",
+            "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNakgyTmRrMlJteGdqZG1ZajV2RWswNll3XzBWMTMwR0tFeW1mZW5USGVjd0I2QktGa3dNREU3VmV5RWlfWW5HSlRLOEpJTnUtUWlYLXJibjNxYUxnZ0Z2UW8xX0dHdVA2QnJ3ZEJhcFotU0ZZaTBNalh4Sm1YZDBzT3VyMDJHaUt4NklLNm0wd1NJZDdrWS1vUVEwTkVkM3RVbmFab1U5MlkyM1V2cVV3RzNRTlMxaFRoS3ppUUtOVmZscnc3MW9hQzJ6dkJlSFBBSEM0U3dWbm9TSTBhOEY3U0VZNVE?oc=5",
+            "source": "IndexBox",
+            "pubDate": "Fri, 18 Dec 2026 07:56:25 GMT",
             "urgency": "low",
             "local": true,
             "lang": "fr"
@@ -1438,9 +1386,27 @@
             "urgency": "low",
             "local": true,
             "lang": "fr"
+          },
+          {
+            "title": "Maximiser le potentiel et promouvoir l'exportation des produits biologiques vietnamiens.",
+            "titleEN": "Maximize the potential and promote the export of Vietnamese organic products.",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZl90ZmVjTEtkN0lyVWhXWTZzUGlUU0phV3dJTDlnWENSLVZtMTc4ZGRDQjlsYXUzX0RqaktiOUhrQ29DZG1lVVFuc0ZaSUtWZ1NQX3M2SERJWEZhRlozNTJkVVNNWGxhNEJxRjJLN0dqUWpQWXVfLVI1Q0xhUG8wUDBORmNpT0p0bkIzTkl3S0VlVmhXejUtRmhR?oc=5",
+            "source": "Vietnam.vn",
+            "pubDate": "Wed, 16 Dec 2026 03:57:44 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "fr"
           }
         ],
         "regulatory": [
+          {
+            "title": "Global Hydrogen Technology Testing, Inspection and Certification Market to Reach $11.8 Billion by 2031",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMlQxZnRxeGpVb2l1WThtMDNTbGh1a01EMW1YLW5xWnJ2REMtZlRNS3RXUWFIc19hZDdBRi1EaTlhQ016NzZ0X3pHdzdEZjMwTko4M0ttU3Q5YVVxbFlZMDRHUUJNajY1TnBYdTdmRDV1S2NBb1ZwUTQyZ09ScFFfZ0J0a0lxZ200N3h3cU91R21XYzJLSzJBNUladFY0OERLbWxadg?oc=5",
+            "source": "Yahoo Finance",
+            "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
           {
             "title": "Europe Testing, Inspection, and Certification (TIC) Market Size, Share,Trends, Growth Analysis Report, 2031",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSlMtTlo3Q2Nmd1FseWt1YUYwbndjRHBaa2tuams4XzZqX1pTenpEc2dzbkt4Vmk0elRjT3FuclVIMHNfNC1ycmJjaDNBb3BkSUl2Vm84SGhya2JVY3JEY0dKMzVVLWQyaDJzb3ZrVWZMNUJ4WUE3WC1PV1pMbVVtOEtvcGR3X1k2NmNMRDBzWV9lSjFFeldKa0dkMnRWMkh3ZWllM04xOUI?oc=5",
@@ -1472,26 +1438,10 @@
             "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT",
             "urgency": "medium",
             "local": false
-          },
-          {
-            "title": "Europe Battery Energy Storage System (BESS) TIC Market Size, Share,Trends, Growth Analysis Report, 2031",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQU5jclZ6Z01vVUhhQV9VNWh5MVVuQ2RfUFh5XzNzNGMyWnlDUzRvWWhYa0lOZVo5cmNaYWFPSktwV1BBOXdPRXpOSmNlZXphN1lGSm53N0hUNEtiVmEtM3V1TGRBRkdqQW1hX0EtRC1xdUp1bGRtb19mZE5nYjk5aHQ5NTRqRGNH?oc=5",
-            "source": "MarketsandMarkets",
-            "pubDate": "Thu, 01 Oct 2026 07:35:20 GMT",
-            "urgency": "low",
-            "local": false
           }
         ],
         "tenders": [],
         "standards": [
-          {
-            "title": "CLR Labs wins ISO 17025 accreditation for biometrics testing across EU",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMHV4YXltalBSNlJ1SDR1U3U5V3Ytak5nVkhYOXY5aE5zOHJlaTBVam1QQ2FXQmIzQWtHbnh1dk9zU2hVZkNabGFNNEtGZ09PZ0tJNWM2dzJLYTN0cWNJbm41dE9RWlVzQmgzRHpFS0JIOVpaZlkzeVZDOUg0eDAtWHpfaFVNdUNuVnRKVDJqdkIxR21GQjNhS2pUMzl1MDhyM2I0WG5CTHAxekVZWWc?oc=5",
-            "source": "Biometric Update",
-            "pubDate": "Mon, 04 May 2026 07:00:00 GMT",
-            "urgency": "medium",
-            "local": false
-          },
           {
             "title": "ITER test facility earns international accreditation",
             "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVTJhaWdCVER4Y042UEk3dW1tSnBzMzNrVTE1V3JxSXRFRWVuaTdzUm1zTXJZZDBkT05tMGNSb3lIenVQU3AxdjVEaFZfb0RUSGlKZG5lLVYzZUloSUFDS2Z2cEZCbWdwSzh2Rk9rNWtnNEVYNVdNVEJRdHR1a09mNmxhNGhsQTFueVFYbQ?oc=5",
@@ -1501,19 +1451,19 @@
             "local": false
           },
           {
+            "title": "CLR Labs wins ISO 17025 accreditation for biometrics testing across EU",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMHV4YXltalBSNlJ1SDR1U3U5V3Ytak5nVkhYOXY5aE5zOHJlaTBVam1QQ2FXQmIzQWtHbnh1dk9zU2hVZkNabGFNNEtGZ09PZ0tJNWM2dzJLYTN0cWNJbm41dE9RWlVzQmgzRHpFS0JIOVpaZlkzeVZDOUg0eDAtWHpfaFVNdUNuVnRKVDJqdkIxR21GQjNhS2pUMzl1MDhyM2I0WG5CTHAxekVZWWc?oc=5",
+            "source": "Biometric Update",
+            "pubDate": "Mon, 04 May 2026 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
             "title": "Pasqal Earns ISO 27001 Certification to Support Enterprise Quantum Adoption",
             "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMU9SUVMxRzIwdDl2ZkRkVUt4S3hRRGQ0a1I5b1hWbWkybk5CWVdCUUVvVXZwdGg2blgyWlUta1UwNFlsVndqWXA4NXNCOThuX2tlTjZFOWJTX3lvSGU5T3p1STlUSEFHMDA4OXNqeFFPSzNjU3RwUkhFQ045YW9pTFBmSHFhVjVFSUItS0lCaFd4SjRzRGZOUTdtN1pWdUhoUjNtWjV2QjdjVlpmOVJSckx6OA?oc=5",
             "source": "HPCwire",
             "pubDate": "Thu, 15 Oct 2026 07:00:00 GMT",
             "urgency": "medium",
-            "local": false
-          },
-          {
-            "title": "SFC–HRMS: Application to the Detection of Drugs of Abuse in Oral Fluid",
-            "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQM1lRRnZmRE4xQkRSZTItRW4xX1dXTVRaQkN6blFLYUNpenJJQUU1TEVObVNoNUtDanJQS0xrbDFPSWlDdWtnNzNoNHo2eV9RZTJneHQ0SjJhaWJJOEtOQmYzYm5IMk5teTdndXBibHBQZjMteVFWb0xzOHVKYnFHeFRrd2J0U2lxcEpGWjJmTHdFcWRsaEp0QjZZYXVIclFmNEZrd3RUYU1VSGZNaUpmSjE1LXpGQi1SR2V1Tjk5OV8wZ0pVeTB4UGYwRmcwVE1aeUtpaU1NYmJWMjNuamlOWmY5ZXBjNEp1bWFtVndkRmxEUjdLSHJFaDRMVk1kWHlKQkwyUHFPLUpiNHI1ZE5VOHVn?oc=5",
-            "source": "Chromatography Online",
-            "pubDate": "Mon, 28 Sep 2026 07:00:00 GMT",
-            "urgency": "low",
             "local": false
           },
           {
@@ -1531,17 +1481,17 @@
             "pubDate": "Wed, 03 Jun 2026 07:00:00 GMT",
             "urgency": "low",
             "local": false
+          },
+          {
+            "title": "SFC–HRMS: Application to the Detection of Drugs of Abuse in Oral Fluid",
+            "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQM1lRRnZmRE4xQkRSZTItRW4xX1dXTVRaQkN6blFLYUNpenJJQUU1TEVObVNoNUtDanJQS0xrbDFPSWlDdWtnNzNoNHo2eV9RZTJneHQ0SjJhaWJJOEtOQmYzYm5IMk5teTdndXBibHBQZjMteVFWb0xzOHVKYnFHeFRrd2J0U2lxcEpGWjJmTHdFcWRsaEp0QjZZYXVIclFmNEZrd3RUYU1VSGZNaUpmSjE1LXpGQi1SR2V1Tjk5OV8wZ0pVeTB4UGYwRmcwVE1aeUtpaU1NYmJWMjNuamlOWmY5ZXBjNEp1bWFtVndkRmxEUjdLSHJFaDRMVk1kWHlKQkwyUHFPLUpiNHI1ZE5VOHVn?oc=5",
+            "source": "Chromatography Online",
+            "pubDate": "Mon, 28 Sep 2026 07:00:00 GMT",
+            "urgency": "low",
+            "local": false
           }
         ],
         "investments": [
-          {
-            "title": "EDF Approves €1 Billion Investment to Boost French Nuclear Manufacturing",
-            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ2tXV0Y2NXE5QkRVUElvOUp0VXpabzY0aEk1d25xNGtlb3lSVHZUajJ2WHpqbTZrelBUbTNDdWlXZ3E2alU4ZThzRl9kSHVDM2dLMDN1QkVFVFU3TW1LVENKejJwRkRibzNtU3ZvMHpsVEFiS1dIMkpTWXNPcGlhaFF4NUFFeTB2VExaLWROLWMzMDA5?oc=5",
-            "source": "Yahoo Finance",
-            "pubDate": "Wed, 16 Dec 2026 03:30:00 GMT",
-            "urgency": "medium",
-            "local": false
-          },
           {
             "title": "France secures EU backing for €72.8B nuclear reactor expansion, Macron unveils plans for eight more",
             "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeVJDbXJTYll5NzBxMlpDN0N6ZjZ5WTBjUTZaTzJ0eTltUVF0WlB5LXlLSDZRZzFZUjRfZUhlVHhNWDByNG1LX0pwY205emV3R2FhWlN5UHlXVXh2Y0N2eGhNdmJPUlZ3OWFkV2tvTGVGN0NhY3dEMzd6LVNoU1loRWRsVnJwcnZtelhnUXRNaVJic1pmQWkzVjgxaDJ3X05LSEpTZjBQeUQ5Y04wUlI3RThsYzFlci1MZzZPNF9qTG1ScThxZ1RkOUVGUV9YNk00SXc?oc=5",
@@ -1585,6 +1535,16 @@
             "local": false
           },
           {
+            "title": "France 2030 : avec l'appel à projets « Première Usine », le Gouvernement soutient 13 nouveaux projets industriels pour accélérer la réindustrialisation du pays",
+            "titleEN": "France 2030: with the “First Factory” call for projects, the Government supports 13 new industrial projects to accelerate the reindustrialization of the country",
+            "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQR2EyQjMzZ0tidW1KbzRuNEpIYTliTVUydVh0R2VKaGszQS1kU29BRGxfN3RaTUJvYU9MZTYzRkttcUF4VFhELW9lUFp3OFhTUktpbjR2Mk1iQ1ZTVnF6OUU3TWkyZ2wzY1o2RkpaUlRVQWxvc2I3Q0FwYkYtY2cwdmJxcktUcmUzMWZSSHhkSVhyVWdzWmdXenB2U0ZCUXpIeFRRdEpBY21qUmdlb0xuQTFiX1R2cGQzUnZycmU5c0tTd3VSWkRsMGx0T2tfOXZ6SUlxNG9kN3pYeEFYNC1tQ3dGb0lFaVNPb2xtQVBHbnd5REFJZWl4SVNxei1KS2FUTWgwMzZEd2t3aGVu?oc=5",
+            "source": "Bpifrance | Presse",
+            "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "fr"
+          },
+          {
             "title": "400 emplois, 6 milliards d'euros à investir : le groupe Tellos veut installer une usine d'intelligence artificielle dans l'Allier d'ici 2030",
             "titleEN": "400 jobs, 6 billion euros to invest: the Tellos group wants to install an artificial intelligence factory in Allier by 2030",
             "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOcnVBNk9PMW9CbnZWRXpXc0t5YzFXd2NfRGpGa0xTMkpKN0Fta0RXZVRsOTNCNlUwYWszQWFOTERmVDAxWmxJTDVRSkp6OWRiLUtYTjNQR1ZQWkY5QkFDZVZlSENDeDRZNzVGVWpnaWV5Y1pPX3pzRndKYlJaTENZMDc4ZzdKWjdnTkNIWXgzbHdDZ0ZMeUg4Tk51ZDVycGZldGlMS3NKOFZnSVEwQWVGa0dQZk04WFlQTmduLVN3OEZoeldEOHhlRjUzcWtBajZQS002eXY4eVFTcHFIMW4wZTNNb01jRXR4UHBJT0hxMDc2MWZKUExEQVZSRTh4bTlISndtNkk2ak1WOGVYaC1nUg?oc=5",
@@ -1595,11 +1555,11 @@
             "lang": "fr"
           },
           {
-            "title": "France 2030 : avec l'appel à projets « Première Usine », le Gouvernement soutient 13 nouveaux projets industriels pour accélérer la réindustrialisation du pays",
-            "titleEN": "France 2030: with the “First Factory” call for projects, the Government supports 13 new industrial projects to accelerate the reindustrialization of the country",
-            "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQR2EyQjMzZ0tidW1KbzRuNEpIYTliTVUydVh0R2VKaGszQS1kU29BRGxfN3RaTUJvYU9MZTYzRkttcUF4VFhELW9lUFp3OFhTUktpbjR2Mk1iQ1ZTVnF6OUU3TWkyZ2wzY1o2RkpaUlRVQWxvc2I3Q0FwYkYtY2cwdmJxcktUcmUzMWZSSHhkSVhyVWdzWmdXenB2U0ZCUXpIeFRRdEpBY21qUmdlb0xuQTFiX1R2cGQzUnZycmU5c0tTd3VSWkRsMGx0T2tfOXZ6SUlxNG9kN3pYeEFYNC1tQ3dGb0lFaVNPb2xtQVBHbnd5REFJZWl4SVNxei1KS2FUTWgwMzZEd2t3aGVu?oc=5",
-            "source": "Bpifrance | Presse",
-            "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT",
+            "title": "Réindustrialisation en France : quand une PME peut-elle investir dans une usine ?",
+            "titleEN": "Reindustrialization in France: when can an SME invest in a factory?",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92dG1sOVNoREVDNlJyRkRaX0VGOUhzN1Y0by1tbXJpdzBzMHgzZUktRExZdXR3MTJha2JPRnd2NnBud2Y0dzBRQXpLM1EyWkNQcmdHaGlmOGlNeTNKb21CeE5lTjI2T2kzdGlHM05SanFsWkJH?oc=5",
+            "source": "business-times.fr",
+            "pubDate": "Sat, 14 Nov 2026 08:00:00 GMT",
             "urgency": "low",
             "local": true,
             "lang": "fr"
@@ -1623,10 +1583,10 @@
             "local": false
           },
           {
-            "title": "ESG Knowledge Update | May 2026",
-            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zSGhUQWpNSnRrR3diM29Rb0JOWFpxLVZ1allVWVJ1c3pIRUhfT05GWEtDTVdkd0E3aTd5dDgxN3ktQWxpbC1UR09CNXRPRlROZ3ZIcWYxb0NrSnlueDJkSjhkTWthcVU3NzFTdTFkeXNXdFJzS0Iw?oc=5",
-            "source": "Osborne Clarke",
-            "pubDate": "Tue, 19 May 2026 07:00:00 GMT",
+            "title": "EU Digital Product Passport Rules Set to Transform Global Supply Chains by 2027",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVkpSVlBDWnFyT19WdWlpN1kzYlRqcTBudmh1MzYzTlhueXNWLUpmTFIxbVpPT1hPTGRUUXV2cGFzVk5ZNDA2VGs4QkNnUzYxaUljOUM4ZE91RkdHblJWRTdVRlJRYW1MZ1JUdjhMX2o5cmxWZ3psSHlxN2E2TjR1ZzBseTU2Vmp1NTVOVTVtejVCMVF1SlI0Vm1yUnJoZkc1M1E?oc=5",
+            "source": "ESG News",
+            "pubDate": "Tue, 24 Feb 2026 08:00:00 GMT",
             "urgency": "low",
             "local": false
           },
@@ -1669,7 +1629,7 @@
     },
     {
       "country": "Belgium",
-      "fetchedAt": "2026-12-18T13:30:45.497695+00:00",
+      "fetchedAt": "2026-12-21T16:28:26.268418+00:00",
       "highCount": 1,
       "feeds": {
         "competitor": [
@@ -1737,6 +1697,16 @@
             "lang": "fr"
           },
           {
+            "title": "Marché européen : les règles du jeu évoluent pour les industriels tunisiens",
+            "titleEN": "European market: the rules of the game are changing for Tunisian manufacturers",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdndHY2l3MWZSVE1tTXk5djlxRm5lVmFFdDcybmhzQUdCMWU1dHowZTh4djlOYW96SXlFQzk4R09kaUh6aEw5Q0Iwazl2X05XNnYwcW40LUNwaGJfbk1uckpqU3ZlU3pBbGRnRVlUeGcyUlpaRnk5MGdhZ0NfcGIzeS1nUmFIZ1cwQlBjaXQySFdwZ3dfWXJrZUFkZkJFeXNQdE4taWJrX3NOcU5oa0E?oc=5",
+            "source": "La Presse de Tunisie",
+            "pubDate": "Mon, 21 Dec 2026 13:59:53 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "fr"
+          },
+          {
             "title": "Cartouches d’élimination du fluorure : la croissance d’ici 2035 portée par les normes sur l’eau et l’industrie de précision",
             "titleEN": "Fluoride Removal Cartridges: Growth to 2035 Driven by Water Standards and Precision Industry",
             "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNakgyTmRrMlJteGdqZG1ZajV2RWswNll3XzBWMTMwR0tFeW1mZW5USGVjd0I2QktGa3dNREU3VmV5RWlfWW5HSlRLOEpJTnUtUWlYLXJibjNxYUxnZ0Z2UW8xX0dHdVA2QnJ3ZEJhcFotU0ZZaTBNalh4Sm1YZDBzT3VyMDJHaUt4NklLNm0wd1NJZDdrWS1vUVEwTkVkM3RVbmFab1U5MlkyM1V2cVV3RzNRTlMxaFRoS3ppUUtOVmZscnc3MW9hQzJ6dkJlSFBBSEM0U3dWbm9TSTBhOEY3U0VZNVE?oc=5",
@@ -1747,21 +1717,11 @@
             "lang": "fr"
           },
           {
-            "title": "Guide complet de l’industrie mondiale du halal : secteurs, piliers et croissance du marché",
-            "titleEN": "Comprehensive Guide to the Global Halal Industry: Sectors, Pillars and Market Growth",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2aFNSWHk5MkxsV3BWUWxTRHlQVjBmWi1Lc1BqQllCalV4YlZqWmRNSFR6bXlzRGhaNXozaTd0cWJUMUhuZlhVaXdqVTRoNmY5X3lEX05SaWNVcVdvR3RVekx6U3hiZw?oc=5",
-            "source": "إسلام أون لاين",
-            "pubDate": "Tue, 15 Dec 2026 15:53:00 GMT",
-            "urgency": "low",
-            "local": true,
-            "lang": "fr"
-          },
-          {
-            "title": "Le Congrès adopte un projet de loi sur le vol supersonique, visant un marché aéronautique de 18 milliards de dollars",
-            "titleEN": "Congress passes supersonic flight bill, targeting $18 billion aviation market",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbkFNTDdxcEhFeUlxdGlXQTN4YlN4OHhQUHdPLXhRS18tTWlGQlBlV1FjNnlrOHBDWFEtbkR1OG1WRXBLQXhMTWc2SGt0c0tBMU5nQ3NUcVZ4UW5GUDNZSTZUVTVEMUYtUnZrZUdKekNqS3BqcDhfLU1aV1NCQS1qLUh6SXBNS3AzQndaMzlYWTlpZDNva0liUEFfNjF4TDM4U3ZhY3BvX1lwa3M?oc=5",
-            "source": "Cryptopolitan",
-            "pubDate": "Tue, 15 Dec 2026 04:08:36 GMT",
+            "title": "Maximiser le potentiel et promouvoir l'exportation des produits biologiques vietnamiens.",
+            "titleEN": "Maximize the potential and promote the export of Vietnamese organic products.",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZl90ZmVjTEtkN0lyVWhXWTZzUGlUU0phV3dJTDlnWENSLVZtMTc4ZGRDQjlsYXUzX0RqaktiOUhrQ29DZG1lVVFuc0ZaSUtWZ1NQX3M2SERJWEZhRlozNTJkVVNNWGxhNEJxRjJLN0dqUWpQWXVfLVI1Q0xhUG8wUDBORmNpT0p0bkIzTkl3S0VlVmhXejUtRmhR?oc=5",
+            "source": "Vietnam.vn",
+            "pubDate": "Wed, 16 Dec 2026 03:57:44 GMT",
             "urgency": "low",
             "local": true,
             "lang": "fr"
@@ -1778,6 +1738,14 @@
           }
         ],
         "regulatory": [
+          {
+            "title": "Global Hydrogen Technology Testing, Inspection and Certification Market to Reach $11.8 Billion by 2031",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMlQxZnRxeGpVb2l1WThtMDNTbGh1a01EMW1YLW5xWnJ2REMtZlRNS3RXUWFIc19hZDdBRi1EaTlhQ016NzZ0X3pHdzdEZjMwTko4M0ttU3Q5YVVxbFlZMDRHUUJNajY1TnBYdTdmRDV1S2NBb1ZwUTQyZ09ScFFfZ0J0a0lxZ200N3h3cU91R21XYzJLSzJBNUladFY0OERLbWxadg?oc=5",
+            "source": "Yahoo Finance",
+            "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
           {
             "title": "Europe Testing, Inspection, and Certification (TIC) Market Size, Share,Trends, Growth Analysis Report, 2031",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSlMtTlo3Q2Nmd1FseWt1YUYwbndjRHBaa2tuams4XzZqX1pTenpEc2dzbkt4Vmk0elRjT3FuclVIMHNfNC1ycmJjaDNBb3BkSUl2Vm84SGhya2JVY3JEY0dKMzVVLWQyaDJzb3ZrVWZMNUJ4WUE3WC1PV1pMbVVtOEtvcGR3X1k2NmNMRDBzWV9lSjFFeldKa0dkMnRWMkh3ZWllM04xOUI?oc=5",
@@ -1808,14 +1776,6 @@
             "source": "EY",
             "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT",
             "urgency": "medium",
-            "local": false
-          },
-          {
-            "title": "Europe Battery Energy Storage System (BESS) TIC Market Size, Share,Trends, Growth Analysis Report, 2031",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQU5jclZ6Z01vVUhhQV9VNWh5MVVuQ2RfUFh5XzNzNGMyWnlDUzRvWWhYa0lOZVo5cmNaYWFPSktwV1BBOXdPRXpOSmNlZXphN1lGSm53N0hUNEtiVmEtM3V1TGRBRkdqQW1hX0EtRC1xdUp1bGRtb19mZE5nYjk5aHQ5NTRqRGNH?oc=5",
-            "source": "MarketsandMarkets",
-            "pubDate": "Thu, 01 Oct 2026 07:35:20 GMT",
-            "urgency": "low",
             "local": false
           }
         ],
@@ -1848,6 +1808,14 @@
             "local": false
           },
           {
+            "title": "Engie Finalises Agreement To Extend Operation Of Two Belgium Nuclear Plants",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVEdMb1VJY3NBWHVxN05IRFBPNTFXZjFVVi1rSnNkRy1waWxlZjN6VHhoeG5hcEtyM1V3QUV3Y0loSGw5V1ZsOFQ3NEttbHFuR1dTX3ZVMWNrNmczM29MRHlaX3JRVVhKci1jNUJuX1VJZTFYRVNDS3JvVTRQWERmNVVwUUtBRGNBZFNxT2U0dTVYZzhKNldfaHdMc0VrQ2ZVam0tZ3VObFBYS081M3hTQ1N3?oc=5",
+            "source": "NucNet",
+            "pubDate": "Tue, 18 Mar 2025 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
             "title": "Neulise : le ministre de l'Industrie labellise l'usine Récyf « projet cathédrale », 40 millions d'euros d'investissement annoncés",
             "titleEN": "Neulise: the Minister of Industry labels the Récyf factory “cathedral project”, 40 million euros of investment announced",
             "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbDQzRktwdk5icFNhZ2RrU3lOUUY4WTVmNm03M1U1S1FPY2loNUJ1R3JVNEE3R2Zva3hYeVhuN1oxT2VwWWVabEVISy1lQ1EyMzNXNUxsSkxlRGl4Y3NMN2d5dWJyRk1Lbm96ckFFUWtvMTBHQk1jSEp0ZlBORDNYVzYtcGZLMVBGNGU1b3NfU2xhUXFxejUtNU9wRGg2d1lNU19HdU9vZTgwbTZmSWZRWE5nbzZwWWZGN016QUpLWWk4QTc1Nm1N?oc=5",
@@ -1858,22 +1826,20 @@
             "lang": "fr"
           },
           {
-            "title": "Framatome Wins Key Contracts As Belgium Prepares For Nuclear Extensions",
-            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWmNraEpOc2xhQk1JQlYxSTFlVTFQbEkxc2ZqQ1JGMkNPWVUybUNLSkx6ZEZ4V3hPdkUwU05yTHhhdlpEUGgtbmZtM0s0MUtMeThPRnU3OVQyS1JaNlNXUE9xT0RWYXNVS2J1U1VzYi1MTXpWaE04bGdNaFJGQ3ZpaXJGY2RVRVdxLTJRN1NJMmEyMlY5RlliUUVNSFMzWEd0Y0VUZk9iMjRNcmdzU2hCcFcwUGE4Ujg?oc=5",
+            "title": "Belgium Down To Four Nuclear Reactors After Shutdown Of Doel-1",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYy1rbVdCc1FkSGdtbXJ1UkNPcXRHM0ltcGd0aHNjNXhycTk3Vl9OaUhKZHQ4VzVpYkdiLWF5WFdyUW5vNzN3RHZJTGludXdVR3Ytc1RrcUpZUi1KRWxpaDRaY09ZYzh0TmppYm9BNXpqYXNCQndESW9LaTVnRmVseDBVZjRScGR1bjM3bWZzWnoyUk1SYmpsZW1nWk9BOFF0?oc=5",
             "source": "NucNet",
-            "pubDate": "Fri, 04 Jul 2025 07:00:00 GMT",
+            "pubDate": "Mon, 17 Feb 2025 08:00:00 GMT",
             "urgency": "low",
             "local": false
           },
           {
-            "title": "Ville de Hué : Un nouveau projet dynamise le développement industriel.",
-            "titleEN": "City of Hue: A new project boosts industrial development.",
-            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY3FYRmYxRmlxdjBGWElwUHZxeW0wUl9RSlgyZllVa3RJcHBQWTlxdnBIZ05vNEZoZDFoZGRvaTVTNFZNMlhSV2syRGtjNFR0MERrSFM5c0JXcmh0R3JGOU52VXZkajB3dGlPaTlNZThOTXFfQkVWVDVNTlkwd1lyYVp6VGRVSFJpVHhYTVFIQUVLM2s?oc=5",
-            "source": "Vietnam.vn",
-            "pubDate": "Mon, 14 Dec 2026 07:06:28 GMT",
+            "title": "Engie Shuts Down Belgium’s Tihange-1 Nuclear Plant After 50 Years",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZUxqaF9xYXhXOVVqM1U4Z24xQmo4NE1fUVpTQXRZd0hLVm50YlR6UW03dHNmalVSWi1hM2stWnBXeWROR0FXU2lFX1lqVGt0OHRwcnpfalJBdGhFOURLdmpmWlZsOWloWFRTSnZIbXhISFd5NGMwQ29fcjB4dmpIVzJWMWZHVy1zMnZzWkw0T0lSR0FWQ3g1b3hfOTlpYlFlQThYU2Rn?oc=5",
+            "source": "NucNet",
+            "pubDate": "Wed, 01 Oct 2025 07:00:00 GMT",
             "urgency": "low",
-            "local": true,
-            "lang": "fr"
+            "local": false
           },
           {
             "title": "Soignon, la marque de la branche lait d’Agrial, va investir 188 M€ pour créer une usine dans les Deux-Sèvres",
@@ -1881,16 +1847,6 @@
             "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOVlU4dEhDVUYxS0RDczBHenI4YkNzVTFGMHQyeXZaZU1NdXlaeUxwaXRwc3gzbnVSel9VNVkxM09hYndXOXNVamRubFROWHlaY2t1b3NhMkFpeDdpTXNZRW1OWFNFYWZWNEhfWV9KWWRON05kWVZ4aEE2dWl0VTZXcVB2ZnNiV3NfbzF1bGlycXZsR0hCSG9qRkVPVVg5QmNLdDVTTEk2WFZKNHd5X0hBVkRPaVR4WnlxeFR1cVFkVDNJYTJSTTVXZXY1WjRPVGZuNWFMTFl2R1pKWVNwZnpkc19yRDJ0NEV6ckNyVGhaWGZUWDVXQXFSeVlyYnRocWRUUUMyRm12RFY5TkNwbm9jR1o3X2c2cnJWUVQ4ZF9jYTRGME1PMW9vYUM2eU0tMDBhVU1aNw?oc=5",
             "source": "Ouest-France",
             "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
-            "urgency": "low",
-            "local": true,
-            "lang": "fr"
-          },
-          {
-            "title": "400 emplois, 6 milliards d'euros à investir : le groupe Tellos veut installer une usine d'intelligence artificielle dans l'Allier d'ici 2030",
-            "titleEN": "400 jobs, 6 billion euros to invest: the Tellos group wants to install an artificial intelligence factory in Allier by 2030",
-            "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOcnVBNk9PMW9CbnZWRXpXc0t5YzFXd2NfRGpGa0xTMkpKN0Fta0RXZVRsOTNCNlUwYWszQWFOTERmVDAxWmxJTDVRSkp6OWRiLUtYTjNQR1ZQWkY5QkFDZVZlSENDeDRZNzVGVWpnaWV5Y1pPX3pzRndKYlJaTENZMDc4ZzdKWjdnTkNIWXgzbHdDZ0ZMeUg4Tk51ZDVycGZldGlMS3NKOFZnSVEwQWVGa0dQZk04WFlQTmduLVN3OEZoeldEOHhlRjUzcWtBajZQS002eXY4eVFTcHFIMW4wZTNNb01jRXR4UHBJT0hxMDc2MWZKUExEQVZSRTh4bTlISndtNkk2ak1WOGVYaC1nUg?oc=5",
-            "source": "La Montagne",
-            "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
             "urgency": "low",
             "local": true,
             "lang": "fr"
@@ -1904,18 +1860,19 @@
             "urgency": "low",
             "local": true,
             "lang": "fr"
-          }
-        ],
-        "emerging": [
+          },
           {
-            "title": "ESG Knowledge Update | May 2026",
-            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zSGhUQWpNSnRrR3diM29Rb0JOWFpxLVZ1allVWVJ1c3pIRUhfT05GWEtDTVdkd0E3aTd5dDgxN3ktQWxpbC1UR09CNXRPRlROZ3ZIcWYxb0NrSnlueDJkSjhkTWthcVU3NzFTdTFkeXNXdFJzS0Iw?oc=5",
-            "source": "Osborne Clarke",
-            "pubDate": "Tue, 19 May 2026 07:00:00 GMT",
+            "title": "400 emplois, 6 milliards d'euros à investir : le groupe Tellos veut installer une usine d'intelligence artificielle dans l'Allier d'ici 2030",
+            "titleEN": "400 jobs, 6 billion euros to invest: the Tellos group wants to install an artificial intelligence factory in Allier by 2030",
+            "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOcnVBNk9PMW9CbnZWRXpXc0t5YzFXd2NfRGpGa0xTMkpKN0Fta0RXZVRsOTNCNlUwYWszQWFOTERmVDAxWmxJTDVRSkp6OWRiLUtYTjNQR1ZQWkY5QkFDZVZlSENDeDRZNzVGVWpnaWV5Y1pPX3pzRndKYlJaTENZMDc4ZzdKWjdnTkNIWXgzbHdDZ0ZMeUg4Tk51ZDVycGZldGlMS3NKOFZnSVEwQWVGa0dQZk04WFlQTmduLVN3OEZoeldEOHhlRjUzcWtBajZQS002eXY4eVFTcHFIMW4wZTNNb01jRXR4UHBJT0hxMDc2MWZKUExEQVZSRTh4bTlISndtNkk2ak1WOGVYaC1nUg?oc=5",
+            "source": "La Montagne",
+            "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
             "urgency": "low",
-            "local": false
+            "local": true,
+            "lang": "fr"
           }
         ],
+        "emerging": [],
         "esg": []
       },
       "macro": {
@@ -1938,19 +1895,70 @@
     },
     {
       "country": "Italy",
-      "fetchedAt": "2026-12-18T13:30:50.364241+00:00",
-      "highCount": 2,
+      "fetchedAt": "2026-12-21T16:29:01.723632+00:00",
+      "highCount": 1,
       "feeds": {
-        "competitor": [],
+        "competitor": [
+          {
+            "title": "Accreditamento SECO per tipo: Laboratorio di prova STS",
+            "titleEN": "SECO accreditation by type: STS testing laboratory",
+            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51VUVYLTB2R0hHR0xEbFB0Q0NEZGtLa3ZRSGt5X2h1NkhPUmt5b04xdmVJWUxOWHYwYVE1MFRDYmFzRWhYUUlSTFctTURoTFpsaTBaVjRQeVFKWF9vbDNRQ1NaZXZiNFFUTUIwTEFNQkdmSlJHVGNBbldmM3NjUQ?oc=5",
+            "source": "Staatssekretariat für Wirtschaft SECO",
+            "pubDate": "Tue, 09 Jun 2026 10:52:17 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "it"
+          },
+          {
+            "title": "Talete, accreditato il laboratorio analisi: certificati i controlli sull’acqua",
+            "titleEN": "Talete, the analysis laboratory accredited: water controls certified",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeV9kb0hZQjhyb2dkNmhSRHd2VG92c0NHME1JWnNJYXV3aDNqeng0ZVkyQ254bGh0VFVSSzl2QzBsYTNsYjlwZUdTaGFGaWNNd2lfcVFvRXJvMjB3TktyZmhtMVNtbUZZRkxQM2N2X1F3NjZodmo5R1ZNQ2ZIdm8ybDQ1TTJENzlNcHVXNkJyUG1HSkhBT3RwR3NvcURaOHRjem9BY2YtVQ?oc=5",
+            "source": "Tusciaweb.eu",
+            "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "it"
+          },
+          {
+            "title": "UNI/PdR 194:2026: le regole per la certificazione di tubi e raccordi in PVC",
+            "titleEN": "UNI/PdR 194:2026: the rules for the certification of PVC pipes and fittings",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRjRuZTR4TG5ib1lkM1hjemIxRkNzUE9fTmdVZS1yV3RPX09BN1pIV3ZHU2p5VnpTUjhsSDI2SjlWTHBwQzFYNzlKRm5Yamo3aU0waHZtbkpRRlQ2Z05HTjBQR1IxUWxBNm1fYWVpUlVfM20tcXEyOG9TSURFRXdaMzBFVXJiNTBLd0psOS1JRjFNeEUxampocHNGcEE?oc=5",
+            "source": "ACCA software",
+            "pubDate": "Tue, 28 Jul 2026 07:00:00 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "it"
+          },
+          {
+            "title": "Sicurezza Antincendio: il laboratorio di resistenza al fuoco di Istituto Giordano compie 40 anni",
+            "titleEN": "Fire Safety: the Istituto Giordano fire resistance laboratory turns 40",
+            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa09QUmdzWW9JS2tIYUdKalF3Skt5QUIzUnMzaWR4UmdqVVZNcm5BSy1oTFR1bWo5eVIwSlh3UlF2bnh2WWhMQ1lCZTJ5aXNWOXRDQTVVOXAwTDd2Sy1MckFBR3dVVTBiMTFyeWw1d2RFcjBSZENEdU8xMWVRdkRJNjhiVnp5X3hweVd2RkhoU1ZlQVRhVEY1eXFnRDlEVEpzU2xEY1diX0I3bVlCc0EzUlF6WHBqdDUzMXBEbDd2SzlsWUNJVGVnWkJn?oc=5",
+            "source": "Ingenio",
+            "pubDate": "Wed, 30 Apr 2025 07:00:00 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "it"
+          },
+          {
+            "title": "Lodi, Sal conferma l’eccellenza del laboratorio analisi",
+            "titleEN": "Lodi, Sal confirms the excellence of the analysis laboratory",
+            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZVUlaTXVzSDF6bW1PMm1RQzZGV1ZoVU1vSzZ4cm12cHI5X25hV3NsSWdXUXFNSEF5UVRjQWtjY2RnMjlscE9hRVhYeEpQUFV1RVhNS3luXzRmSlR3dk9FcU8teXNCSnRJckEtbjN0NURDckNTMmtVbw?oc=5",
+            "source": "Il Giorno",
+            "pubDate": "Fri, 24 Jan 2025 08:00:00 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "it"
+          }
+        ],
         "ma": [],
         "market": [
           {
-            "title": "Previsione del potere d'acquisto e calcolo delle scorte per le festività del Tet.",
-            "titleEN": "Purchasing power forecast and inventory calculation for Tet holidays.",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44U29rTC0yYXFacjhFOElLQy12NHM0OEJoRDJHRXJzdG95cHFZclMwY2hwNndvM3FrS3diS3hnQzAxV1N6eVpZZlZzWXJBb3lrVmg5bWI2bDZ4UTFkZWMwU3R5cDhIWDVFZk9yag?oc=5",
-            "source": "Vietnam.vn",
-            "pubDate": "Mon, 14 Dec 2026 04:31:22 GMT",
-            "urgency": "high",
+            "title": "Prodotti chimici per la regolazione dell'alcalinità: crescita al 2035 tra trattamento delle acque e processi industriali - Notizie e Statistiche",
+            "titleEN": "Chemicals for alkalinity regulation: growth to 2035 between water treatment and industrial processes - News and Statistics",
+            "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOaldWMi13Q09JbGpqbU5WcGNoQmt6ZGdYWWhDajBzanlXYW13YnExNi1uYzV3aTVvVWIxcnF4VVBmQWdpVk1DNFBTWlZ0SlJwWWV1SHo0bUtTWk1yb19HNVdXd19hbm4xRmQ1cFFWUmlkRWR2eFJtQzFHVnhlbkgwa1ZpbjdmWUJWdV9ndWxPZkdtUHJ3Q21McjdpNUlVQ2NnbGJPR0luQWwwNDF2eW1wRFlzdnFKMFlUdnNvX0RUYnZORDNkN2hBcXo1bF9DbmY3dEVZX0dSOGVYOV9tYjRWWXFNQWQxcklGSzd3?oc=5",
+            "source": "IndexBox",
+            "pubDate": "Sun, 20 Dec 2026 18:51:17 GMT",
+            "urgency": "low",
             "local": true,
             "lang": "it"
           },
@@ -1975,27 +1983,35 @@
             "lang": "it"
           },
           {
-            "title": "Certificazioni EMAS, Ecolabel, Made Green in Italy: un convegno sulla nuova normativa europea in tema di Ecodesign e “Green Claims”",
-            "titleEN": "EMAS, Ecolabel, Made Green in Italy certifications: a conference on the new European legislation on Ecodesign and \"Green Claims\"",
-            "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOV19QdkVwVnlleTJUTWc5Z0lLalQ5V3lwdUM2bGRFLXpYclhBQlVGT0NrN0dJZGJ6QWFnZHRlelU2eHJHUWdQdzRVWl9oa3BkSTB0UHZRa3ZMQkVja2FiQXlobF9WX0tvSkZHcjJ1QUVtdWF0RGFXQWc1bmszWGFfNkRCampYdmNSbm96dkwzNUx3SFd3TFpoOHNoWVg5c1puMlhYSkZjSWZZaGlTZGVKSlVwbnRnM1JmbWpkdHZtckVMVjFpQ0sxMFdBT3NZa0Z0cUhTQXNRU2xpcUpoVGhoVFluOGJaVy1xa2ZRemRSU3A?oc=5",
-            "source": "Ministero dell'Ambiente e della Sicurezza energetica",
-            "pubDate": "Mon, 26 May 2025 18:04:40 GMT",
+            "title": "Certificazione cyber: freno o volano per le piccole imprese?",
+            "titleEN": "Cyber ​​certification: brake or driving force for small businesses?",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNUdiS3ZUOGxnamw0SGlRNmxVR3p1OE05Nm5zWXV3SzBZemdZaXU5ZzB3NHM3SXVkTENyWUc3cGNJcFRDZDJkN2ppTFhUYWI2TGx4dXdoeG1uVmtfNmxsVkVLWFNvZXVoRnFtY3dWSFZJUFZQYnZUM3ZBSzZPRnl0TUhKYk9iRzVUQTZabVdDMHpGRGRtVFVESDlQUlFFamdm?oc=5",
+            "source": "Agenda Digitale",
+            "pubDate": "Tue, 16 Sep 2025 07:00:00 GMT",
             "urgency": "low",
             "local": true,
             "lang": "it"
           },
           {
-            "title": "Arriva il nuovo regolamento Ue sugli imballaggi, il Ppwr",
-            "titleEN": "The new EU regulation on packaging, the Ppwr, arrives",
-            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQM1lJTEtJa1pDU3ZQZngtMVBrcnk3czgydHU3Sk05X3dBUjJOWlgyLTJoN0FQalc4LWhWOUt1LXJybXVDWXhWNTdUUDh1dHlvbVIyS1NIdy1vNzV5S21qMzdLZmlFcGp4dXUtNFZJYTBXV0tZaWRYNjhZZXVoNThLNVBQdVR0N0xINFFZ?oc=5",
-            "source": "Il Sole 24 ORE",
-            "pubDate": "Wed, 22 Jul 2026 07:00:00 GMT",
+            "title": "Sistema ETS marittimo: evoluzione normativa, criticità e prospettive - DB",
+            "titleEN": "Maritime ETS system: regulatory evolution, critical issues and prospects - DB",
+            "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPdUxIM1JCOW9BTzE5cHZmdlJSMGlFVlBwclVzdV9oa0labjYyY3ZtV3FwR3E1VGdVMzctcmlzM1JUaXJpeGYwa0U5NGltNWNHbDN2a0ViX3R0THQwR3dVS3pHeU92SFA1LWJqNTViSXFjOGF1NjlWeVppaW9TbWFNQlE4NW8zR3dMdC1HS1dWUi1felRWOElNVEJWbUM3cmhhUFhGQnQtc193VFpNdnVYeENaa3RWQU5LUDl4ZmduTms3dVUzYTRKSnlkbWVSd2JUc2xDeU5xVVJNTXNBSUZKbURhYUJnczlod1lFQW54RnZLZ2xnaGZoM2RmMDlBRUpRYUF5TWU2Z28tNXNC?oc=5",
+            "source": "DB - Non solo Diritto Bancario",
+            "pubDate": "Tue, 22 Jul 2025 07:00:00 GMT",
             "urgency": "low",
             "local": true,
             "lang": "it"
           }
         ],
         "regulatory": [
+          {
+            "title": "Global Hydrogen Technology Testing, Inspection and Certification Market to Reach $11.8 Billion by 2031",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMlQxZnRxeGpVb2l1WThtMDNTbGh1a01EMW1YLW5xWnJ2REMtZlRNS3RXUWFIc19hZDdBRi1EaTlhQ016NzZ0X3pHdzdEZjMwTko4M0ttU3Q5YVVxbFlZMDRHUUJNajY1TnBYdTdmRDV1S2NBb1ZwUTQyZ09ScFFfZ0J0a0lxZ200N3h3cU91R21XYzJLSzJBNUladFY0OERLbWxadg?oc=5",
+            "source": "Yahoo Finance",
+            "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
           {
             "title": "Europe Testing, Inspection, and Certification (TIC) Market Size, Share,Trends, Growth Analysis Report, 2031",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSlMtTlo3Q2Nmd1FseWt1YUYwbndjRHBaa2tuams4XzZqX1pTenpEc2dzbkt4Vmk0elRjT3FuclVIMHNfNC1ycmJjaDNBb3BkSUl2Vm84SGhya2JVY3JEY0dKMzVVLWQyaDJzb3ZrVWZMNUJ4WUE3WC1PV1pMbVVtOEtvcGR3X1k2NmNMRDBzWV9lSjFFeldKa0dkMnRWMkh3ZWllM04xOUI?oc=5",
@@ -2027,14 +2043,6 @@
             "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT",
             "urgency": "medium",
             "local": false
-          },
-          {
-            "title": "Europe Battery Energy Storage System (BESS) TIC Market Size, Share,Trends, Growth Analysis Report, 2031",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQU5jclZ6Z01vVUhhQV9VNWh5MVVuQ2RfUFh5XzNzNGMyWnlDUzRvWWhYa0lOZVo5cmNaYWFPSktwV1BBOXdPRXpOSmNlZXphN1lGSm53N0hUNEtiVmEtM3V1TGRBRkdqQW1hX0EtRC1xdUp1bGRtb19mZE5nYjk5aHQ5NTRqRGNH?oc=5",
-            "source": "MarketsandMarkets",
-            "pubDate": "Thu, 01 Oct 2026 07:35:20 GMT",
-            "urgency": "low",
-            "local": false
           }
         ],
         "tenders": [],
@@ -2045,14 +2053,6 @@
             "source": "Il Sole 24 ORE",
             "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
             "urgency": "medium",
-            "local": false
-          },
-          {
-            "title": "European Solar Test Installation",
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFF4eV9OdS1Tel9fRi1KV01tcXRWNWlkenkyY1BBRzdlVm5XTVhVNE41NFcwYjBmS01YZUJ3S3MtVWx0Z2hqc0VsMDdsRmdHLThTYkdYUFIxa2lqNGMwanR6SUtWdXVWLUoxdF9teXcxNTBFVE1FR1gwMlREUDAxa1hZSG5abldtVVROYjl3Z0hJcGQxMXNZNWxvcm93b0duclpzVw?oc=5",
-            "source": "EU Science Hub",
-            "pubDate": "Tue, 18 Aug 2026 14:57:48 GMT",
-            "urgency": "low",
             "local": false
           },
           {
@@ -2098,6 +2098,16 @@
             "local": false
           },
           {
+            "title": "Tesla, fabbrica di chip in Texas: investimento da 8 miliardi",
+            "titleEN": "Tesla, chip factory in Texas: 8 billion investment",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONjN6SGRiODJsVTI1QS05cmRUREFqb3pYRnVub0g3WnVmM2RxNEVNVV9oMU9xaXh3MllaVUdlWm53Sk5Sa3B1NDFIWTRra0V6SEJ4MWxhNk15ZWxTY2lOVFI2MldHZTAzR3dMX1RmVEhRRElGYkxEazFkOXJVbVJzaXRmdTlSZHNGREFFNjg5MWczWlNfbHI0?oc=5",
+            "source": "Elettronauti",
+            "pubDate": "Sun, 20 Dec 2026 21:00:19 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "it"
+          },
+          {
             "title": "Audi sbarca negli USA con una nuova fabbrica: investimento da 4 miliardi e 4.500 posti di lavoro",
             "titleEN": "Audi arrives in the USA with a new factory: 4 billion investment and 4,500 jobs",
             "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNazlfaUt6NTJOWlV0Ri1RM09LOWFYY3J6RW12cUZtbmw3Z1kzQW5heXRGbDAwU0NwdTFOMGJEWVNOS2pjcHcza1R1RTVuV19YOVg1dk1lRUpyQnUzSm1FakNvei1KZWZERlpyNk5ScjhsT1ZLUThYR3JXME04b0xkX3dPaXE3bTBLYXUteHBsVWktZjlVWTRqc2c2NWlUMHNzM3lSZlk5cHFncmg4SHh0YWdibnpYM0d2elNCb2lnbEJfWTVldkxN?oc=5",
@@ -2108,21 +2118,11 @@
             "lang": "it"
           },
           {
-            "title": "Città di Hue: un nuovo progetto dà nuovo impulso allo sviluppo industriale.",
-            "titleEN": "Hue city: a new project gives new impetus to industrial development.",
-            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZDNLbGc0eWpqSmEtbG5MQ0NubDFERktJTURNWHM0cjkwcUdMbXVZMERxMkRWMXRWQW5zbjk0TUxpbDJsTGlDUnVRN3FTNnBkRVlwMTN2WDBodzVuMjVBeTNxcHlySjRXWk93OTNaWVFZNjQySGU0X2tJU2dpWFZYOU16bFQwN3d3VUR6V1kzTUpjWjg?oc=5",
-            "source": "Vietnam.vn",
-            "pubDate": "Mon, 14 Dec 2026 07:55:40 GMT",
-            "urgency": "low",
-            "local": true,
-            "lang": "it"
-          },
-          {
-            "title": "Nasce la prima fabbrica europea di palloni stratosferici: investimento da 16 milioni e nuove assunzioni. Le foto",
-            "titleEN": "The first European stratospheric balloon factory is born: 16 million investment and new hires. The photos",
-            "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPYU9TYk1ScnNVN1JKemVWeEEtUHhpc1JRY1NlRzZ6YmduQk1OcHh5YlZyRkVReEtGbHRNMk9OVjhMMW9OLTNfNkY4ZUFBc0VjSUdZZ1RtVHJ6bWpYdklsVmp0QVA3Y2pmbk9SZ2RfZGt2NXpJeHhKeDJqWEpYREFWUUx1MVlWSVFlU09BeGwwdU5lNm1hTlU3YkFTaFQ1c2NCRkpDMlAtelZ3U3FnMmxvZzFvc3lZVEpWcTJMTXZVTTBZWmdZdHFDMGJLSU5SeU1DMDZsOVZ2MllacUJyWGUyMm9OWlB2YVV3WWJIa1lob0M1Rm9aaWlRTQ?oc=5",
-            "source": "Buonasera24",
-            "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
+            "title": "Manucor SpA, presentato il nuovo piano industriale: 100milioni di investimenti e una nuova linea di produzione - Filctem",
+            "titleEN": "Manucor SpA, the new industrial plan presented: 100 million investments and a new production line - Filctem",
+            "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQMDVoY29HNVZZNUNUWExSdEpnZ0xiZ0RJenJObVVmb0lOc0did0NWbHQ5ZHJIaGpxQ05iNWFmVEdXT2tkX05Ycnl0eEJpbHhuV2lIbmo2TG9nSkxVTWljbzhxOUpKaHVOdlpIMGtGSXdwNkstQnFsS2k3MS1BMEFYakFCSmxreEZSMEkxTllyQUl4XzdlT3NsalJEV0hmV2pPZlM2UGpFazQ2Yi1aUXNlSVRjWjJ2aG5Uajg2YzJXZU1iNlF3VkVjWVlwdUxsejhlcTEwaFMxRVg1UnZFZzJ5b192RGtRUVV0cFRMRmVhU0U0ZFU?oc=5",
+            "source": "Filctem - Cgil",
+            "pubDate": "Thu, 09 Jul 2026 07:00:00 GMT",
             "urgency": "low",
             "local": true,
             "lang": "it"
@@ -2139,6 +2139,38 @@
           }
         ],
         "emerging": [
+          {
+            "title": "europe Sustainability Certification Market Size, Share,Trends, Growth Analysis Report, 2030",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMXNsN3N2UkpsR2xqNFdVb28yazE0b0E5NTRrMGRsMVRVd2Y5aW1nbXhXMVVscE1aSnd3czhiakNqbmQ4NU5sdHloVWRrMHd5d3phbGNTVEw3ZWVWZTZIc29Va19LWklXVnFINnZkbmpDQkhZdzlsTHVnaTBlU0dQaXJ5V1RybWdneW14TVpFMDJ5QVJ1Vi1ibWUwWlNGU0c5djBz?oc=5",
+            "source": "MarketsandMarkets",
+            "pubDate": "Wed, 19 Aug 2026 14:44:24 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "EU Digital Product Passport Rules Set to Transform Global Supply Chains by 2027",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVkpSVlBDWnFyT19WdWlpN1kzYlRqcTBudmh1MzYzTlhueXNWLUpmTFIxbVpPT1hPTGRUUXV2cGFzVk5ZNDA2VGs4QkNnUzYxaUljOUM4ZE91RkdHblJWRTdVRlJRYW1MZ1JUdjhMX2o5cmxWZ3psSHlxN2E2TjR1ZzBseTU2Vmp1NTVOVTVtejVCMVF1SlI0Vm1yUnJoZkc1M1E?oc=5",
+            "source": "ESG News",
+            "pubDate": "Tue, 24 Feb 2026 08:00:00 GMT",
+            "urgency": "low",
+            "local": false
+          },
+          {
+            "title": "2025 ESG Regulatory Outlook: Resilience through Strategic Reporting and Risk Management",
+            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVnVib3JBZ04wdWJQcVhnVndpX0FDUVR6YkI4WVFHXy1kTEpSZDRfaVRZQ1F1RkIxT19MQW1IRXVLQllPOV9ZTEUzdmxkRnVEcDZ5cmVxR3E2SzBCUUpWNXhYSFllMTl2VkJMZzFrdkRuZzVsNzB0Ujg0WGNGS1RjU09qbkVUQ2hLcnpQOHNRbGJFZkxkdUJOTXN0QmM2S1YyUDROR2tGV1VsUVYwX0tBc3FpRmFKNnUxS2F0V3R1XzZ0ZENt?oc=5",
+            "source": "Oracle Blogs",
+            "pubDate": "Wed, 29 Jan 2025 08:00:00 GMT",
+            "urgency": "low",
+            "local": false
+          },
+          {
+            "title": "Matthew Ekholm | DPP and Circularity Specialist | Protokol",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUlBBNTRnS01nWE13M2M4blByTmIzTWZNbk1qQTlhMTJGMktEMTFwTWFUa2JJMTI3YUN5cnFLdHRGcVJ5XzV1NnRQZjJ1YlVZMDNnTk5FaTRmV3paQ1JRR0h2dFI5R0xjb3Y1ZG05eDVLZ0QzWUhKcTYyZXlaLUViWVVJcUlhVE5GdHBmUXRB?oc=5",
+            "source": "Fibre2Fashion",
+            "pubDate": "Mon, 09 Jun 2025 07:00:00 GMT",
+            "urgency": "low",
+            "local": false
+          },
           {
             "title": "Idrogeno • Scarica il whitepaper",
             "titleEN": "Hydrogen • Download the whitepaper",
@@ -2178,26 +2210,12 @@
             "urgency": "low",
             "local": true,
             "lang": "it"
-          },
-          {
-            "title": "Cimbali Group, Report di Sostenibilità 2025: LaCimbali M40 riduce i consumi oltre il 30% e anticipa gli standard europei",
-            "titleEN": "Cimbali Group, Sustainability Report 2025: LaCimbali M40 reduces consumption by over 30% and anticipates European standards",
-            "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOYmlOSFh4OENHRWU2azVMTHJ1WVJhLTR2cjE2Nnd5c3RQYXlrVDVtSWpMdDR1WnBFQ2dKbzVJT2xNeC03UkthMVBMUnAwZ1BsbkZ0Q09BZEF6dVIxWUVaVHl0UWsyM1FpN0RpVlMxOUtlS1QzTVEyb0ZyNnJVTzhRVkZ1TDJPRzRuak9NQTlHaDN6LUpoYTY4YTI4YUUyYnktdllQcWJQbm92dlJZVFNQRlI3QXZDUkM0V1lNYzhNZDQ2SGlNMGpOejdNQ3lBLXBvcUNLcFl0dVVUN3NqLTc1TERPOG16RTQ3blNYMkFudXJnVnRILTNGRkQ3cHhmNHdXT2dOZjJid2ZRdw?oc=5",
-            "source": "GazzettadiMilano.it",
-            "pubDate": "Tue, 21 Jul 2026 07:00:00 GMT",
-            "urgency": "low",
-            "local": true,
-            "lang": "it"
           }
         ],
         "esg": []
       },
       "macro": {
-        "gdp": {
-          "value": 0.62,
-          "year": "2025",
-          "source": "World Bank"
-        },
+        "gdp": null,
         "inflation": {
           "value": 1.53,
           "year": "2025",
@@ -2212,7 +2230,7 @@
     },
     {
       "country": "Switzerland",
-      "fetchedAt": "2026-12-18T13:30:55.774338+00:00",
+      "fetchedAt": "2026-12-21T16:29:36.753745+00:00",
       "highCount": 1,
       "feeds": {
         "competitor": [
@@ -2260,6 +2278,16 @@
         "ma": [],
         "market": [
           {
+            "title": "Weltmarkt für manipulationssichere Streifensiegel: Größe, Trends und Prognose bis 2035",
+            "titleEN": "Global Tamper-Evident Strip Seal Market: Size, Trends and Forecast to 2035",
+            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNTF1cTgzNFMtN2tISlFKeGxETXB0MG9LRkRKdzhJcFc2TUdLZVY2SGVGYWdVVkpNYmE3RGN5VlhLQV9ydXdiSlcyV3gtdmNvelNHdjBMMHd4RGFmYW1FYUV1cEU1Vi1tQlFYQWttZ1RWRU53dmIwSHliZ1lyZWg3djhLNkpQdk0wZGF6UTNTR1RZVkg3MTljYXAtbXdMLUJaSktoQlk5WV9MaldsSy1xbHVDRE9tcHl3VGkzMUtreDlJX1ZQ?oc=5",
+            "source": "IndexBox",
+            "pubDate": "Fri, 18 Dec 2026 14:26:10 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "de"
+          },
+          {
             "title": "\"Macht mir Angst\": Warum Kinderärzte um lebenswichtige Medizinprodukte zittern",
             "titleEN": "“Scares me”: Why pediatricians are worried about vital medical devices",
             "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPal9MY2RJb1hVY0NibTBWZ1FqSi0xLVZsemNaejgwb3A4XzlmZHRqbzZPVER2dWZfaEhqa0J3M01GaVhia2xocmtMS0dWVTJuWkhFZG9pSzRsSUNkcDFFMHYyQmF2cXFzbG53X3lkY1NiNEd0Skp2LUZIZWFKcE1reXVJakpIcXZTSVZ3S0NMeDEyRzEzZE1vaEpVNHBKMnlrUzdHaGxfUmUwN3NSaEd1dzBmNi1pSzV0aG16dG5jd0w5ZlQxMXFUTzk5OHdqbXAzOEp5X284Q2E5UURaaGxDaFJqdDBlRlZ1YnVQdUZR?oc=5",
@@ -2302,6 +2330,14 @@
         ],
         "regulatory": [
           {
+            "title": "Global Hydrogen Technology Testing, Inspection and Certification Market to Reach $11.8 Billion by 2031",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMlQxZnRxeGpVb2l1WThtMDNTbGh1a01EMW1YLW5xWnJ2REMtZlRNS3RXUWFIc19hZDdBRi1EaTlhQ016NzZ0X3pHdzdEZjMwTko4M0ttU3Q5YVVxbFlZMDRHUUJNajY1TnBYdTdmRDV1S2NBb1ZwUTQyZ09ScFFfZ0J0a0lxZ200N3h3cU91R21XYzJLSzJBNUladFY0OERLbWxadg?oc=5",
+            "source": "Yahoo Finance",
+            "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
             "title": "Europe Testing, Inspection, and Certification (TIC) Market Size, Share,Trends, Growth Analysis Report, 2031",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSlMtTlo3Q2Nmd1FseWt1YUYwbndjRHBaa2tuams4XzZqX1pTenpEc2dzbkt4Vmk0elRjT3FuclVIMHNfNC1ycmJjaDNBb3BkSUl2Vm84SGhya2JVY3JEY0dKMzVVLWQyaDJzb3ZrVWZMNUJ4WUE3WC1PV1pMbVVtOEtvcGR3X1k2NmNMRDBzWV9lSjFFeldKa0dkMnRWMkh3ZWllM04xOUI?oc=5",
             "source": "MarketsandMarkets",
@@ -2332,23 +2368,15 @@
             "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT",
             "urgency": "medium",
             "local": false
-          },
-          {
-            "title": "Europe Battery Energy Storage System (BESS) TIC Market Size, Share,Trends, Growth Analysis Report, 2031",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQU5jclZ6Z01vVUhhQV9VNWh5MVVuQ2RfUFh5XzNzNGMyWnlDUzRvWWhYa0lOZVo5cmNaYWFPSktwV1BBOXdPRXpOSmNlZXphN1lGSm53N0hUNEtiVmEtM3V1TGRBRkdqQW1hX0EtRC1xdUp1bGRtb19mZE5nYjk5aHQ5NTRqRGNH?oc=5",
-            "source": "MarketsandMarkets",
-            "pubDate": "Thu, 01 Oct 2026 07:35:20 GMT",
-            "urgency": "low",
-            "local": false
           }
         ],
         "tenders": [],
         "standards": [
           {
             "title": "TIC Holding Schweiz acquires AC Contrôle",
-            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYW1mZlpkWlNNUjAtNXhmWEdWZHZRNGVDaXhmc0s1N1FuT3ZKSHVtaDVNVHViR2lUQ3ZIUjdFQ1Z0ZDI0cDNsa2plOFNXVXdQalNRR1J2TXdud29lNmxOVmpHSUZuWjFaTmdrQ1BEOHhRcWYzbXo0eWhVWndoeXhfVk03bFlXYVc5cWxoQ3FkQVd4SVBtcWIzdk02eV9RY0ZuOTNybmpvRTA4WkdfbDVMVm9zb1_SAboBQVVfeXFMT1dXRmE2RmVUMklKM25JbjBxOFVON2ZVSFFsRlo4ZkFQanhSV3V1TXBwUzROWVZIaEoySXNBMFNaN2pNNks3cGxOWWdKSVBLTDYzV2dvVUtlUXhvZVp4bHJPeWVHQnRtZjViZW9xYllIZUNQekNfSFNmVXpqNjMtLWFTU3RrMGI1Ti1ZTDJaY0VsWVFyNFlkMkR5NTVnZ25KVVRJN1ppeFdfcVJhTmdUbF9aV3Y1emE3RDhn?oc=5",
-            "source": "The Manila Times",
-            "pubDate": "Thu, 17 Dec 2026 08:46:18 GMT",
+            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSjl3cWtqTEFnbWlsNE1OU2ZvQldGcVlNT2hwSXRFTGVkc2RlbTRiMjREa3dPZWNjZmIyeXB3T3Rvck16Y2ZsY1ZXQ0VZdVhXWXVIV25HM2dfYUZ6ak5DSTA3dlJveFc4UUJVN2h1eEpISmVNT0VISGJVQzVhdmU3UVA3d2o1YWY0U08xMk1VV04tc0dRQ0pTRmViaFZObElhak9INzFtbDFRWmlBa3RYNm5TY3F0UFhRdEh3M0tLRXFpaV9VM0p6aUg0Vko0X3lpNkFkSQ?oc=5",
+            "source": "GlobeNewswire",
+            "pubDate": "Thu, 17 Dec 2026 08:10:02 GMT",
             "urgency": "high",
             "local": false
           },
@@ -2444,16 +2472,8 @@
         "esg": []
       },
       "macro": {
-        "gdp": {
-          "value": 1.3,
-          "year": "2025",
-          "source": "World Bank"
-        },
-        "inflation": {
-          "value": 0.15,
-          "year": "2025",
-          "source": "World Bank"
-        },
+        "gdp": null,
+        "inflation": null,
         "interestRate": {
           "bank": "SNB",
           "value": "1.00%",
@@ -2463,8 +2483,8 @@
     },
     {
       "country": "Spain",
-      "fetchedAt": "2026-12-18T13:31:00.477890+00:00",
-      "highCount": 0,
+      "fetchedAt": "2026-12-21T16:30:10.862593+00:00",
+      "highCount": 1,
       "feeds": {
         "competitor": [
           {
@@ -2488,11 +2508,11 @@
             "lang": "es"
           },
           {
-            "title": "Laboratorio geoquímico San Juan impulsa análisis minero",
-            "titleEN": "San Juan geochemical laboratory promotes mining analysis",
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxeUVnRXN2QThOZzJiWlp5ZWV0eWJhdktINzFKRUwzZ1RZUnNoRHkxVW90VHc4eGtMV0VlcTJzelJGMEtqUzd3djlsWTRFek1YQTYxQ1RjcVgxNWhJT3ktdTFJRHdqel9xbDA5RTFndW1zSVJU?oc=5",
-            "source": "Acero y Roca | Magazine Minero",
-            "pubDate": "Tue, 28 Apr 2026 07:00:00 GMT",
+            "title": "ARCSA reforma las Buenas Prácticas de Manufactura para laboratorios",
+            "titleEN": "ARCSA reforms Good Manufacturing Practices for laboratories",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVDhYZVBCcERVOFJVMXllUkNhU1Y1OThYYmJVbVE2YjBDYmItZEM0VmJMclFkSGk0ZXVxVzFteXJEU1M0QjNxb0JMWUdwNkppbzkxMVQ3emRXVUpmaUxySVlhNnFYXzlDQVREdFpwT21zd1YwMjRtWnlFTnpNVXdacTRVTlhrbGcwTG1jeGJOVlVsM09GZ2Rzd1pCLVZkTkVFMU5j?oc=5",
+            "source": "Lexis Ecuador",
+            "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
             "urgency": "low",
             "local": true,
             "lang": "es"
@@ -2508,11 +2528,11 @@
             "lang": "es"
           },
           {
-            "title": "Un patrón en las compras: laboratorios con historial de fallas siguen en la cadena de suministro de hospitales",
-            "titleEN": "A pattern in purchasing: laboratories with a history of failures remain in the hospital supply chain",
-            "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcURZWlRnSnI0N3hZR2hvNjNBblFiT1N2cVVkWmg5dzhRSW9xZW5OTFoyY1EwaG40UVl2OUh4WHFfeUpzd1JGS01yZEszTnByd3R3M25xMUxZWmV6Z0NGSUFNT2FWU1ptQkxCR1lPWW5MU3p1RWNFU2RwUTNPZWRfRnVqR1BtNmZxcHVLT3o3WmM0QzBYWGZDcm1URGNnRkJFWDNudk1EX1lER21NM1FtTlNGbG03LWxMY1NWV0RkZ3RLR3ZnR1BMVEx3dDNIUllENi00NmRTZ2lpYzZ2?oc=5",
-            "source": "Salud con lupa",
-            "pubDate": "Thu, 12 Feb 2026 08:00:00 GMT",
+            "title": "Buenas prácticas: solo 4 de cada 10 laboratorios inspeccionados lograron certificación",
+            "titleEN": "Good practices: only 4 out of 10 inspected laboratories achieved certification",
+            "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQllyU0RVRkJOM1ByRG9jcGZ1Z2ZzQ29pY2pNalViUnV5VGRaUVBhY29pSzZFVDgtQ0ZoWk50SmhFbHVuN0pBMjQ2dl8yRzRUamJGM0I2WkZLNDVWQjdNX0NXamQyWmJDRjJzQkxwZ2psQ2tYelgtMWVIbk1wdlFJV25aeFlkRThQcXNodUVHbnBqQkdHWXpUYVFGSjdXMmJQVzhkMzlMdUV6T1RtazQ0UXpCSGdPd0Fxejg5QTgyYWJjN0xFWWpiVE8zdF9BUQ?oc=5",
+            "source": "Gestión",
+            "pubDate": "Tue, 29 Sep 2026 07:00:00 GMT",
             "urgency": "low",
             "local": true,
             "lang": "es"
@@ -2531,31 +2551,11 @@
             "lang": "es"
           },
           {
-            "title": "Las empresas deberán certificar la sostenibilidad de sus envases a partir del 12 de agosto",
-            "titleEN": "Companies must certify the sustainability of their packaging starting August 12",
-            "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSEFRWXF2Skw2Yk51TTIxWDh0Z3pKNDhjd1E4WHZ0X2IydDRoNjdRR0MzUUxuMTl6Ml9VS0h4V2tVVGlWX2lLMkZzWDhINkJ2eG0tZ0Z6VnB6Tl8zY0I4MDFWejlCczZOSUt4LUgwRVpLb1BKUTFwX2stNFIwenBiSkpsdEFoOERzUE5zeDdQbnB4UzJoLTEwOGVPQ3laWjdKZ001Q29md2RRTXp0SGcxTVNKTldmQlN5MUxnU2xNOFRFY3ZndkMydHJ2Z2xkMWJNVUp1SnE2MExFQQ?oc=5",
-            "source": "Interempresas Media",
-            "pubDate": "Wed, 20 May 2026 07:00:00 GMT",
-            "urgency": "low",
-            "local": true,
-            "lang": "es"
-          },
-          {
             "title": "Por qué el aceite de palma sostenible ofrece una ventaja competitiva | World Economic Forum",
             "titleEN": "Why sustainable palm oil offers a competitive advantage | World Economic Forum",
             "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbFZOSXRtcnM2NldMYWQxOTVmREVxUXJQLWZLbU9hbTY0X2pSV2lBSlBwWFpiZUhMbzVmOFMtazhueS1qNUVSWTNKODN4bWMxWnE5eU1CYU52RU85bjJJcFM2RnNjaDJDOVE0dlBkYzE1dnM2OEI4UndUQXBxT0FZeEs1cWpzV2xHX3F5V0NjVDJlWUQzeENHa3I4S2FFYXlyWl9UZnlkOUhVbVY5WTd5Ymgyc05QY1ZE?oc=5",
             "source": "World Economic Forum",
             "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
-            "urgency": "low",
-            "local": true,
-            "lang": "es"
-          },
-          {
-            "title": "DOG 25 del 6/2/2026 - ORDEN de 9 de enero de 2026 por la que se establecen las bases reguladoras con carácter plurianual (2026-2027) para la concesión, en régimen de concurrencia no competitiva, de las ayudas al posicionamiento de las empresas gal",
-            "titleEN": "DOG 25 of 6/2/2026 - ORDER of January 9, 2026 establishing the regulatory bases on a multi-year basis (2026-2027) for the granting, under a non-competitive competition regime, of aid for the positioning of gal companies",
-            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMTc1VzJBT2xlcnBSdDdHSnVlb0pKcTAtVnp2UWF6NGxDd1ZlWVExQVhSRHhocGJUbVlBLU5MRDh2aktOQk1CcDdLbTM3Smt6bUZ6VHZkZUVCd01paF9HQjQ2cHQ4WlBxZGcxeDVXWU80NzJmbW9aMXZhLWg1WU1VMDBOZ1ZZblYxWDFF?oc=5",
-            "source": "Xunta de Galicia",
-            "pubDate": "Fri, 06 Feb 2026 08:00:00 GMT",
             "urgency": "low",
             "local": true,
             "lang": "es"
@@ -2569,9 +2569,37 @@
             "urgency": "low",
             "local": true,
             "lang": "es"
+          },
+          {
+            "title": "MINEM acelera regulación de hidrógeno verde para consolidar al Perú en el mercado energético global",
+            "titleEN": "MINEM accelerates regulation of green hydrogen to consolidate Peru in the global energy market",
+            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbG9ISlozdnhvYnhFVHpBUHRLR3F3S1poY2g1TWFmU1Bwc3BXaU5xT3FmTGxwTWN6RUw3UEZwYXhka3BZNFVwS2VyVDJNY2NkVE9jS3Roc21hRlhjMmhhd1pEOXdFVzZ6N3l5RzVvemVoSlN5UXozWV80QndOVUdqT3VOTDBFcUI1Q2VfdjUyTEE0UldPV3hOZzZkMEZBVm1RVGJxSGhJQzdwaV9mMmVpQWEwdENkLVVGcGthUVdxdXdVRVFXMlg2NktSQlhDaEpSdjllYQ?oc=5",
+            "source": "BNamericas",
+            "pubDate": "Mon, 19 Oct 2026 07:00:00 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "es"
+          },
+          {
+            "title": "Economía publica norma de emergencia para certificar el cemento",
+            "titleEN": "Economy publishes emergency rule to certify cement",
+            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbWlxOC1XQzFqM25QQjlOWE9mY3R5SVdJZ00wcnRfbExPbWRVem1NbXFZM0V4ekd3MmlwcWVjR2VQSE1fLXZ2OVZyNWQ2TU9oLWtnaVkwYXN2eDNkVkdSaW9DNzd4S0xNMThETm0yMTNZeU44ZWpRNjU2dmhPdU9SRUpUMmJ0YzloMy02dVg4UXZwT1lBT2doQ0VpVHVqN3ViYTdzRUMwdk5RQ0FWREo4dGhNQkZXeWxsRWc?oc=5",
+            "source": "La Silla Rota",
+            "pubDate": "Mon, 02 Nov 2026 08:00:00 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "es"
           }
         ],
         "regulatory": [
+          {
+            "title": "Global Hydrogen Technology Testing, Inspection and Certification Market to Reach $11.8 Billion by 2031",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMlQxZnRxeGpVb2l1WThtMDNTbGh1a01EMW1YLW5xWnJ2REMtZlRNS3RXUWFIc19hZDdBRi1EaTlhQ016NzZ0X3pHdzdEZjMwTko4M0ttU3Q5YVVxbFlZMDRHUUJNajY1TnBYdTdmRDV1S2NBb1ZwUTQyZ09ScFFfZ0J0a0lxZ200N3h3cU91R21XYzJLSzJBNUladFY0OERLbWxadg?oc=5",
+            "source": "Yahoo Finance",
+            "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
           {
             "title": "Europe Testing, Inspection, and Certification (TIC) Market Size, Share,Trends, Growth Analysis Report, 2031",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSlMtTlo3Q2Nmd1FseWt1YUYwbndjRHBaa2tuams4XzZqX1pTenpEc2dzbkt4Vmk0elRjT3FuclVIMHNfNC1ycmJjaDNBb3BkSUl2Vm84SGhya2JVY3JEY0dKMzVVLWQyaDJzb3ZrVWZMNUJ4WUE3WC1PV1pMbVVtOEtvcGR3X1k2NmNMRDBzWV9lSjFFeldKa0dkMnRWMkh3ZWllM04xOUI?oc=5",
@@ -2603,14 +2631,6 @@
             "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT",
             "urgency": "medium",
             "local": false
-          },
-          {
-            "title": "Europe Battery Energy Storage System (BESS) TIC Market Size, Share,Trends, Growth Analysis Report, 2031",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQU5jclZ6Z01vVUhhQV9VNWh5MVVuQ2RfUFh5XzNzNGMyWnlDUzRvWWhYa0lOZVo5cmNaYWFPSktwV1BBOXdPRXpOSmNlZXphN1lGSm53N0hUNEtiVmEtM3V1TGRBRkdqQW1hX0EtRC1xdUp1bGRtb19mZE5nYjk5aHQ5NTRqRGNH?oc=5",
-            "source": "MarketsandMarkets",
-            "pubDate": "Thu, 01 Oct 2026 07:35:20 GMT",
-            "urgency": "low",
-            "local": false
           }
         ],
         "tenders": [],
@@ -2632,6 +2652,14 @@
             "local": false
           },
           {
+            "title": "Dcoop renews recognition of the IOC and accreditation of ENAC for its laboratory",
+            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd2MtWkkyQmJ3RDFjam4yUTIwZXFteFNXXzZwbVBPVXlhSFBHWW0zTUdQNFlybGtIcEtqNy0xc1FGb1dnVTBkOC02Y1Z2RWIySDhOdEVkQ0k1VkhXLWFMa2xxYmJtckNGSWpfRTRvZThsaWFKUEtDc2RTZklOZk5kMUhQSk5UeXI2SXpELWluY3BLem1PQlEzT3Z6R1RhSmZGaFlpVmhSa29tWnJCSGIzLWx4MlgwbF8zb0lDM3lKTUxRRUtv0gHKAUFVX3lxTE05Nm1nR0Z4VXQ0c3hsazFaejRKVE9ONVJwcWQ2LWU0LVpVaTM1Q2hXdjNneUx0Zm1QWGpSTjZSdS1VMEVGSXNEQUhHVUxUVkJ0elk0ZW5yVTRyeVY3a3VYVGRoTTlkX2RZVWFWREc2RDhyaVpuaHN2SUYtMm9MbTN1b19LbFFad3UtMGtvNkJEdUhzMGtpeEdCYXMxX3VET0ZndTRNX19iUGlCbmtTbW1iTFQwU1dyYjhDT09tVS13TWlZTzAtTzVxeWc?oc=5",
+            "source": "Demócrata",
+            "pubDate": "Thu, 17 Dec 2026 11:14:24 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
             "title": "Spain ended 2025 with 135 accredited clinical laboratories and other diagnostic services",
             "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45ME90T0NMdHZoai16anVwM0pLRDhIOS1ISjBOczBsVDVyWm9RTjdQVXExbzFhLVM0TjBxT1hHTWhxOEQ4Y2N4VG9zUmh3YWhyalcwSHBGTzNMSDBvUm9Zb01rcXJ4TE1uWmc?oc=5",
             "source": "Junta de Andalucía",
@@ -2642,6 +2670,14 @@
         ],
         "investments": [
           {
+            "title": "Spain Approves Almaraz Nuclear Station Lifetime Extension In Light Of Energy Crisis",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVVBWbG90MzhuR0lHYWYydmNzOUd5eGw1aG1DVTQ0TDZGVTFHLTZRcEUtRDM2Q2hJcXhhT1dtcHNxOVBOdUl6Zm9YQWJxZ25PdlBIU3YwT3lQaDdSRUFHamh4UXlBM3pLMC1Sb2pyLTQybVJPVFJhLXhUaENDLTNuUTdNcVdUNGZSeGhESjBRTGZ4blJUYzhYOTBQdURDSnBNbEVLWHlUNnJtZjRQeHJGblVBWmtFSGpTTE1xOQ?oc=5",
+            "source": "NucNet",
+            "pubDate": "Fri, 14 Aug 2026 07:00:00 GMT",
+            "urgency": "high",
+            "local": false
+          },
+          {
             "title": "Hithium signs €400 million Spain battery gigafactory investment agreement after two-year courtship",
             "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRzc0WmdrU0R2R085R05PLW90b1JmYm1fU1JxbjZZWHZjdEd0WkpyaE9LYWx3b2FEb25Iem9uZDZyU1hHc0Y2TGZHMEhVMm9UbWZwSHRIeXJ2NFZjSWhYWWJvSlpGNVVScDJNYkJLOGdMR0VFRGZkRXd1WEMxWUFhZDFxZkpOR3oybUQ2SEc0YlFRckZpOWpER3Q3SXdsT0ctNk9xWjB2TVM2UE9McGw4N1Y2UG5NZ0tucHVSNmNUS1J3blVmaWhMZ3lGRQ?oc=5",
             "source": "Energy-Storage.News",
@@ -2650,25 +2686,17 @@
             "local": false
           },
           {
-            "title": "China Expands Electric Battery Industry in Spain and Morocco",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PdXNMNGtHMlBFQVBYallnRWNKc1ZiT2JtZE9ubzN3V2VuXzNEeGR0MmNJVmxOUzczX1BRa3F6d1hpQzU5amNHNDIxSVZlamRpbHBVbGF6T0JJMkZOY1lxdFA1b0xDRnI2a0Rnd2RB?oc=5",
-            "source": "International Business Times",
-            "pubDate": "Thu, 17 Dec 2026 19:23:05 GMT",
-            "urgency": "medium",
-            "local": false
-          },
-          {
-            "title": "China battery maker CATL to train Spanish workers for battery plant",
-            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUmdLZzN5M1NCaE93NGlic3RqV0pXM1FoaDhfQ3JJZUkzMjJUendrRVltNEdWb0RsQ1lVckJyU2p0ckMxdkZUMEFmYjNocGhKZHIyV0gxZ1dkU2tsQkduQmxhOXMzVU96UmZMb2g5UUhlbmVpRmFXVnlpVGF0b0RueUhGd2pGV0lCU1M1bUQtc2tsc3R6TlRnZEFnNUF0cTBMa1dRc3V5ckhmUEhJQ1JMX21vNUl0Yzd6eTdJOG1LNnNBdWc?oc=5",
-            "source": "Reuters",
-            "pubDate": "Wed, 26 Nov 2025 08:00:00 GMT",
+            "title": "Spain’s Energy Ministry Confirms Request For Almaraz Nuclear Plant Extension",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMHo3ZHR2UmZVaWlvdnpPSFNaTF9PbGFYMUtZZ3FZcGg4dkpNb0RDN3NsdHBHUFJMRTBnNlMya2RwUDd3enRzLTRacmRVUjJjczNrQ3RWR0hFX3NGaWJ2ZkM0akcyM2hKdHNnaEFoSWF2ZE9BbVB4cW15dGVzdWdpQ3l3VHhuNU1yODhabGZpTGdwTEdHUnlIU3FHOHZDdTY4RURuVVRvUDJEaFFXZmluX3dHejI?oc=5",
+            "source": "NucNet",
+            "pubDate": "Mon, 03 Nov 2025 08:00:00 GMT",
             "urgency": "low",
             "local": false
           },
           {
             "title": "CATL and Stellantis break ground on Spain’s largest EV battery plant",
             "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSVBRSlBVaE9QWEhqSS1vcXljUkROT19tSXlOdXU3SkF0R0xsUGU1NnpMWDVKVjU5R29lbjFnUkhZVWJ0dEg4ODFHZ1NEN0ZVbUVaeEJoT21TcFlqNU9RODlLQ3ZyWWhmdFBNYkVnbUF3NnNLM2JRWUpuNHVad29iMzAxUVhQU3RYVzh3R1NlQlpjeVl0aWxMMkZkdFFJcEluTmM4aTlB?oc=5",
-            "source": "Euronews.com",
+            "source": "Euronews",
             "pubDate": "Thu, 27 Nov 2025 08:00:00 GMT",
             "urgency": "low",
             "local": false
@@ -2696,7 +2724,7 @@
             "titleEN": "They will build a new beer factory in this city in the country: they will invest 40.5 million euros and it will create 60 jobs",
             "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPbEVtekhYX0hWd3d6a044dnBYajNKVHB3X2Y0T09xWG5Ld244RVJ0SERBOGhQbHAxVFF5OXJaUldfZ1FaNnJOUGVKdzFPRTdJYmRyU3c0RjVCS0RHRGk0cXYzREpUUlhUYkVzVkFrRUJsZkhfZzdNMmYxeWZvTE5ibmJ2YTA0Nlc3cG9VS0l4a3BGVEstdlgtWUxjb1FvQU5lMFN3UTdvYnpuN1VDYlMzZDMxYVhxN09IRHJ6OFhPQmU1ZDNtNDAzWk5HUzkxekwzMzFublRQNVVWYmdsZ3A2cU5kbHgwVXdpMURJc3JQMlhfSi1MNmJ5ci1HeDJaT1dVbXEzV0Z30gGgAkFVX3lxTE9lMm1jZjY1eXJaVEI2c3BmVGFiWExSZElJZGhLX3Z1UVdXRGtpdDl6NThQSWJQN1pBSGg0WEs2OUllMUFma05LUlotTFNmMlFvVFpDbnBSeTYyS1pYT0QyRjhWd1Vjb0NSTUpacVZucGhhNU5IMXMzZDNCcElvakt1Z1R2b2llZGUzTHhiUUhiN1czYUFlUEdkUXJUa3dJNC0yLVd1UnRqTUZoLUdqYVNNYXE0V1JrOEhmTFJnRVdOdldOQ0pMbkFnLUd2Q0RDN0JoZ2swUDNJMkx1RXF4TnotRXZkcGNpVmwybHVBakNMcDZpcXo2VF92NDNnbHZYb1A1c1JvcUxKSWtxa3A4Q3dzU3pkQVllTk4yVFBsSE45Tg?oc=5",
             "source": "El Cronista",
-            "pubDate": "Fri, 11 Dec 2026 11:44:33 GMT",
+            "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
             "urgency": "low",
             "local": true,
             "lang": "es"
@@ -2722,10 +2750,10 @@
             "local": false
           },
           {
-            "title": "ESG Knowledge Update | May 2026",
-            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zSGhUQWpNSnRrR3diM29Rb0JOWFpxLVZ1allVWVJ1c3pIRUhfT05GWEtDTVdkd0E3aTd5dDgxN3ktQWxpbC1UR09CNXRPRlROZ3ZIcWYxb0NrSnlueDJkSjhkTWthcVU3NzFTdTFkeXNXdFJzS0Iw?oc=5",
-            "source": "Osborne Clarke",
-            "pubDate": "Tue, 19 May 2026 07:00:00 GMT",
+            "title": "EU Digital Product Passport Rules Set to Transform Global Supply Chains by 2027",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVkpSVlBDWnFyT19WdWlpN1kzYlRqcTBudmh1MzYzTlhueXNWLUpmTFIxbVpPT1hPTGRUUXV2cGFzVk5ZNDA2VGs4QkNnUzYxaUljOUM4ZE91RkdHblJWRTdVRlJRYW1MZ1JUdjhMX2o5cmxWZ3psSHlxN2E2TjR1ZzBseTU2Vmp1NTVOVTVtejVCMVF1SlI0Vm1yUnJoZkc1M1E?oc=5",
+            "source": "ESG News",
+            "pubDate": "Tue, 24 Feb 2026 08:00:00 GMT",
             "urgency": "low",
             "local": false
           },
@@ -2760,21 +2788,21 @@
             "lang": "es"
           },
           {
-            "title": "“Fertiberia lidera la transformación hacia la agricultura sostenible con el primer fertilizante de bajas emisiones a base de hidrógeno verde”",
-            "titleEN": "“Fertiberia leads the transformation towards sustainable agriculture with the first low-emission fertilizer based on green hydrogen”",
-            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdHVnbnUzbVVJX2Q2TWNOb0ZUeVB3cDJUSURsNW9DWHZwTzNtOG9nZWpWaF9hbldPSUVRTVR0VVg5UFh4dkV4YWhQTkhOSWRXNFBRNW5DdDhvZUNuSDNzRmI1Y3JUWHQxMkRhRS1nVDdTaHpCUmEwYUd1VnY4bGozamlIZzFyLWZuY1p2Vng1YUpVQWkxUUM4am9ZX1R6WTJ6U3QyYTl3?oc=5",
-            "source": "Corresponsables",
-            "pubDate": "Tue, 28 Jan 2025 08:00:00 GMT",
+            "title": "EECE EXPO 2027 impulsa la eficiencia energética y la industria sostenible",
+            "titleEN": "EECE EXPO 2027 promotes energy efficiency and sustainable industry",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObi0xYVhob09xQUNSUDA1c2ZuQjZLdFZQOTkwdERkM0lNZzdZRnBOMGpLMFhIbTZmQ1NqS2EtYVo1UkgyamZ5QU5Ea2VZY1Nra0hFZ3laWU41dHFyVWppSF9kOGJwcEN4c3Q5WEhvc1pUYUExVVRTWE1JS0UwVUhKODJOUlAyUUNsMDJ2X2xBVjRPcUJWQ2tuS1V0SXRQT3gzSDNnelQtb1RpVnFV?oc=5",
+            "source": "CIONoticias",
+            "pubDate": "Tue, 13 Oct 2026 07:00:00 GMT",
             "urgency": "low",
             "local": true,
             "lang": "es"
           },
           {
-            "title": "El Hidrógeno y su Potencial en la Eficiencia Energética del Real Estate",
-            "titleEN": "Hydrogen and its Potential in the Energy Efficiency of Real Estate",
-            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcEdRSUxHbkFIUDdIUHd6amlUTXIwdHhwMWFiNkVmU1c4QXVCV0Y1WmpKMDdOLW91VWlRQjUzb2pxZkttTGM4cHI2QUlKc01jRkcweDdvekN4SUlxRE95QTlTYjgtTTBoeFNwRTVfUW5VbU4wNjNJRzNhOTBYVjFVZTkxd0oza1k1YmxoaE51bThiQ0ZQV2U2dXAwbFk?oc=5",
-            "source": "Inmobiliare",
-            "pubDate": "Sun, 16 Nov 2025 13:44:57 GMT",
+            "title": "Dentro del plan de Iberia para transformar la aviación con combustible sostenible - Revista Inversión",
+            "titleEN": "Inside Iberia's plan to transform aviation with sustainable fuel - Inversión Magazine",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fd1FpQ2FrUXNnVW9xUGJpZXZqZWR1QUpvdlBzcVp3SFhxcHhKVUtuWGY2LUNsUFRmaGd6aks1YXFWeEkxd3Bma0Rac19YMGUzM1NuUWFZdXpEa3NCREpwSGNmRXMwZ9IBa0FVX3lxTE56b0l5TXpsT0gxRkpubTZJc0t3ZG1SNVA3Vzl1YzVKaFhIY19JNlQ4dkRiTmtTQkpEZGw2MEVCTUdXVWlTdzF3UmNyd3ByTFg4cHZCWGZTUHl5M1M5NDVLT0xhQ3h5TTlEcF9j?oc=5",
+            "source": "Finanzas.com",
+            "pubDate": "Thu, 16 Oct 2025 07:00:00 GMT",
             "urgency": "low",
             "local": true,
             "lang": "es"
@@ -2783,16 +2811,8 @@
         "esg": []
       },
       "macro": {
-        "gdp": {
-          "value": 2.59,
-          "year": "2025",
-          "source": "World Bank"
-        },
-        "inflation": {
-          "value": 2.67,
-          "year": "2025",
-          "source": "World Bank"
-        },
+        "gdp": null,
+        "inflation": null,
         "interestRate": {
           "bank": "ECB",
           "value": "4.50%",
@@ -2802,7 +2822,7 @@
     },
     {
       "country": "Austria",
-      "fetchedAt": "2026-12-18T13:31:03.735712+00:00",
+      "fetchedAt": "2026-12-21T16:30:43.859724+00:00",
       "highCount": 0,
       "feeds": {
         "competitor": [
@@ -2850,6 +2870,16 @@
         "ma": [],
         "market": [
           {
+            "title": "Weltmarkt für manipulationssichere Streifensiegel: Größe, Trends und Prognose bis 2035",
+            "titleEN": "Global Tamper-Evident Strip Seal Market: Size, Trends and Forecast to 2035",
+            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNTF1cTgzNFMtN2tISlFKeGxETXB0MG9LRkRKdzhJcFc2TUdLZVY2SGVGYWdVVkpNYmE3RGN5VlhLQV9ydXdiSlcyV3gtdmNvelNHdjBMMHd4RGFmYW1FYUV1cEU1Vi1tQlFYQWttZ1RWRU53dmIwSHliZ1lyZWg3djhLNkpQdk0wZGF6UTNTR1RZVkg3MTljYXAtbXdMLUJaSktoQlk5WV9MaldsSy1xbHVDRE9tcHl3VGkzMUtreDlJX1ZQ?oc=5",
+            "source": "IndexBox",
+            "pubDate": "Fri, 18 Dec 2026 14:26:10 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "de"
+          },
+          {
             "title": "\"Macht mir Angst\": Warum Kinderärzte um lebenswichtige Medizinprodukte zittern",
             "titleEN": "“Scares me”: Why pediatricians are worried about vital medical devices",
             "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPal9MY2RJb1hVY0NibTBWZ1FqSi0xLVZsemNaejgwb3A4XzlmZHRqbzZPVER2dWZfaEhqa0J3M01GaVhia2xocmtMS0dWVTJuWkhFZG9pSzRsSUNkcDFFMHYyQmF2cXFzbG53X3lkY1NiNEd0Skp2LUZIZWFKcE1reXVJakpIcXZTSVZ3S0NMeDEyRzEzZE1vaEpVNHBKMnlrUzdHaGxfUmUwN3NSaEd1dzBmNi1pSzV0aG16dG5jd0w5ZlQxMXFUTzk5OHdqbXAzOEp5X284Q2E5UURaaGxDaFJqdDBlRlZ1YnVQdUZR?oc=5",
@@ -2890,24 +2920,78 @@
             "lang": "de"
           }
         ],
-        "regulatory": [],
+        "regulatory": [
+          {
+            "title": "Global Hydrogen Technology Testing, Inspection and Certification Market to Reach $11.8 Billion by 2031",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMlQxZnRxeGpVb2l1WThtMDNTbGh1a01EMW1YLW5xWnJ2REMtZlRNS3RXUWFIc19hZDdBRi1EaTlhQ016NzZ0X3pHdzdEZjMwTko4M0ttU3Q5YVVxbFlZMDRHUUJNajY1TnBYdTdmRDV1S2NBb1ZwUTQyZ09ScFFfZ0J0a0lxZ200N3h3cU91R21XYzJLSzJBNUladFY0OERLbWxadg?oc=5",
+            "source": "Yahoo Finance",
+            "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "Europe Testing, Inspection, and Certification (TIC) Market Size, Share,Trends, Growth Analysis Report, 2031",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSlMtTlo3Q2Nmd1FseWt1YUYwbndjRHBaa2tuams4XzZqX1pTenpEc2dzbkt4Vmk0elRjT3FuclVIMHNfNC1ycmJjaDNBb3BkSUl2Vm84SGhya2JVY3JEY0dKMzVVLWQyaDJzb3ZrVWZMNUJ4WUE3WC1PV1pMbVVtOEtvcGR3X1k2NmNMRDBzWV9lSjFFeldKa0dkMnRWMkh3ZWllM04xOUI?oc=5",
+            "source": "MarketsandMarkets",
+            "pubDate": "Fri, 17 Jul 2026 14:00:21 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "Graphy Secures European Medical Device Certification, Takes Five Orthodontic and Prosthetic Materials Overseas",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxZndDc09vMmRTbGlpNmNSSDlsM2lzQUtYVWgzOE9xODdqbzRNMC1NbjdBTGdWME4wWTdMWFV1WUE1SFRqN0lDNGtocVlCMGdnNERuYXZR?oc=5",
+            "source": "뉴스1",
+            "pubDate": "Thu, 10 Dec 2026 09:44:45 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "Apparel Regulations Overview 2026: Care Label, Safety Testing, and Sustainability",
+            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbDV6WjBxU3BualZjWjctMzMwQllvQWNRSExZSHgyN0xzdzUxTURpZzJWTjZYdWEtUUJOZkVTR3ZxTXh3TUpwT0VGc1VzaUF6TVZWY1U1eXdqaDVjUE9sdFo4cm1GNWtjaU50a0l0cVdqS3IwZExvQjZsNEdrOXFrVURMbnN4OFgwYkpCMm9jekhMckl1c3R0d1FUd0dWNG9WWVhOU0dTWkQ3VXlFd3VZUlpWcElzRVV2QUd0bHUtdkQxMm5WSHdZRnhFYw?oc=5",
+            "source": "Fashion United",
+            "pubDate": "Thu, 16 Jul 2026 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "Testing, Inspection and Certification study 2025",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3Q5SThzb1FTYU13ellOUGtZOVVFTU9wY3M5d01vNTBWMFRSWVlQNW9TeHZ2ZUQtVkN6TVdvRTlSTktTbnZTcGpoWVpfanJPSnpROXhXb0xERzcwaEY3ZzljTU9vOG81SndYdHoxd0l0dkJzZjFZNG1nWXV2dGRmQVA4Qy1mNHNpQ0Radlg1YjU5VkpNU0NvS3NSZmVhcndHZ2U1YV93?oc=5",
+            "source": "EY",
+            "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          }
+        ],
         "tenders": [],
         "standards": [],
-        "investments": [],
+        "investments": [
+          {
+            "title": "Erste E-Auto-Fabrik Qatars mit britischem Partner geplant",
+            "titleEN": "Qatar's first electric car factory planned with British partner",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTzdKcUFEbm9uVllxS0NMaWlwajlweE1WNXM4MlMtSEx0dFR3SDUxQ0RIZ2lwSk1HMlRtdFlxSTJBYldtanYxU3A3NzN6M3pDT3hWaWp4eDBsLW5TQ2ZtNV9wbno3NE9rdnlodU9TUzQ5THZLd2lsbGhfU1NGSGRncUhlY2szc0x0UW80ZHZ0LXd6WjluTVkxT2xWYlZuWkVqNG9B?oc=5",
+            "source": "VISION mobility",
+            "pubDate": "Wed, 12 Aug 2026 07:00:00 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "de"
+          },
+          {
+            "title": "Streit um die Wüste: Wie ein Industrieprojekt die Astronomie gefährdet",
+            "titleEN": "Dispute over the desert: How an industrial project is endangering astronomy",
+            "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdFY2eEZHTUQzYUx5aXY0RGxMQXczMVIwNHdxVkE1dGRJOUhtZUp4ZU11bnVXWk91MnlUakxRb0JaZ2tEV2hvX3ZaOFVIcFFrRFBjOWZDUGVZMGNmV3hZUXZ3ZnJUMGxGM3o0Mk1FZk9LSFRtNDVTWElHRExSSGpjOGF2cURscWJfeW9VU3dDTkdXQTZSelpOWHVVc3lmZzBraWRnZTRxRUVxa09jQjNzYnpLeW5QajNZZm9QQVZlYlg1RzNpSWc?oc=5",
+            "source": "MDR.de",
+            "pubDate": "Thu, 20 Mar 2025 07:00:00 GMT",
+            "urgency": "low",
+            "local": true,
+            "lang": "de"
+          }
+        ],
         "emerging": [],
         "esg": []
       },
       "macro": {
-        "gdp": {
-          "value": 0.67,
-          "year": "2025",
-          "source": "World Bank"
-        },
-        "inflation": {
-          "value": 3.53,
-          "year": "2025",
-          "source": "World Bank"
-        },
+        "gdp": null,
+        "inflation": null,
         "interestRate": {
           "bank": "ECB",
           "value": "4.50%",
@@ -2917,16 +3001,66 @@
     },
     {
       "country": "Denmark",
-      "fetchedAt": "2026-12-18T13:31:07.129653+00:00",
+      "fetchedAt": "2026-12-21T16:31:12.233715+00:00",
       "highCount": 0,
       "feeds": {
         "competitor": [],
         "ma": [],
         "market": [],
-        "regulatory": [],
+        "regulatory": [
+          {
+            "title": "Global Hydrogen Technology Testing, Inspection and Certification Market to Reach $11.8 Billion by 2031",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMlQxZnRxeGpVb2l1WThtMDNTbGh1a01EMW1YLW5xWnJ2REMtZlRNS3RXUWFIc19hZDdBRi1EaTlhQ016NzZ0X3pHdzdEZjMwTko4M0ttU3Q5YVVxbFlZMDRHUUJNajY1TnBYdTdmRDV1S2NBb1ZwUTQyZ09ScFFfZ0J0a0lxZ200N3h3cU91R21XYzJLSzJBNUladFY0OERLbWxadg?oc=5",
+            "source": "Yahoo Finance",
+            "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "Europe Testing, Inspection, and Certification (TIC) Market Size, Share,Trends, Growth Analysis Report, 2031",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSlMtTlo3Q2Nmd1FseWt1YUYwbndjRHBaa2tuams4XzZqX1pTenpEc2dzbkt4Vmk0elRjT3FuclVIMHNfNC1ycmJjaDNBb3BkSUl2Vm84SGhya2JVY3JEY0dKMzVVLWQyaDJzb3ZrVWZMNUJ4WUE3WC1PV1pMbVVtOEtvcGR3X1k2NmNMRDBzWV9lSjFFeldKa0dkMnRWMkh3ZWllM04xOUI?oc=5",
+            "source": "MarketsandMarkets",
+            "pubDate": "Fri, 17 Jul 2026 14:00:21 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "Graphy Secures European Medical Device Certification, Takes Five Orthodontic and Prosthetic Materials Overseas",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxZndDc09vMmRTbGlpNmNSSDlsM2lzQUtYVWgzOE9xODdqbzRNMC1NbjdBTGdWME4wWTdMWFV1WUE1SFRqN0lDNGtocVlCMGdnNERuYXZR?oc=5",
+            "source": "뉴스1",
+            "pubDate": "Thu, 10 Dec 2026 09:44:45 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "Apparel Regulations Overview 2026: Care Label, Safety Testing, and Sustainability",
+            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbDV6WjBxU3BualZjWjctMzMwQllvQWNRSExZSHgyN0xzdzUxTURpZzJWTjZYdWEtUUJOZkVTR3ZxTXh3TUpwT0VGc1VzaUF6TVZWY1U1eXdqaDVjUE9sdFo4cm1GNWtjaU50a0l0cVdqS3IwZExvQjZsNEdrOXFrVURMbnN4OFgwYkpCMm9jekhMckl1c3R0d1FUd0dWNG9WWVhOU0dTWkQ3VXlFd3VZUlpWcElzRVV2QUd0bHUtdkQxMm5WSHdZRnhFYw?oc=5",
+            "source": "Fashion United",
+            "pubDate": "Thu, 16 Jul 2026 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "Testing, Inspection and Certification study 2025",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3Q5SThzb1FTYU13ellOUGtZOVVFTU9wY3M5d01vNTBWMFRSWVlQNW9TeHZ2ZUQtVkN6TVdvRTlSTktTbnZTcGpoWVpfanJPSnpROXhXb0xERzcwaEY3ZzljTU9vOG81SndYdHoxd0l0dkJzZjFZNG1nWXV2dGRmQVA4Qy1mNHNpQ0Radlg1YjU5VkpNU0NvS3NSZmVhcndHZ2U1YV93?oc=5",
+            "source": "EY",
+            "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          }
+        ],
         "tenders": [],
         "standards": [],
-        "investments": [],
+        "investments": [
+          {
+            "title": "Danish Industry Groups Announce Alliance To Promote Nuclear Energy",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMGJrajBhS3BoRWd3U3I2Uno0bzhXdmFkeW1uZldZUkZRU0xLbWdIdk1xRVYwbWNwbm8yM3Y2U3Jmb3hBcENreFVkc2ZNV0ZRRXg1RHV3NkR1QVg2NGROS1hzNHIzUnA0Z0dIaW4wTm14LVM5T09scmJVUmtoV3dOeTJCajM4QnQzRWtVbzF6SjRDOVBsNHNOUWx6NkZrXzhyRUlPYXJSRQ?oc=5",
+            "source": "NucNet",
+            "pubDate": "Mon, 01 Dec 2025 08:00:00 GMT",
+            "urgency": "low",
+            "local": false
+          }
+        ],
         "emerging": [
           {
             "title": "EU Digital Product Passport Rules Set to Transform Global Supply Chains by 2027",
@@ -2949,14 +3083,14 @@
       },
       "macro": {
         "gdp": {
-          "value": 3.45,
+          "value": 2.9,
           "year": "2025",
-          "source": "World Bank"
+          "source": "World Bank (NY.GDP.PCAP.KD.ZG)"
         },
         "inflation": {
-          "value": 1.89,
+          "value": 0.97,
           "year": "2025",
-          "source": "World Bank"
+          "source": "World Bank (NY.GDP.DEFL.KD.ZG)"
         },
         "interestRate": {
           "bank": "DN",
@@ -2967,24 +3101,56 @@
     },
     {
       "country": "Slovenia",
-      "fetchedAt": "2026-12-18T13:31:40.974348+00:00",
+      "fetchedAt": "2026-12-21T16:31:29.007788+00:00",
       "highCount": 0,
       "feeds": {
         "competitor": [],
         "ma": [],
         "market": [],
-        "regulatory": [],
-        "tenders": [],
-        "standards": [
+        "regulatory": [
           {
-            "title": "Food Safety Testing Market Size, Share, and Growth by 2035",
-            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVWNCcDVUX292RXFNMzdpS29IRWhLcmFTS1BNQWtPYWtZZ0s3dHVsVWVVMmxyN1NnanBfVXJKTjU0Mk1OWkUyREpMdXFnelVMUVJKUzV6RXBNUmttNnpZdnl2LUJRNmJuNGcxNXhkXzY1SkFXQkFoR1hMMXMzeURJZkV4UmxVNUZtX0E?oc=5",
-            "source": "Market Research Future",
-            "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
+            "title": "Global Hydrogen Technology Testing, Inspection and Certification Market to Reach $11.8 Billion by 2031",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMlQxZnRxeGpVb2l1WThtMDNTbGh1a01EMW1YLW5xWnJ2REMtZlRNS3RXUWFIc19hZDdBRi1EaTlhQ016NzZ0X3pHdzdEZjMwTko4M0ttU3Q5YVVxbFlZMDRHUUJNajY1TnBYdTdmRDV1S2NBb1ZwUTQyZ09ScFFfZ0J0a0lxZ200N3h3cU91R21XYzJLSzJBNUladFY0OERLbWxadg?oc=5",
+            "source": "Yahoo Finance",
+            "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "Europe Testing, Inspection, and Certification (TIC) Market Size, Share,Trends, Growth Analysis Report, 2031",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSlMtTlo3Q2Nmd1FseWt1YUYwbndjRHBaa2tuams4XzZqX1pTenpEc2dzbkt4Vmk0elRjT3FuclVIMHNfNC1ycmJjaDNBb3BkSUl2Vm84SGhya2JVY3JEY0dKMzVVLWQyaDJzb3ZrVWZMNUJ4WUE3WC1PV1pMbVVtOEtvcGR3X1k2NmNMRDBzWV9lSjFFeldKa0dkMnRWMkh3ZWllM04xOUI?oc=5",
+            "source": "MarketsandMarkets",
+            "pubDate": "Fri, 17 Jul 2026 14:00:21 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "Graphy Secures European Medical Device Certification, Takes Five Orthodontic and Prosthetic Materials Overseas",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxZndDc09vMmRTbGlpNmNSSDlsM2lzQUtYVWgzOE9xODdqbzRNMC1NbjdBTGdWME4wWTdMWFV1WUE1SFRqN0lDNGtocVlCMGdnNERuYXZR?oc=5",
+            "source": "뉴스1",
+            "pubDate": "Thu, 10 Dec 2026 09:44:45 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "Apparel Regulations Overview 2026: Care Label, Safety Testing, and Sustainability",
+            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbDV6WjBxU3BualZjWjctMzMwQllvQWNRSExZSHgyN0xzdzUxTURpZzJWTjZYdWEtUUJOZkVTR3ZxTXh3TUpwT0VGc1VzaUF6TVZWY1U1eXdqaDVjUE9sdFo4cm1GNWtjaU50a0l0cVdqS3IwZExvQjZsNEdrOXFrVURMbnN4OFgwYkpCMm9jekhMckl1c3R0d1FUd0dWNG9WWVhOU0dTWkQ3VXlFd3VZUlpWcElzRVV2QUd0bHUtdkQxMm5WSHdZRnhFYw?oc=5",
+            "source": "Fashion United",
+            "pubDate": "Thu, 16 Jul 2026 07:00:00 GMT",
+            "urgency": "medium",
+            "local": false
+          },
+          {
+            "title": "Testing, Inspection and Certification study 2025",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3Q5SThzb1FTYU13ellOUGtZOVVFTU9wY3M5d01vNTBWMFRSWVlQNW9TeHZ2ZUQtVkN6TVdvRTlSTktTbnZTcGpoWVpfanJPSnpROXhXb0xERzcwaEY3ZzljTU9vOG81SndYdHoxd0l0dkJzZjFZNG1nWXV2dGRmQVA4Qy1mNHNpQ0Radlg1YjU5VkpNU0NvS3NSZmVhcndHZ2U1YV93?oc=5",
+            "source": "EY",
+            "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT",
             "urgency": "medium",
             "local": false
           }
         ],
+        "tenders": [],
+        "standards": [],
         "investments": [
           {
             "title": "Slovenia And France Sign Declaration As EDF Competes With Westinghouse For Krško Nuclear Project",
@@ -3015,8 +3181,16 @@
         "esg": []
       },
       "macro": {
-        "gdp": null,
-        "inflation": null,
+        "gdp": {
+          "value": 1.54,
+          "year": "2025",
+          "source": "World Bank"
+        },
+        "inflation": {
+          "value": 2.37,
+          "year": "2025",
+          "source": "World Bank"
+        },
         "interestRate": {
           "bank": "ECB",
           "value": "4.50%",
